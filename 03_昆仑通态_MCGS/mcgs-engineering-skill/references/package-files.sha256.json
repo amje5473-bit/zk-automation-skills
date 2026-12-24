@@ -1,0 +1,3288 @@
+{
+  "schema": 1,
+  "self_excluded": true,
+  "file_count": 656,
+  "descriptor_sha256": "37d40f8f2490e89ad85ec70f5a8d77aca12d1596edb8ae1f93fe6c7d68073219",
+  "files": [
+    {
+      "file": ".gitattributes",
+      "bytes": 117,
+      "sha256": "38793394608522901b1905c41759097db5332ebfcc8ed58d1fcd9c8b1bc6044f"
+    },
+    {
+      "file": ".github/CODEOWNERS",
+      "bytes": 91,
+      "sha256": "d4cb89336891c925c3303b3fce72d1061eeb0e0b81f5c2a441287970cfca9dda"
+    },
+    {
+      "file": ".github/ISSUE_TEMPLATE/bug_report.md",
+      "bytes": 986,
+      "sha256": "43cebccaa9c7ffa8d84d1e52abdc2c496b6fc9c8878c9ff6ef0a6d035a4a3af4"
+    },
+    {
+      "file": ".github/ISSUE_TEMPLATE/task_or_feature.md",
+      "bytes": 777,
+      "sha256": "f847aec5b68f40eb0c5afec5bde37869f14d53e30810c9d16b0cef0d3fd237a0"
+    },
+    {
+      "file": ".github/ISSUE_TEMPLATE/version_validation.md",
+      "bytes": 882,
+      "sha256": "0759d2c317c4d45b1cdedf66ea7b67f7894470e169fbee6201c0b6406984eabd"
+    },
+    {
+      "file": ".github/pull_request_template.md",
+      "bytes": 1040,
+      "sha256": "4113b498c9691d4755d1f4b9f78e9475c731f58a4460a324ff4ee38adc81c70e"
+    },
+    {
+      "file": ".github/workflows/offline-checks.yml",
+      "bytes": 3300,
+      "sha256": "67fa9c8931ddf559ca3dd93d052dfed2e548aa2043867cb037d2dc16a3b7d4de"
+    },
+    {
+      "file": ".gitignore",
+      "bytes": 43,
+      "sha256": "95b6bd22fc9350dbdd2e1695b0a320df274bf030d88878d64d316e17382e1164"
+    },
+    {
+      "file": "AGENTS.md",
+      "bytes": 3287,
+      "sha256": "45725f0d4ac7c9ce222ea05d8182a20713f5eceb52ca871cf00bf2ec2fb093c9"
+    },
+    {
+      "file": "agents/openai.yaml",
+      "bytes": 331,
+      "sha256": "c678bc980e7e93630ac9ef894d2abe7414578473474bf2e3e0e85878358b58db"
+    },
+    {
+      "file": "assets/pro-3.5-cli/assets/blank-project-stu.json",
+      "bytes": 693902,
+      "sha256": "a6caeb2ef24815e142c285cc2a65c40ba0e98a5436a63f61f784118b1f9c98e0"
+    },
+    {
+      "file": "assets/pro-3.5-cli/assets/blank-project.json",
+      "bytes": 28431,
+      "sha256": "a7bbcddecb23b71bd81ced1fb0e71237d2a89230dd9c1b11a563828bfd1da209"
+    },
+    {
+      "file": "assets/pro-3.5-cli/assets/primitives-stu.json",
+      "bytes": 21091,
+      "sha256": "6ba281c7d0aca62bd3945538ce9e74fcfda9b9845c5930cd78e799c9a1821afc"
+    },
+    {
+      "file": "assets/pro-3.5-cli/assets/primitives.json",
+      "bytes": 21886,
+      "sha256": "4c9991c289a668cee7c1d164397626b945c461971e8e6c0a716c66ff4589a01b"
+    },
+    {
+      "file": "assets/pro-3.5-cli/examples/create-button.json",
+      "bytes": 3222,
+      "sha256": "4112c80916b247a50a3ebac7b682b89dd4157d6c779699ea49440bde5311c65e"
+    },
+    {
+      "file": "assets/pro-3.5-cli/examples/create.json",
+      "bytes": 1042,
+      "sha256": "93f2c995a7448a8e8bff9e1f16aa2963c47336ad45679b04a6ae90cca656e58c"
+    },
+    {
+      "file": "assets/pro-3.5-cli/references/acceptance.md",
+      "bytes": 2489,
+      "sha256": "bd1c2131d0757b87f34096011cd278e456a2cad44af67024f98ffb977584a2ca"
+    },
+    {
+      "file": "assets/pro-3.5-cli/references/editing.md",
+      "bytes": 4389,
+      "sha256": "c04e526433928e75cc9537a95110e1504526249d685df3c8cbbf340f670a6763"
+    },
+    {
+      "file": "assets/pro-3.5-cli/references/offline-program-recipe.md",
+      "bytes": 11127,
+      "sha256": "e59d8c25e2bf9b6fe7dd4de9c4604b2744b0d5451856597059c9f01c890421fb"
+    },
+    {
+      "file": "assets/pro-3.5-cli/references/runtime.md",
+      "bytes": 886,
+      "sha256": "4934e23645f1120ee085e0ae5e381389d165edc15f3105c1dddefd6084dd3386"
+    },
+    {
+      "file": "assets/pro-3.5-cli/requirements.txt",
+      "bytes": 244,
+      "sha256": "c24a17559732bfbe4ba4f3bfb213fffe8c95ec573f88fe6a4763990e4c54ba1e"
+    },
+    {
+      "file": "assets/pro-3.5-cli/run.cmd",
+      "bytes": 582,
+      "sha256": "b92f86d45d0bf0aced529e816459920b46f9d4a3fba2f7e567dde4311e5ae8fd"
+    },
+    {
+      "file": "assets/pro-3.5-cli/scripts/control_factory.py",
+      "bytes": 41454,
+      "sha256": "d40ab9ed07c63901fd8e8593079021f70622fecab1d0d5b144d88c473a787db2"
+    },
+    {
+      "file": "assets/pro-3.5-cli/scripts/database.ps1",
+      "bytes": 23607,
+      "sha256": "09d8008e9a87d0c6d69ed584290f2c9b75383cc67fddacbf4c3ebe5ee7ed0a7f"
+    },
+    {
+      "file": "assets/pro-3.5-cli/scripts/mcgs_file.py",
+      "bytes": 57581,
+      "sha256": "6ea29c87feb728067968018c5b4981d7f149f4b5e345f65f138e93b587465ff6"
+    },
+    {
+      "file": "assets/pro-3.5-cli/scripts/native_format.py",
+      "bytes": 19019,
+      "sha256": "637d4c0cb4b75e511e9406697905e117c94981e552c0f538c40a798c9ccbd8dc"
+    },
+    {
+      "file": "assets/pro-3.5-cli/scripts/offline_alarm.py",
+      "bytes": 11607,
+      "sha256": "95bb16c54a24352afa3b9bea0cea818e2ddd707c879c643b225549d0e4e301c2"
+    },
+    {
+      "file": "assets/pro-3.5-cli/scripts/offline_group_moves.py",
+      "bytes": 4130,
+      "sha256": "54a9d9371e9a4697b38774db7ccedaa4f4b4bf017b8288b2a5b94fcdb1fedb72"
+    },
+    {
+      "file": "assets/pro-3.5-cli/scripts/offline_picture_library.py",
+      "bytes": 16862,
+      "sha256": "3b458d82eda78f140fc32a7fd5c64d60ad89bb5c6c60af9a9b571883756562f1"
+    },
+    {
+      "file": "assets/pro-3.5-cli/scripts/offline_program_recipe.py",
+      "bytes": 54304,
+      "sha256": "941c0bb160af77543d3c9edd59c874dfee93f55cb4a27023c4b4cb636e707830"
+    },
+    {
+      "file": "assets/pro-3.5-cli/scripts/offline_recipe_references.py",
+      "bytes": 10197,
+      "sha256": "7eef9a61d6e9a44fc5cb2d21306ce18d502e04fe43a9eebd9be2fe659db5e598"
+    },
+    {
+      "file": "assets/pro-3.5-cli/scripts/offline_structure.py",
+      "bytes": 49325,
+      "sha256": "54dd907cdbc3db9b59a6a2f94f0b0821fa57aaa8961c1c8142da5764f02e66cf"
+    },
+    {
+      "file": "assets/pro-3.5-cli/setup.ps1",
+      "bytes": 846,
+      "sha256": "653cc8c08d63f1d12e86cc3c7c64fd10bff4f2e3db4ec84259040bbe159fd4ac"
+    },
+    {
+      "file": "assets/pro-3.5-cli/THIRD_PARTY_LICENSE.txt",
+      "bytes": 1085,
+      "sha256": "7bfe03fb9b14e598b46acf609996e5d04411af1ff6a2d62270e080dcb4f812a6"
+    },
+    {
+      "file": "assets/pro-native-bridge/abi-adapter/abi_binding.py",
+      "bytes": 28652,
+      "sha256": "1fb13c03e6ca366a4b9d90d2915cbf05355691d4599486e9cfbc2bb0d6fa5fd1"
+    },
+    {
+      "file": "assets/pro-native-bridge/abi-adapter/abi_locator.py",
+      "bytes": 104588,
+      "sha256": "c8ee24c9fff49c4ee7e6506807662c94003661587512021f368c962197c3448b"
+    },
+    {
+      "file": "assets/pro-native-bridge/abi-adapter/adaptive_report.py",
+      "bytes": 9272,
+      "sha256": "a403d5f3dc07693697123111f0a15a7b5806b3c2502760f113481b0d6b288ca6"
+    },
+    {
+      "file": "assets/pro-native-bridge/abi-adapter/adaptive_x86.py",
+      "bytes": 32535,
+      "sha256": "6f41cd471b8ad34b799fb3031406ba0e51f72c89828f468bc1acce6a65f3bc7e"
+    },
+    {
+      "file": "assets/pro-native-bridge/abi-adapter/catalogs/profile-field-modules.json",
+      "bytes": 14939,
+      "sha256": "cd62d00b385d51c233f5e240e2012697a9171fc312cfa080b3e4c73a03bc7e6a"
+    },
+    {
+      "file": "assets/pro-native-bridge/abi-adapter/catalogs/reference.json.gz",
+      "bytes": 2713878,
+      "sha256": "6272ddc5f3634def952f7ef6436803103f123a0de97f66091dd81b0985db527f"
+    },
+    {
+      "file": "assets/pro-native-bridge/abi-adapter/catalogs/source-addresses.json",
+      "bytes": 401083,
+      "sha256": "4fba34725f55407cf6f63a61af484df074148e8b5a1f5bdb7a99144bac9bccd9"
+    },
+    {
+      "file": "assets/pro-native-bridge/abi-adapter/inventory.py",
+      "bytes": 45045,
+      "sha256": "f81c35ef935d0c1c201d12ecbf8c1649b13934599790f53e59d83006535f49e9"
+    },
+    {
+      "file": "assets/pro-native-bridge/abi-adapter/layout_adaptation.py",
+      "bytes": 38978,
+      "sha256": "4c786d5ea708bf8a8e32a5df1a006c1379aea7c0f9c20a07f7d894bb65c17ee6"
+    },
+    {
+      "file": "assets/pro-native-bridge/abi-adapter/module_selection.py",
+      "bytes": 23576,
+      "sha256": "d32592392596d35f7bd58a3e23171632c7adeb339aff08525989ebafda994660"
+    },
+    {
+      "file": "assets/pro-native-bridge/abi-adapter/NativeAbiTargetProfiles.cs",
+      "bytes": 33330,
+      "sha256": "5f697bf9acb53e3558b42440a912aa97d6faf1c6a67900d2e2222c216acc1c37"
+    },
+    {
+      "file": "assets/pro-native-bridge/abi-adapter/pe32.py",
+      "bytes": 23528,
+      "sha256": "9664503629ee03de0d36d29b29f24dcc5c76090054bf3adf39aa07f86ff3e0ca"
+    },
+    {
+      "file": "assets/pro-native-bridge/abi-adapter/preparation_progress.py",
+      "bytes": 815,
+      "sha256": "d4469bca007675b1ac91d20820cac4154bab911340469bbc3259ff502f273f9c"
+    },
+    {
+      "file": "assets/pro-native-bridge/abi-adapter/README.md",
+      "bytes": 6953,
+      "sha256": "adcde86fba88e5e6cd6863acd9105f9edf0e76fdc170886d3be1e1ce6d0b2645"
+    },
+    {
+      "file": "assets/pro-native-bridge/abi-adapter/requirements.txt",
+      "bytes": 17,
+      "sha256": "c85028672006007826ce07fbf03731c8ed1995e0254a2fff10bea05dadc07c34"
+    },
+    {
+      "file": "assets/pro-native-bridge/abi-adapter/resolution_cache.py",
+      "bytes": 1912,
+      "sha256": "0187bd372d6e7ebc4d43062847cac03d3a37190b191d11985cf78cc20ed9a18a"
+    },
+    {
+      "file": "assets/pro-native-bridge/abi-adapter/role_based_x86.py",
+      "bytes": 2976,
+      "sha256": "140edb6687ba815257fb2fc6b3467ed0d33c0b16b084ecb34dc279bd6f879a8e"
+    },
+    {
+      "file": "assets/pro-native-bridge/abi-adapter/rtti.py",
+      "bytes": 11442,
+      "sha256": "c973c6837b40a15d5314346ff57fce77f9febc6a0ab3f09414dc947cbca04c68"
+    },
+    {
+      "file": "assets/pro-native-bridge/abi-adapter/x86_signature.py",
+      "bytes": 23642,
+      "sha256": "befd6a6f35e51ebe2b25e928b02eaea9a235c04dd33987a5d68469821d998ded"
+    },
+    {
+      "file": "assets/pro-native-bridge/bootstrap/build_bootstrap.ps1",
+      "bytes": 6295,
+      "sha256": "80e3d4526ec529b928e79991e58f7efe3f85c4775ec277d3f0ee985e965436f7"
+    },
+    {
+      "file": "assets/pro-native-bridge/bootstrap/build_native_wrapper.py",
+      "bytes": 23078,
+      "sha256": "63d9d6bc8864072dac5849f61fadf15d4c24f5c91de25907f5452f72fd134ce7"
+    },
+    {
+      "file": "assets/pro-native-bridge/bootstrap/cold-ini.ps1",
+      "bytes": 3281,
+      "sha256": "6b041cf4c431166ae0fe39952bb42c780d9965908218ce78751d162683cf2f00"
+    },
+    {
+      "file": "assets/pro-native-bridge/bootstrap/cold_protocol.py",
+      "bytes": 2117,
+      "sha256": "daf1c378d04e25bb596eaa75c39ca8f7cfaf224f9136a9e9756b2865aaf81a1e"
+    },
+    {
+      "file": "assets/pro-native-bridge/bootstrap/install_bootstrap.ps1",
+      "bytes": 9524,
+      "sha256": "ed59aa687b326cb0c9aa802ed1573a16078702d4585ac663a776a2ced925d5d2"
+    },
+    {
+      "file": "assets/pro-native-bridge/bootstrap/loader-capability.current.json",
+      "bytes": 1562,
+      "sha256": "d141f8aacc667d6e21b99bf05da88d2f1ce0f3386c10c8dcbde617748cdc5f42"
+    },
+    {
+      "file": "assets/pro-native-bridge/bootstrap/managed_pe.py",
+      "bytes": 10476,
+      "sha256": "41833f0b82f8162fa3f38090519ad6fd924757d27d3eeb56b61b3fbbacf07c78"
+    },
+    {
+      "file": "assets/pro-native-bridge/bootstrap/offline-build-verification.json",
+      "bytes": 2623,
+      "sha256": "9a0dd4474993d1985036804dc5a46be9e7b12b7b98a772ac3f8bacb6637b62c1"
+    },
+    {
+      "file": "assets/pro-native-bridge/bootstrap/package-source-manifest.json",
+      "bytes": 4283,
+      "sha256": "c551f33f7e219cf8cd7bcc68b359bd7d03645039779be0f1097f46c4e02c173b"
+    },
+    {
+      "file": "assets/pro-native-bridge/bootstrap/pe_image.py",
+      "bytes": 1802,
+      "sha256": "c4b1f16670f9c1da8cf716c55fc3192ade3f863e5934369997dfe0456af67574"
+    },
+    {
+      "file": "assets/pro-native-bridge/bootstrap/prepare_bootstrap.py",
+      "bytes": 12242,
+      "sha256": "8cbd27e297e29e3778bc016d405a0aca2d10f760f10f9b637f7fb21c2e5fc056"
+    },
+    {
+      "file": "assets/pro-native-bridge/bootstrap/README.md",
+      "bytes": 14011,
+      "sha256": "4e45c3674aba689f6433396d0f66100cde154baeb00f249bcaff5d92fb291d5e"
+    },
+    {
+      "file": "assets/pro-native-bridge/bootstrap/remove_bootstrap.ps1",
+      "bytes": 6748,
+      "sha256": "9c43a2d878b5ed4de03abad27f2204b0232999282f34f1f00582a9e5b25489dd"
+    },
+    {
+      "file": "assets/pro-native-bridge/bootstrap/select_engine.py",
+      "bytes": 13337,
+      "sha256": "4f790138cc1843968e999fe398b92bcd150b306c198acebf89222a936ffc0ce5"
+    },
+    {
+      "file": "assets/pro-native-bridge/bootstrap/source/Bootstrap.cs",
+      "bytes": 13002,
+      "sha256": "143d738e53ef110a005b333791757e02cda63d2fea5265b9cb22aa2c6802a06d"
+    },
+    {
+      "file": "assets/pro-native-bridge/bootstrap/source/BootstrapLayout.cs",
+      "bytes": 12874,
+      "sha256": "253ad8022d5a8de104c4659fb475b5a413a5d7f7ebb198d41134315709ba5bb9"
+    },
+    {
+      "file": "assets/pro-native-bridge/bootstrap/source/BridgeSessionLauncher.cs",
+      "bytes": 9067,
+      "sha256": "b318c2cd705c693718a307b5181ed21df16e2d473600bd2f4b742ed84ad06301"
+    },
+    {
+      "file": "assets/pro-native-bridge/bootstrap/source/DurableQueuePump.cs",
+      "bytes": 20246,
+      "sha256": "5f027c965665e5dfee3f55db89f9050b8daa2f8cf6062c4e3e50bc296b807f51"
+    },
+    {
+      "file": "assets/pro-native-bridge/bootstrap/source/EmbedTypeLib.cs",
+      "bytes": 2531,
+      "sha256": "21a040cb104d6585ba5c900f73ac15b08d2713c2fe2bccbe354c13ae3505cd97"
+    },
+    {
+      "file": "assets/pro-native-bridge/bootstrap/source/EngineLoader.cs",
+      "bytes": 6475,
+      "sha256": "52fbbfbd773da059d33e9773b8a379982a5353842c88468f9e4a2c489c81bc89"
+    },
+    {
+      "file": "assets/pro-native-bridge/bootstrap/source/ExportHostTypeLib.cs",
+      "bytes": 5269,
+      "sha256": "fb48611a8b04926214a078ffeb43d933924bc536e9184a8c3978ef38cf1c5c50"
+    },
+    {
+      "file": "assets/pro-native-bridge/bootstrap/source/NullSafeDispatch.cs",
+      "bytes": 13835,
+      "sha256": "e56f2f7547300dd740a038803eff4ba65c0ed829c5e1a2c7ede0a7b081a47bf7"
+    },
+    {
+      "file": "assets/pro-native-bridge/bootstrap/source/TypeLibDump.cs",
+      "bytes": 5530,
+      "sha256": "bc944c882cd6b53747441668a205f8c20f47fa4816baac71b5afedfc98e199e0"
+    },
+    {
+      "file": "assets/pro-native-bridge/bootstrap/stage_engine.py",
+      "bytes": 3786,
+      "sha256": "837c8cea257f5dcc755003e7ecde011dbb766f5cc6b63a96d82e24b11f4a1b90"
+    },
+    {
+      "file": "assets/pro-native-bridge/bootstrap/upstream-source-hashes.json",
+      "bytes": 1266,
+      "sha256": "c0c98c4b29ecff2e04aa3792c82410ea7b4240a05b5602eb1277293b0360a7bc"
+    },
+    {
+      "file": "assets/pro-native-bridge/client/Confirm-McgsInternalPage.ps1",
+      "bytes": 6969,
+      "sha256": "231c6f1abf63fd6dba70871c0ef30432cba4a23938a712126d6e1fbca82cd203"
+    },
+    {
+      "file": "assets/pro-native-bridge/client/edit_batch_client.py",
+      "bytes": 32203,
+      "sha256": "4fd301a47b555f4129618a21c61e5d40af57633a966588cb4f08589e6ccf0ae2"
+    },
+    {
+      "file": "assets/pro-native-bridge/client/engineering_session.py",
+      "bytes": 73736,
+      "sha256": "28405d52d6f1914d192cde7298d7d618099ac131faee2141fb82b831d8920cc4"
+    },
+    {
+      "file": "assets/pro-native-bridge/client/hwnd_backend.py",
+      "bytes": 60780,
+      "sha256": "0b1365845245959804e9caa8be80760eda9b5ab6a18ab85aa060554f9c95bd97"
+    },
+    {
+      "file": "assets/pro-native-bridge/client/internal_page_gate.py",
+      "bytes": 5206,
+      "sha256": "2f1dabb1755e94cb67238e47d4e404f537a3f3f786545dd1c86dfa7834587107"
+    },
+    {
+      "file": "assets/pro-native-bridge/client/native_delivery_config.py",
+      "bytes": 9713,
+      "sha256": "073b9a490b5284b43e4cc87ef32e15e79cafe6e9138393fe9d75d0a04d47617d"
+    },
+    {
+      "file": "assets/pro-native-bridge/client/native_engineering.py",
+      "bytes": 4363,
+      "sha256": "2ee8d82ba93fd084450a1e860abafedc94cc87beda55d9379821d138e313ddcf"
+    },
+    {
+      "file": "assets/pro-native-bridge/client/native_service.py",
+      "bytes": 4381,
+      "sha256": "478a3f7221ee23bc7f7a8a84528e72dab74250824d5fdf0cf4f58a38589dac70"
+    },
+    {
+      "file": "assets/pro-native-bridge/client/page_group_plan.py",
+      "bytes": 19691,
+      "sha256": "79157b5a884ebae3de7320a63d6dd19487d2228648684d4bd9982d308330b33c"
+    },
+    {
+      "file": "assets/pro-native-bridge/client/page_plan.py",
+      "bytes": 75690,
+      "sha256": "0fc7a794412771882fb6c83370a8097291264eaa8ad4a66903541b457bcec3b5"
+    },
+    {
+      "file": "assets/pro-native-bridge/client/page_readback_report.py",
+      "bytes": 25721,
+      "sha256": "6ec0e2c0cc11d02943bdc8bea2ca653d666f196332597bb5b63d5106f9084d2b"
+    },
+    {
+      "file": "assets/pro-native-bridge/client/project_lifecycle_client.py",
+      "bytes": 9636,
+      "sha256": "715bbf2f2baead91f248e3d4f05b4e8432b73b2920ff4a7e56a76fa682f6d859"
+    },
+    {
+      "file": "assets/pro-native-bridge/client/project_plan.py",
+      "bytes": 12243,
+      "sha256": "30501c289f6543fbe82f10ffac87ee563b25f46953903231b490fa7d46e14e71"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/bind_common_delivery.v5.py",
+      "bytes": 31731,
+      "sha256": "6be741a15440c3dba677f1ee6b78ddad753d4bcd585f66cd9f68c28c052ac5f7"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/delivery_file_support.py",
+      "bytes": 1364,
+      "sha256": "76eb9a8a59a488d27a3f28181ea2e2c15e4847f2a2b593b31dbd8dc852db6dfb"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/device-entry-v2/native_delivery_config.py",
+      "bytes": 9713,
+      "sha256": "073b9a490b5284b43e4cc87ef32e15e79cafe6e9138393fe9d75d0a04d47617d"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/device-entry-v2/NativeEngineeringDeliveryLayout.cs",
+      "bytes": 8740,
+      "sha256": "c9f8b89e3210c4474919fad1badb6b64e2e2e3e486f1ecb5de46bdc569626daa"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/device-entry-v2/prepare_delivery_binding.py",
+      "bytes": 6125,
+      "sha256": "439fed9ce28800a540709f37a2fcd7a920ff27eb098e41abfd82bd37c182dd0d"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/promote_delivery_payload.py",
+      "bytes": 5534,
+      "sha256": "a31c86ba1f23855597e9ac8cc9534d75382364db4f9438380b485836a110c08d"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/artifacts/coverage-20261101/controls/button-action-layout-proof.json",
+      "bytes": 1926,
+      "sha256": "69c63105ae3252cb1820ed75d3f8b6f33929b68366f844cd3fc615a0f35a7250"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/artifacts/coverage-20261101/controls/button-edit-metadata-static-0001/button-edit-metadata-condition-data-guards.json",
+      "bytes": 2094,
+      "sha256": "bc09e6aa0cbf94c2637e338d705f8f787f46e9f28dc4b7a1a22dd69734fa62e8"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/artifacts/coverage-20261101/controls/button-edit-metadata-static-0001/button-edit-metadata-profile-candidate.json",
+      "bytes": 29339,
+      "sha256": "d7eb4c24d9beb3b419b31e01226971bc2dc2073d797e3faa8c9121b2526ff0a8"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/artifacts/coverage-20261101/controls/button-edit-metadata-static-0001/register-typed-helper-sink-eh-independent-supplement-0001.json",
+      "bytes": 2886,
+      "sha256": "2bc69dea4027c6291ac4a350a86b15d348a1a7d254c66d6fac2cc0bbe0f39047"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/artifacts/coverage-20261101/controls/button-reference-read-profile.json",
+      "bytes": 9665,
+      "sha256": "c225bb3c6e0a32cbef4b18a1e79d4fe2c6efec7cf28b2b38130ed5f6d9beb9d8"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/artifacts/coverage-20261101/controls/installed-control-abi-inventory.json",
+      "bytes": 43433,
+      "sha256": "0418175f0c8c19b607099c99720b926f74cb76c4af1d7d950d18941df85dd01f"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/artifacts/coverage-20261101/headless-run-0001/field60-raw-rpm-profile.json",
+      "bytes": 19893,
+      "sha256": "93803773a9520397b8c82c19425730ee3a6356c000ab507468b23f3c086e673f"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/artifacts/coverage-20261101/headless-run-0001/headless-reference-rename-abi-profile.json",
+      "bytes": 15216,
+      "sha256": "8c2de866700aa57378fc7b226ee943a59d6f611df3c6261aa9f184f459fb6347"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/artifacts/coverage-20261101/native-trace-preparation/afx-current-app-static-vtables.json",
+      "bytes": 201,
+      "sha256": "c38040bb52718fe265c38ec86340c80b5d6dbe805e1ba9569f9667f0632f79bd"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/artifacts/coverage-20261101/native-trace-preparation/native-root-global-read-profile.json",
+      "bytes": 3231,
+      "sha256": "c926f761ee4a09bfc00e34f24daaaaf2099891a65756bef782fe7ad1102f7601"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/artifacts/coverage-20261101/properties-metadata-0001/cached-schema-output/label-metadata-cached-schema-profile.json",
+      "bytes": 20612,
+      "sha256": "4ee8958e79dc40e51f0d41671bcd9941d4f2a321cdeee948a2c4f2d9bdc7b6a0"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/artifacts/coverage-20261101/properties-metadata-0001/cold-init/cold-key-exact-constructor-data.json",
+      "bytes": 66355,
+      "sha256": "b41fae26f8ba350feae872eb27d3479ddff828cea0872531fc586c3bd3c652b0"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/artifacts/coverage-20261101/properties-metadata-0001/cold-init/cold-key-initialization-profile.json",
+      "bytes": 68032,
+      "sha256": "c54ec9a320167e93b74a0847a0b74735fca50195399895a601c7e9a59fafcb07"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/artifacts/coverage-20261101/properties-metadata-0001/cold-init/cold-key-map-layout-supplement.json",
+      "bytes": 14852,
+      "sha256": "aa7ee9a08cbe250ad89df075dca49db7a7a11ed2f58b57543d7d4533a3d165e5"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/artifacts/coverage-20261101/properties-metadata-0001/cold-init/engine0042-import-and-component-guards.json",
+      "bytes": 6854,
+      "sha256": "27ca37b8ce1b678da5404bd906ff2e1da923a55a3fcae56247861d568745e1b5"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/artifacts/coverage-20261101/properties-metadata-0001/label-metadata-native-profile.json",
+      "bytes": 50740,
+      "sha256": "3ed3a5b1bb0d06fc7fa7f90bb810c4f8f085d0861a148c4e3c156a7dd8f737b2"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/artifacts/coverage-20261101/properties-values-0001/generic-map-destruction-normal-cfg-0002.json",
+      "bytes": 137272,
+      "sha256": "fb0982d014d8a874a96f3664a8b265596994d231442186a0110b8e4b550f1aeb"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/artifacts/coverage-20261101/properties-values-0001/global-json-cached-label-read-profile.json",
+      "bytes": 6354,
+      "sha256": "505d4531f2140594362808f16505a19f10274a29ec197b4675bf0c5426d323b6"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/artifacts/coverage-20261101/properties-values-0001/json-service-raw-read-profile.json",
+      "bytes": 7783,
+      "sha256": "4ee7aa3bba378508e336c12161358c6869400d71d165e97ff6122fef8c6400af"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/artifacts/coverage-20261101/properties-values-0001/review/pm-aux-map-static-closure-0001.json",
+      "bytes": 114638,
+      "sha256": "c41fa770d1fdc05987980399f9d2b2b54be721a95f131582af69f09e627b6e01"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/artifacts/coverage-20261101/properties-values-0001/review/prepare_pm_aux_map_closure_0001.py",
+      "bytes": 8480,
+      "sha256": "5dfdf0a227f217b7df6b38df9a874f7e28f5c93b0cd0efcc118253a84a5f44a0"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/artifacts/coverage-20261101/properties-values-0001/scalar3-helper-glue-profile-0001.json",
+      "bytes": 2202,
+      "sha256": "ea157ddd0d6150c57a89ecf977545b80056c7dc4b7ea365f15d46eeaeded6588"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/artifacts/coverage-20261101/properties-values-0001/scalar3-native-owned-candidate-profile-0001.json",
+      "bytes": 73257,
+      "sha256": "8707265aa80476cb5a5238209456599608c2204caed4dc9c6a9604c0874ceffa"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/artifacts/coverage-20261101/references-view/audit_reference_rename_persistence.py",
+      "bytes": 8127,
+      "sha256": "2bf3f11222775ca4a0015ce14654d2064fb389fec9fc7566e300f1232b2b3339"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/artifacts/coverage-20261101/references-view/headless-referenced-rename-plan-independent-review.json",
+      "bytes": 1685,
+      "sha256": "51e8fba2109eb951976334b0cca3f37cd1c434dc4e89668dbf7458fe81cce2b6"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/artifacts/coverage-20261101/references-view/headless-referenced-rename-static-plan.json",
+      "bytes": 3748,
+      "sha256": "544f9f590f9e697adb842b04126c4a1db4cde0a2b71addcc94755e02493d24c4"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/artifacts/coverage-20261101/references-view/headless-rename-bd83c0.json",
+      "bytes": 1088,
+      "sha256": "de8552aa547628ef345f16bf961349013718db4ea108d4e85a08feb3fa66b661"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/artifacts/coverage-20261101/references-view/headless-rename-mfc-ordinals.json",
+      "bytes": 414,
+      "sha256": "9f15411bb0ea863241baf04dfc2c5d820399074564b1c14841ec9b49634dcd57"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/artifacts/coverage-20261101/references-view/live-label-abi-profile.json",
+      "bytes": 5204,
+      "sha256": "385f059a4d99a091413d97cff3ce7fdce196a8da221ce264cdf26a481da0eea8"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/artifacts/coverage-20261101/references-view/live-page31-flush-abi-profile.json",
+      "bytes": 608,
+      "sha256": "0c146979f36cafe17c5d74e0b4f7876e75b7f114479c003a24a5c10428761df4"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/artifacts/coverage-20261101/references-view/mainctrl-doc-save83-full.json",
+      "bytes": 272,
+      "sha256": "14279f1d710e90cf1ad83b990a0e6647fbbc76bb2da102b5351cbe05697f5e39"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/artifacts/coverage-20261101/references-view/mainctrl-persistence-abi-profile.json",
+      "bytes": 1564,
+      "sha256": "79905517a2f4d2cafd2e2d3c767bc4ff98a71828a6c966c00f9a0514c47fc842"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/artifacts/coverage-20261101/references-view/mainctrl-recordset-specific-methods.json",
+      "bytes": 316,
+      "sha256": "b01142a658c3a9a6512ec0a4ca5f56031194d59e1701b5f859844c20c3067d1e"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/artifacts/coverage-20261101/references-view/mainctrl-restoration-guard.json",
+      "bytes": 2682,
+      "sha256": "c179fadd0de2b6e41483460e0d5debe69317d9cd9b4126c3cf540eea64f4b2d8"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/artifacts/coverage-20261101/references-view/page-doc-save83-linear.json",
+      "bytes": 140,
+      "sha256": "b998b548ff312e501d136ede79e32b9302a136253d0b9ebf0e6a5158e79039bd"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/artifacts/coverage-20261101/references-view/password-empty-string-and-gate-proof.json",
+      "bytes": 14714,
+      "sha256": "e13fb906571280ccc18946edeb7870264c3b6c1a6028086e985cdeb079cd424b"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/artifacts/coverage-20261101/references-view/reference-rename-abi-profile.json",
+      "bytes": 4500,
+      "sha256": "6949c59ae9399ed4f2e13cec06019bc5a294fe635bb75af800cefd135afafddc"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/artifacts/coverage-20261101/references-view/verify_referenced_rename_restoration.py",
+      "bytes": 6189,
+      "sha256": "2de803ae89d5378b21076ca64435ac836121aef6c15153eb44b7eedb97fdd25d"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/artifacts/coverage-20261101/state-reproduction-run-0001/headless-reference-rename-abi-profile.json",
+      "bytes": 15216,
+      "sha256": "8c2de866700aa57378fc7b226ee943a59d6f611df3c6261aa9f184f459fb6347"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/artifacts/coverage-20261101/usable-edit-0001/data-recipe-device-prep/data-batch-scope.json",
+      "bytes": 1074,
+      "sha256": "290ad70afbb80686313c0921e7b35f91ce1c681aa7ed2a4d120c26c4921aa6f9"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/artifacts/coverage-20261101/usable-edit-0001/data-recipe-device-prep/data-group-array-abi-profile.json",
+      "bytes": 4813,
+      "sha256": "6f8faa5e6f5579ccd33b40deab6a67cbbf7f495fff72adfd3d612f6cc531b3c6"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/artifacts/coverage-20261101/usable-edit-0001/data-recipe-device-prep/data-group-delete-abi-profile.json",
+      "bytes": 850,
+      "sha256": "25cc10ab49a48637e38c2dcfda43533e1361177e31e00f5d36edbb7593b737ba"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/artifacts/coverage-20261101/usable-edit-0001/data-recipe-device-prep/data-group-delete-static-source.json",
+      "bytes": 7154,
+      "sha256": "7621f601d55f053de054860197246e5c3309a13f2bf998b82783e3f8179b6196"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/artifacts/coverage-20261101/usable-edit-0001/data-recipe-device-prep/data-prototype-owned-editing-abi-profile.v4.json",
+      "bytes": 20703,
+      "sha256": "9b0dd4754aa9db47f2ffe0b015401c96b5b526c8ca5a1bc7386e59458a0ca0a4"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/artifacts/coverage-20261101/usable-edit-0001/data-recipe-device-prep/data-recipe-native-abi-profile.json",
+      "bytes": 17111,
+      "sha256": "6193799757fed8e1de80f1318c15a6c87e0c495bc795f99c0bf6c01b2eb0d939"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/artifacts/coverage-20261101/usable-edit-0001/data-recipe-device-prep/data-recipe-referenced-rename-scope.json",
+      "bytes": 1048,
+      "sha256": "80ef9f52e36bad1a8b760736880d1d89c272ed2c2dea28108d5679f4dead50bb"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/artifacts/coverage-20261101/usable-edit-0001/data-recipe-device-prep/devices/add-driver-prep/device-installed-driver-add-abi-profile.json",
+      "bytes": 5235,
+      "sha256": "44a7bf21fe51561250329044b6301a6c4485dc0fd96eed1e044b66a0e3385441"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/artifacts/coverage-20261101/usable-edit-0001/data-recipe-device-prep/devices/add-driver-prep/device-installed-driver-add-abi-profile.v2.json",
+      "bytes": 5767,
+      "sha256": "d713229c98e3880c28868e211c116fae2479ff7d27b9232cbe80c90bd99a0507"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/artifacts/coverage-20261101/usable-edit-0001/data-recipe-device-prep/devices/alarm-native-owned-list-abi-profile.json",
+      "bytes": 20351,
+      "sha256": "44967a014635ae34e42201a5d2dae47f13c9e3edd9111dcc062533ec2ba93a43"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/artifacts/coverage-20261101/usable-edit-0001/data-recipe-device-prep/devices/alarm-original-selector-set-abi-profile.json",
+      "bytes": 15762,
+      "sha256": "bcbfb36f4f79531eb15ee1eecabb145d93b9e198ee860377b52072e38c256d27"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/artifacts/coverage-20261101/usable-edit-0001/data-recipe-device-prep/devices/alarm-typed-specification-abi-profile.json",
+      "bytes": 15793,
+      "sha256": "95b1644500bb89a60094e6ba42ee44f547d4868e624fcfbc5c9ff2a7352af742"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/artifacts/coverage-20261101/usable-edit-0001/data-recipe-device-prep/devices/device-driver-properties-abi-profile.json",
+      "bytes": 9708,
+      "sha256": "6d2c19d30195b2796d47a2e14bf02a324e4187f4bf9cdf10723033675080c806"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/artifacts/coverage-20261101/usable-edit-0001/data-recipe-device-prep/devices/device-driver-properties-abi-profile.v4.json",
+      "bytes": 44503,
+      "sha256": "a1bf858bbd8ebb561b216f0915c5431a243d00eea062b05f58aee151934bccc6"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/artifacts/coverage-20261101/usable-edit-0001/data-recipe-device-prep/devices/device-native-original-profile.json",
+      "bytes": 15037,
+      "sha256": "f7630e22c96b86691e909973d30062ee8a2f52067c8c143bde053dc0d0e995fc"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/artifacts/coverage-20261101/usable-edit-0001/data-recipe-device-prep/devices/device-native-raw-preimage-profile.v8.json",
+      "bytes": 26938,
+      "sha256": "656cf9fc7c158ff8588dc106ffae2ec108e33e8d3e24b280b967e0f896705d76"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/artifacts/coverage-20261101/usable-edit-0001/data-recipe-device-prep/devices/device-node-loaded-parent-state-abi-profile.json",
+      "bytes": 6962,
+      "sha256": "914aaa00c19386a4a00346c868c514d0e51864e1b352df528395f0aec757553d"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/artifacts/coverage-20261101/usable-edit-0001/data-recipe-device-prep/devices/device-node-owned-abi-profile.json",
+      "bytes": 4923,
+      "sha256": "e827853f68f622be6a3ff9985621025ee0b3d392ed2e86306338f484250cacff"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/artifacts/coverage-20261101/usable-edit-0001/data-recipe-device-prep/devices/device-node-rename-original-persistence-profile.json",
+      "bytes": 5086,
+      "sha256": "b0183e1e9ff6be9828b462f7005d2a7893f69b32622234e4b0e7c12d84d6a73f"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/artifacts/coverage-20261101/usable-edit-0001/data-recipe-device-prep/devices/device-protocol-in-place-abi-profile.v2.json",
+      "bytes": 4521,
+      "sha256": "678013325859b681f7ef5eb0a9efa843a70dc89791f75f943231451716e4c795"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/artifacts/coverage-20261101/usable-edit-0001/data-recipe-device-prep/devices/device-reference-aware-rename-scope.json",
+      "bytes": 1084,
+      "sha256": "9b4b9ca9721094ac9f40926f17de0921105eb9cc6d9f214cbb54d30132c7e396"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/artifacts/coverage-20261101/usable-edit-0001/data-recipe-device-prep/devices/h5u-native-store-empty-string-profile.json",
+      "bytes": 5549,
+      "sha256": "3467ea7763bbe666b7685dca54e89baf6935df4df6390b085a50a60136a2ee44"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/artifacts/coverage-20261101/usable-edit-0001/data-recipe-device-prep/devices/iot-native-store-framing-profile.json",
+      "bytes": 3435,
+      "sha256": "4cd9bd6d564d7f43ac2676d79573c99a357afb5e75b459298c504f0418efbf1e"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/artifacts/coverage-20261101/usable-edit-0001/data-recipe-device-prep/devices/memory-driver-prep/memory-driver-conditional-store-abi-profile.json",
+      "bytes": 5908,
+      "sha256": "32524d8aa6df3428dac4290d9af5303a9bc56811d8c58a47eafe2e4b7b959702"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/artifacts/coverage-20261101/usable-edit-0001/data-recipe-device-prep/recipe-matrix-abi-profile.json",
+      "bytes": 3385,
+      "sha256": "07a69457237d94504e54b6f389a06a441371e204ee47bc9d1944018a033a244b"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/artifacts/coverage-20261101/usable-edit-0001/data-recipe-device-prep/recipe-persistence-fix-0001/recipe-native-named-persistence-profile.v2.json",
+      "bytes": 4034,
+      "sha256": "475dbd71c1288a74690ee80c767f3eeb1af2a9df7d43446270bc784390286171"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/artifacts/coverage-20261101/usable-edit-0001/native-project-check-prep-0001/native-full-project-check-static-entry-evidence-0001.json",
+      "bytes": 67783,
+      "sha256": "da1cf174286c38f8ae335b3b0d76988694d4070c28a112edf29a6f8fc35d201b"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/artifacts/coverage-20261101/usable-edit-0001/page-control-prep/button-actions-abi-profile.json",
+      "bytes": 5843,
+      "sha256": "0f0d951f442e9b6ff2db9ea60ba4b0bf34f1a3225d5e55fa19bb782614bdde4d"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/artifacts/coverage-20261101/usable-edit-0001/page-control-prep/button-actions-abi-profile.v2.json",
+      "bytes": 7146,
+      "sha256": "c9aa5724ea3631fe09326ba869c1c7efe47437504952023b3ddcafd79ea2b48a"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/artifacts/coverage-20261101/usable-edit-0001/page-control-prep/button-string-array-fix/button-string-array-static-proof-0001.json",
+      "bytes": 7171,
+      "sha256": "f6c6f3e24bf98d4dcca4f541a70925bfd39748ea302b76ae9cc384330682fde8"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/artifacts/coverage-20261101/usable-edit-0001/page-control-prep/complex-control-prep/contained-control-image-members-abi-profile.json",
+      "bytes": 3821,
+      "sha256": "e484b72d2ef79314ec620422121bfff2eff54b03d6c867e40f9b9ea4848e8060"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/artifacts/coverage-20261101/usable-edit-0001/page-control-prep/complex-control-prep/curve-table-collections-abi-profile.json",
+      "bytes": 18396,
+      "sha256": "375a6bc289163784671ce5d346a15fa7e81e15f3ffbbc024f7d887ae79ae8b37"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/artifacts/coverage-20261101/usable-edit-0001/page-control-prep/complex-control-prep/mulbutton-visual-abi-profile.json",
+      "bytes": 12463,
+      "sha256": "d5592d3bbf6eb0a544d6c1a46eda84d48d25a3ee772a765a7a29958e08e43792"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/artifacts/coverage-20261101/usable-edit-0001/page-control-prep/complex-control-prep/native-animation-list-abi-profile.json",
+      "bytes": 50043,
+      "sha256": "8a5cfe13b43cb6a971a84cdcb3055708d75abd3b2bb9e8aac69e4cd093aa5548"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/artifacts/coverage-20261101/usable-edit-0001/page-control-prep/complex-control-prep/native-animation-list-owned-abi-profile.json",
+      "bytes": 13956,
+      "sha256": "6b255d120981401e189d2cb87d32bb40e6ac23a950d0b1774b786a85e64a4f01"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/artifacts/coverage-20261101/usable-edit-0001/page-control-prep/complex-control-prep/reference-redirection-abi-profile.json",
+      "bytes": 5784,
+      "sha256": "30a53c81bc92bc5db9db9ac07c9369963b772ea0bab9104970bfbd7f17552325"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/artifacts/coverage-20261101/usable-edit-0001/page-control-prep/complex-control-prep/reference-sync-abi-profile.json",
+      "bytes": 26619,
+      "sha256": "1316a513e76039066ef72e7434dd7b883f711db6f27fe18062d8a4213cd82eea"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/artifacts/coverage-20261101/usable-edit-0001/page-control-prep/control-events-abi-profile.v5.json",
+      "bytes": 74677,
+      "sha256": "dc6b0a6022a9aa5fa658f65157959ed80a0b0ec8e2768218eaddd784fd915781"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/artifacts/coverage-20261101/usable-edit-0001/page-control-prep/control-events-abi-profile.v6.json",
+      "bytes": 121823,
+      "sha256": "302ce93cb066494bec00f1622957c75573ba31fec5b005e27d4a0b23d9dbf4bb"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/artifacts/coverage-20261101/usable-edit-0001/page-control-prep/control-events-abi-profile.v7.json",
+      "bytes": 161123,
+      "sha256": "5c371cc0370ffba540115ff0dff04cd9711ecb32a4e8112bfbfb56c5ad52aac4"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/artifacts/coverage-20261101/usable-edit-0001/page-control-prep/current-template-control-abi-profile.v2.json",
+      "bytes": 698996,
+      "sha256": "3ad5b03872897a6a5313fc06d354a6cb41123cc576598e18a242c18a35e0f1ca"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/artifacts/coverage-20261101/usable-edit-0001/page-control-prep/drawing-command-abi-profile.v2.json",
+      "bytes": 100835,
+      "sha256": "5676844d86c1dea0cb45a5309f9d259b82fdfbc7150642dadd451392b0c58246"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/artifacts/coverage-20261101/usable-edit-0001/page-control-prep/event-parameter-semantics-0001/compiler-derived-cache-0001/event-compiler-cache-contract.v2.json",
+      "bytes": 13799,
+      "sha256": "46eb22b202751b98ef7b9570a9d37ea8b1828ca42f7d3b12a146159a8a3e612d"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/artifacts/coverage-20261101/usable-edit-0001/page-control-prep/history-store-selection-projection-abi-profile.json",
+      "bytes": 4771,
+      "sha256": "b22e679312aaa5d506c474caf4bbb5209eb6be938305961e02eaa228b70ef5f9"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/artifacts/coverage-20261101/usable-edit-0001/page-control-prep/language-management-prep/language-management-abi-profile.v2.json",
+      "bytes": 6884,
+      "sha256": "d9b5a48f0157d961d8aafcd96b8cc34382cdcca8d73d5d4919b258fd22084f4b"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/artifacts/coverage-20261101/usable-edit-0001/page-control-prep/language-management-prep/language-selector-abi-profile.json",
+      "bytes": 1379,
+      "sha256": "b497bb33fccab3c33643fce188ba8b9aff7a5a5d564e67b35ca0e47eba7bd2c7"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/artifacts/coverage-20261101/usable-edit-0001/page-control-prep/linguist-editing-abi-profile.json",
+      "bytes": 7496,
+      "sha256": "81a210a950d9c2e53c49cf9f41566ed1d0a8f77867034cf3e05c12b0464f5d2e"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/artifacts/coverage-20261101/usable-edit-0001/page-control-prep/linguist-open-view-refresh-abi-profile.json",
+      "bytes": 1686,
+      "sha256": "7fe2c4d714ffd02e26bfd66faf462c8e6e8fd6f1414dbd38ec335589271d0116"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/artifacts/coverage-20261101/usable-edit-0001/page-control-prep/native-control-placement-factory-abi-profile.v3.json",
+      "bytes": 342062,
+      "sha256": "e1361a8d83ca1d48bc70417f462f3b072d43789278dadce383428cdc9c4e633e"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/artifacts/coverage-20261101/usable-edit-0001/page-control-prep/page-document-properties-abi-profile.json",
+      "bytes": 7727,
+      "sha256": "94af8d697b9adebdafec071c000c74ec2b5a02df1c54fd084e4cc48c6f14e05a"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/artifacts/coverage-20261101/usable-edit-0001/page-control-prep/page-document-properties-abi-profile.v2.json",
+      "bytes": 8065,
+      "sha256": "80e24990a0e7acc128a1f04f24f1cb2850d68e77b67cbda43fc022876b2d813d"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/artifacts/coverage-20261101/usable-edit-0001/page-control-prep/page-event-definitions-abi-profile.json",
+      "bytes": 16157,
+      "sha256": "96fab413b53c6f0967842f67e12c165e530e0a578735ff023a270bda4f4fe0b0"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/artifacts/coverage-20261101/usable-edit-0001/page-control-prep/page-event-definitions-installed-declarations.json",
+      "bytes": 4720,
+      "sha256": "64e50b4935369b1e21bbfba7d3f6c761d87576fbd3fd1f54da5c7cb13c143a68"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/artifacts/coverage-20261101/usable-edit-0001/page-control-prep/page-event-list-abi-profile.v4.json",
+      "bytes": 3815,
+      "sha256": "5a157bd8e5dcace3ac0a6c0d87f1eefc68870a4cd565f55290cd3c842433f55f"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/artifacts/coverage-20261101/usable-edit-0001/page-control-prep/page-event-source-abi-profile.json",
+      "bytes": 2391,
+      "sha256": "ed24caf4f723c9528c9422d427751c8eebf9e0916426ff3c811c1da88dfaebcf"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/artifacts/coverage-20261101/usable-edit-0001/page-control-prep/page-name-cache-abi-profile.v3.json",
+      "bytes": 4519,
+      "sha256": "10063b9e97180f958558f7159c0f141893198e9b5d78082eac112800f17ea777"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/artifacts/coverage-20261101/usable-edit-0001/page-control-prep/page-view-open-source-contract.json",
+      "bytes": 1435,
+      "sha256": "feb0f89e3d0eb9808550bb75610c5c6242d7d1d81833c266fd8fa856928f3f58"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/artifacts/coverage-20261101/usable-edit-0001/page-control-prep/reference-graph-and-rename-abi-profile.json",
+      "bytes": 23717,
+      "sha256": "3a49f0579485d7fb1f08c8698e1392dce72b765f3d30e0367996519f7a64b542"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/artifacts/coverage-20261101/usable-edit-0001/page-control-prep/reference-prog-compiler-prep/reference-prog-compiler-contract.json",
+      "bytes": 1134,
+      "sha256": "dda528b892e4a196cca05a08c117c1673520784ba18c6386f4d4f0a83c5798b7"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/artifacts/coverage-20261101/usable-edit-0001/page-control-prep/slider-fill-visual-abi-profile.v4.json",
+      "bytes": 33730,
+      "sha256": "147ceb6e584c0da8654e2689f513a6f580d392e7bd52e95bc2c6bed4ab709b9b"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/artifacts/coverage-20261101/usable-edit-0001/performance-prep/prog-original-generate-trim-static-proof-0001.json",
+      "bytes": 3386,
+      "sha256": "2aa2e1b288d36343369e20de11b0c6e11b66b3a8f6be9fab9ac70bbe541c889f"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/artifacts/coverage-20261101/usable-edit-0001/performance-prep/rootadd-prog-empty-compile-static-0001.json",
+      "bytes": 2893,
+      "sha256": "4d59d1bc47ff20b81b70b126b63a8093d4265de22216a5b355c3ea5c7abdd147"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/artifacts/coverage-20261101/usable-edit-0001/project-services-prep/domain-project-check-0001/project-check-domain-abi-profile.json",
+      "bytes": 9110,
+      "sha256": "2ced215f18b562d72d78d568d956ae436dee297b26a088eb5cfefe7d855240b9"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/artifacts/coverage-20261101/usable-edit-0001/project-services-prep/page-view-open-abi-profile.v2.json",
+      "bytes": 3885,
+      "sha256": "bc4ae29dd4792c5bd9cbe7a7899e8dd44fee24315fedcdbb7521d843aeec4e41"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/artifacts/coverage-20261101/usable-edit-0001/project-services-prep/project-compile-diagnostics-abi-profile.json",
+      "bytes": 7391,
+      "sha256": "2898a5f2af9e7a8f753f34a9af44a9cb125648ccc4f85f9bcfb99be082a52ac1"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/artifacts/coverage-20261101/usable-edit-0001/project-services-prep/project-lifecycle-0001/project-lifecycle-abi-profile.json",
+      "bytes": 8821,
+      "sha256": "8510962665c0c33733749e997a3c2f5919a558bfdc5acde1d36f22fdc3f2e0b6"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/artifacts/coverage-20261101/usable-edit-0001/resources-prep/picture-contained-reference-abi-profile.v2.json",
+      "bytes": 10038,
+      "sha256": "109bcaa00d8383fac3102aecc06a4e332b3a89659a4ecdb10dad6d24ba74cc80"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/artifacts/coverage-20261101/usable-edit-0001/resources-prep/picture-contained-reference-abi-profile.v3.json",
+      "bytes": 12209,
+      "sha256": "fd8d62afc5196338a0e84d5148951122a8fb3d1d0bbababeac79ade0ea7f5662"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/artifacts/coverage-20261101/usable-edit-0001/resources-prep/picture-edit-abi-profile.json",
+      "bytes": 21940,
+      "sha256": "753a7e367ee7ae8500e142098d0a598bf3284b14e571883ade5791cbd063fed2"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/artifacts/coverage-20261101/usable-edit-0001/resources-prep/picture-edit-abi-profile.v3.json",
+      "bytes": 36045,
+      "sha256": "634f303af66167b7500eb000a6bcbb3eb95ab94a89df129d9f026c49ecad91eb"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/artifacts/coverage-20261101/usable-edit-0001/resources-prep/picture-raw-catalog-abi-profile.json",
+      "bytes": 14080,
+      "sha256": "88b03c0ea5faa1a47abfa2e8f371529e96f39a932970db9726cb70d50e026c9c"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/artifacts/coverage-20261101/usable-edit-0001/resources-prep/picture-vector-create-abi-profile.v2.json",
+      "bytes": 15612,
+      "sha256": "d40ae1cfd07054df70c2233e03254201f98858544a970db2a8d4fafeb8496088"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/artifacts/coverage-20261101/usable-edit-0001/strategy-prep/node-edit-prep/lifecycle-prep/strategy-document-close-abi-profile.json",
+      "bytes": 4989,
+      "sha256": "a855dfd62099b42aee7e6863feef1254f65078f3629b92ef3cddc49ed9c7d6d3"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/artifacts/coverage-20261101/usable-edit-0001/strategy-prep/node-edit-prep/lifecycle-prep/strategy-lifecycle-abi-profile.json",
+      "bytes": 32058,
+      "sha256": "aa53c872a02fddc2dfa10f5e4bbc091dfefe243cf0dc770c943781710b9912d2"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/artifacts/coverage-20261101/usable-edit-0001/strategy-prep/node-edit-prep/lifecycle-prep/strategy-protected-copy-abi-profile.json",
+      "bytes": 10564,
+      "sha256": "8f92d4d50a1ad813ebb7a853baed59ca82078289162c731294f8462261973e8b"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/artifacts/coverage-20261101/usable-edit-0001/strategy-prep/node-edit-prep/lifecycle-prep/strategy-rootadd-generation-abi-profile.json",
+      "bytes": 18826,
+      "sha256": "02817e7e5cae3583a266cff3cc5d3a58eb6adb5d843221897f7f6c197ab121cd"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/artifacts/coverage-20261101/usable-edit-0001/strategy-prep/node-edit-prep/product-capability-prep/strategy-product-capability-abi-profile.json",
+      "bytes": 11282,
+      "sha256": "4446bafacd06ffc150cfc20c3993d79d82a4ea336b7bdac015dd0b2a40e13106"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/artifacts/coverage-20261101/usable-edit-0001/strategy-prep/node-edit-prep/product-capability-prep/strategy-product-capability-static-proof-0001.json",
+      "bytes": 51777,
+      "sha256": "d2aae10764194f5779d6e6bb995decb78bd42696521172b8d846e101068fa00f"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/artifacts/coverage-20261101/usable-edit-0001/strategy-prep/node-edit-prep/strategy-native-primary7-derived-static-source.json",
+      "bytes": 90660,
+      "sha256": "9bca3774acd3dda34b327e0ecb527317320dfa0bbce364794b19c210ce72d7ee"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/artifacts/coverage-20261101/usable-edit-0001/strategy-prep/node-edit-prep/strategy-node-abi-profile.v2.json",
+      "bytes": 98507,
+      "sha256": "7198f12224c7bd209dddf74c3597f93e96b9994c11877cce1b71d53f2c527fcd"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/artifacts/coverage-20261101/usable-edit-0001/strategy-prep/node-edit-prep/strategy-owned-generation-abi-profile.json",
+      "bytes": 34475,
+      "sha256": "38f807cd36b7683350742d850c3d7b31255cee211cf7b1eb3ce4ba44861bd1ef"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/artifacts/coverage-20261101/usable-edit-0001/strategy-prep/node-edit-prep/strategy-prog-source-normalization-abi-profile.json",
+      "bytes": 1804,
+      "sha256": "3a60c7df157052ad792a436ae1a42d52fcf2fbf51ee8a5df92c2e762fd93807f"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/artifacts/coverage-20261101/usable-edit-0001/strategy-prep/node-edit-prep/typed-parameters-prep/counter-ddx-static.json",
+      "bytes": 1037,
+      "sha256": "40a9fa08ebb738470072dbb2fa26faacbdf253afd26bc3a4e14275741f48efa2"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/artifacts/coverage-20261101/usable-edit-0001/strategy-prep/node-edit-prep/typed-parameters-prep/data-condition-ddx-static.json",
+      "bytes": 1981,
+      "sha256": "9ee2152fa6aaa3e32e94337aab893732794b5ea161ef929f01eea5259029ce7d"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/artifacts/coverage-20261101/usable-edit-0001/strategy-prep/node-edit-prep/typed-parameters-prep/data-limits-dialog-contract-static.json",
+      "bytes": 7526,
+      "sha256": "397a800c3459f205206caa7d4dbf6bedc8e613f40ae7c1cfd3473b0db2cd7463"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/artifacts/coverage-20261101/usable-edit-0001/strategy-prep/node-edit-prep/typed-parameters-prep/if-ddx-static.json",
+      "bytes": 641,
+      "sha256": "a5aef310b85b4d623c62ad97fd217942d2871c3efc8d321d43efc456bc8e177e"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/artifacts/coverage-20261101/usable-edit-0001/strategy-prep/node-edit-prep/typed-parameters-prep/original-combo-init-resources.json",
+      "bytes": 45272,
+      "sha256": "909d5c16d7441dd04aeb73ca0b802461a737b30f5b4c41f05482a7f5644eb9c5"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/artifacts/coverage-20261101/usable-edit-0001/strategy-prep/node-edit-prep/typed-parameters-prep/proc-time-dialog-contract-static.json",
+      "bytes": 4178,
+      "sha256": "f1a7d9a06909dbedc60495b07cd326c7f09648c3ff6363be273122671b1e8fa9"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/artifacts/coverage-20261101/usable-edit-0001/strategy-prep/node-edit-prep/typed-parameters-prep/strategy-original-property-page-resources.json",
+      "bytes": 197200,
+      "sha256": "7e3d16d6efb620f0e05c6f568a8bf0cf41d2d9752ae4c2da75683a83fb46d41f"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/artifacts/coverage-20261101/usable-edit-0001/strategy-prep/node-edit-prep/typed-parameters-prep/strategy-standard-svr-abi-profile.json",
+      "bytes": 7048,
+      "sha256": "32f66fd4bc80f84d06400e478e4c7db446b8e862cdcbe68c8ea01e13c2affa76"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/artifacts/coverage-20261101/usable-edit-0001/strategy-prep/node-edit-prep/typed-parameters-prep/strategy-typed-parameters-abi-profile.v2.json",
+      "bytes": 56197,
+      "sha256": "3614ad4267df1e680533687f3fbef832f0a377a7977ebd9e17385ead077ca0b2"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/artifacts/coverage-20261101/usable-edit-0001/strategy-prep/node-edit-prep/typed-parameters-prep/timer-ddx-static.json",
+      "bytes": 938,
+      "sha256": "c1cd5db6b6ed059efd09ae65bd65bfbb3c15253f8e8f7da3e52bf7af254799f7"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/artifacts/coverage-20261101/usable-edit-0001/strategy-prep/node-edit-prep/typed-parameters-prep/wnd-dialog-contract-static.json",
+      "bytes": 8261,
+      "sha256": "651d0db764423ab903eddd16142db9e867331a524ea77a775e17c347b61c2d1d"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/artifacts/coverage-20261101/usable-edit-0001/strategy-prep/node-edit-prep/working-sync-prefix-prep/strategy-working-sync-prefix-abi-profile.v2.json",
+      "bytes": 12504,
+      "sha256": "6d3b3d4819e7987d428f5a0ef9adb7b7507b4b9c0aff118e2087cc067c1bf892"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/artifacts/coverage-20261101/usable-edit-0001/strategy-prep/strategy-prog-replace-profile.v3.json",
+      "bytes": 5461,
+      "sha256": "88d5b78255c602627185fe3fa3439b2bb21f41aec907d821359c11a722495c6f"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/artifacts/coverage-20261101/usable-edit-0001/strategy-prep/trigger-context-prep/strategy-event-trigger-edge-abi-profile.json",
+      "bytes": 6771,
+      "sha256": "eef2480e0f9c1902078331cd0e90c844837a6eb056a4aa3fe68e4d1ff38e3121"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/artifacts/coverage-20261101/usable-edit-0001/strategy-prep/trigger-context-prep/strategy-event-trigger-read-abi-profile.json",
+      "bytes": 2102,
+      "sha256": "04e788d67f77b1e23e5aea148cac6b7313214577e1c7ec4ddca4a83ddd9387f1"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/artifacts/coverage-20261101/usable-edit-0001/strategy-prep/trigger-context-prep/strategy-trigger-context-abi-profile.json",
+      "bytes": 14440,
+      "sha256": "44f7ddb25aeccffa6ffecb7683ea97bbe35e77fa5dfa5d7423f56fca8b5b6b82"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/artifacts/coverage-20261101/usable-edit-0001/strategy-prep/trigger-context-prep/strategy-trigger-context-abi-profile.v2.json",
+      "bytes": 15387,
+      "sha256": "e212e2eaa5d368e2ebd5efa266fdd1c48f434e39d1adbb338c864aef1fe46e9a"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/artifacts/coverage-20261101/usable-edit-0001/strategy-prep/trigger-context-prep/strategy-trigger-context-abi-profile.v3.json",
+      "bytes": 15782,
+      "sha256": "c6cf61e9fe94c1c150a2eb30743a7bcf0e7becb7ce6d287c9e4929c63865f2f8"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/artifacts/coverage-20261101/usable-edit-0001/strategy-prep/trigger-context-prep/typed-ui-prep/strategy-trigger-properties-abi-profile.json",
+      "bytes": 10750,
+      "sha256": "c91012457e9ec76ad1cf38fcc76823d6590dd109490b16b44d9cd0a7dfb3a999"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/artifacts/coverage-20261101/usable-edit-0001/typed-properties/control-properties-abi-profile.json",
+      "bytes": 1212,
+      "sha256": "1944705fe9b567dd96e1e4e1ebee5542a58a3cf0f1f364f19c18f2c4830d558a"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/artifacts/coverage-20261101/usable-edit-0001/typed-properties/control-rename-scope.json",
+      "bytes": 795,
+      "sha256": "f2850987d2ed64ed64a3c4898782724fb982c29d103bed225a660f6fb8b4aa1f"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/artifacts/coverage-20261101/usable-edit-0001/typed-properties/font-value-abi-profile.json",
+      "bytes": 2261,
+      "sha256": "461045f97202c033a85191b1c1615883f5662ba53f67f4e1a76084f2c0b449e2"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/artifacts/extensions/control/control-abi-guard-v2.json",
+      "bytes": 4685,
+      "sha256": "bc31ad4f4bd1b925996dfa6d4d1a1b659699759e114b8effade0d4074640de05"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/artifacts/extensions/control/standard-controls-abi-guard-v3.json",
+      "bytes": 6527,
+      "sha256": "73090bee820bcec329947c2ba458fed5a327ac2263743ea70dc1cf892d0c3170"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/artifacts/extensions/page/page-delete-abi-profile.json",
+      "bytes": 10472,
+      "sha256": "3b274cb3965bcd0ad4265787aacc2792d1de97fa6eafba74007bc17a53af1520"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/artifacts/extensions/page/page-extension-abi-profile.json",
+      "bytes": 5708,
+      "sha256": "88d83926092d6ec0271bb2750643066d38d29d87964d01d99dffb85be3552a31"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/artifacts/extensions/page/page-size-abi-profile.json",
+      "bytes": 2896,
+      "sha256": "a115caacc9131e3808325d5e51f67ac4ec7aac759f6fb611af2eda8fdbc07c9c"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/artifacts/extensions/strategy/delete/null-proof/official-pdb-isfieldnull-proof.json",
+      "bytes": 2287,
+      "sha256": "2cacf412a847f80f33a6a7717bb3bc1620555c82d0eab163e617dd22898f8c52"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/artifacts/extensions/strategy/delete/strategy-delete-abi-profile.json",
+      "bytes": 25905,
+      "sha256": "b03866d74291d74f13427e529d6a49e70da41f2e672c2beb602b10a8fe99dbd4"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/artifacts/extensions/strategy/delete/temp-create-abi-scope.json",
+      "bytes": 6408,
+      "sha256": "45ca3120e3e03f1910f8f04bbb1fa5e455563d26501f83145f1f8ae1c8443aec"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/artifacts/extensions/strategy/NativeStrategyLifecycleProfile.cs",
+      "bytes": 41801,
+      "sha256": "c230afe72f7ca4f9c8db440a0fb499876895af0ecfd791cab5b8747a49bddeea"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/artifacts/extensions/strategy/registration/registration-abi-guard.json",
+      "bytes": 24401,
+      "sha256": "31479a50b9ee412815f30791be6610b05ecc50d868e23ad292f41be6eb99f403"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/artifacts/extensions/strategy/strategy-extension-read-guard.json",
+      "bytes": 4353,
+      "sha256": "f2f48e10cbed6217ac968af7e2c94ef668ebe9650cf8300a7d4c350af83c51f7"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/artifacts/extensions/strategy/strategy-extension-write-guard.json",
+      "bytes": 20360,
+      "sha256": "8dc56512ffa3340e2c210ba7eab0db1d36995a3390a535844a9a6319324e8ea6"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/artifacts/static/docmanage-current-vtable.json",
+      "bytes": 9573,
+      "sha256": "c2ff1512211eca7fe6a3e86492d5b201996ea6118e1cc12f4289e841160db980"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/artifacts/static/document-dirty-save-abi-profile.json",
+      "bytes": 2504,
+      "sha256": "42f97c2a89b4e3ed6526c205b9f1306f6837640b7862c69245e09f66f762efe4"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/artifacts/static/native-page-duplicate-abi-profile.json",
+      "bytes": 10726,
+      "sha256": "9070009a8273a2d443d34e0f086ddda824b6d2cfb98d239343747447f83a029f"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/artifacts/static/read-tree-guard-profile.json",
+      "bytes": 15253,
+      "sha256": "7a578787c02961311e156cbbc0fa7efe779c1edd5948f353723317cd08f81e4e"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/artifacts/strategy-properties/property-key-resource-map.json",
+      "bytes": 27171,
+      "sha256": "da401fbc053c2e592cffb513fcbf1037df7ded18bfd57641b85f982a749179df"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/artifacts/strategy-properties/strategy-write-guard-profile.json",
+      "bytes": 9024,
+      "sha256": "cbf353eac5361873ff47179bf2ddd8e6a0b383864d91c109a98135880d804eea"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/NativeEngineeringDeliveryLayout.unbound.cs",
+      "bytes": 8740,
+      "sha256": "c9f8b89e3210c4474919fad1badb6b64e2e2e3e486f1ecb5de46bdc569626daa"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/source-and-dependency-manifest.json",
+      "bytes": 74279,
+      "sha256": "ebd014a9ea25d694810479760a5343eb0a64e1ce16c3ae9098d41572605acaaf"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/sources/bootstrap__NativeTrialActions.cs",
+      "bytes": 2872,
+      "sha256": "f4375e73836880624e90ef8aed956a724b0a211eac23e9754088e76051bd9cbe"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/sources/coverage-20261101__controls__NativeButtonReferenceReader.cs",
+      "bytes": 13516,
+      "sha256": "1a8d9522e5476bbb256f5e3e1572bc2fc737d43a37286be4b3de6de52342d71c"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/sources/coverage-20261101__controls__NativeControlGeometryReadonlyProfile.cs",
+      "bytes": 10918,
+      "sha256": "2aadc5aa597f3682d321ebda093ec1f3b82906c47a8ce34594f1f8479b92e6fd"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/sources/coverage-20261101__references-view__NativeLiveLabelTrialProfile.cs",
+      "bytes": 30124,
+      "sha256": "3596aa8b18fa2641b6f3c3a363e3c1f23e699aab4d85056aab55a459a9c767fa"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/sources/coverage-20261101__references-view__NativeLivePage31FlushProfile.cs",
+      "bytes": 9818,
+      "sha256": "fd88045b13bcc62dc14217bef237d3402b408a50edc7bb52145ea33ba3463dc6"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/sources/coverage-20261101__references-view__NativeMainCtrlPersistenceProfile.cs",
+      "bytes": 4867,
+      "sha256": "f8ee9bf50eebe099198c32370cb6b4084191a56840bc7dc239018b85247ed6c6"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/sources/coverage-20261101__references-view__NativeMainCtrlRestorationTrialProfile.cs",
+      "bytes": 12688,
+      "sha256": "3f862b42bdc7c53c466a779c30e1b89d9520e82a542b7d1f92f1a286219b8b9f"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/sources/coverage-20261101__references-view__NativeReferenceRenameTrialProfile.cs",
+      "bytes": 27125,
+      "sha256": "ca06e171c7188d617c004e14a3cb7c126cdbf9a626f292583490e0b182e7b625"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/sources/coverage-20261101__references-view__NativeReferencesViewProfile.cs",
+      "bytes": 10203,
+      "sha256": "d81a2737d91a58910e547ce847658869ea3716aaefb0c1b04ff3da762ce0bf33"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/sources/coverage-20261101__references-view__NativeReferencesViewProfileV2.cs",
+      "bytes": 13436,
+      "sha256": "b7f18633320248b0c09b7db60f59fc40c6ecef7a122bb6993ff8037e7b45beda"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/sources/extensions__control__NativeControlExtensionProfile.v2.cs",
+      "bytes": 24258,
+      "sha256": "83f7c338aafddf24e90eb8928242c904e92d731e0d8ef6d488397c5035d22d84"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/sources/extensions__control__NativeStandardControlsExtensionProfile.v3.cs",
+      "bytes": 26542,
+      "sha256": "090585a9a8c22c54427c2691ca2bd84452b3ef234f26a13c412c754b5e4ddb07"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/sources/extensions__page__NativePageDeleteExtensionProfile.cs",
+      "bytes": 22809,
+      "sha256": "eb8419244cec864ca3dbc749ab1d1d0dda2877f5055519740860ec97176aa380"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/sources/extensions__page__NativePageExtensionProfile.cs",
+      "bytes": 12907,
+      "sha256": "c59674efb160f4f460cca36e9b5001947aa7fd72694fe5e7417456fe694230a8"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/sources/extensions__page__NativePageSizeExtensionProfile.cs",
+      "bytes": 15681,
+      "sha256": "d4b8727e9b8b699fe641231b5809ead7fc48cf198865f208908557c7860a0552"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/sources/extensions__strategy__delete__NativeTemporaryStrategyCreator.cs",
+      "bytes": 46610,
+      "sha256": "0a9317fa2936b0a30bb52c0c89a6d933aa5db3b1d88fdf3a8bfac257cb26db91"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/sources/extensions__strategy__NativeStrategyExtensionProfile.cs",
+      "bytes": 14953,
+      "sha256": "698bdd6ff85cfb7ba445fcc451c25106c1879a6942a9fa7d6224fcd9ab8d7b12"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/sources/extensions__strategy__NativeStrategyTriggerCursorProbe.cs",
+      "bytes": 5404,
+      "sha256": "6153874cbff81360bde70dc839d81a91b0c8c5f781a203fccd0e3525175fba68"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/sources/extensions__strategy__registration__NativeStrategyRegistrationRepair.cs",
+      "bytes": 15302,
+      "sha256": "8dd2f1941c8a85425514d9af1c9e34f8b745438476cc6360a610c1bf8424bf6f"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/sources/NativeAlarmDefinitionEditing.v4.cs",
+      "bytes": 27652,
+      "sha256": "6071fe0057098f5bc501769040f61e9933cb51230c44a51729d043ab0284ec60"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/sources/NativeAlarmRawCapture.cs",
+      "bytes": 4012,
+      "sha256": "ef39528d7bcd6bdfaa149ddf68339b66a81caad63e05446ca8b10440d1775b4d"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/sources/NativeAlarmTypedSpecification.cs",
+      "bytes": 9293,
+      "sha256": "2621a70b67eab4d2adf83dfb812a5543ac3738985e62b3a566c91239e893159d"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/sources/NativeAnimationListEditing.cs",
+      "bytes": 6418,
+      "sha256": "8a613a3999771d81f75cae01dcdd4ca0e77c759e63869cb2d1001d18612ac470"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/sources/NativeAnimationOwnedValues.cs",
+      "bytes": 14413,
+      "sha256": "a3d54dd9efa94b2b7d0c8741728be64031a6bc1ade97fa3acd88136365219204"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/sources/NativeAnimationOwnerIndex.cs",
+      "bytes": 1497,
+      "sha256": "c60a7da7ddc4d81b985a5c444703a01c4cf7ee814ba68aa453a499e6734a369e"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/sources/NativeBinaryIdentity.cs",
+      "bytes": 2652,
+      "sha256": "65bc20602c3ffc8f7d3e8b30d389dd26a04909c905c092fb1ffa3981d6ac0f11"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/sources/NativeButtonActionEditing.cs",
+      "bytes": 18485,
+      "sha256": "d2e6f87d0d1eba9491aeef75495d5eede703cc106cae838a73a7b852fee6643d"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/sources/NativeChunkedRawMemory.cs",
+      "bytes": 638,
+      "sha256": "d0aa2f8f8f296269a8b0b057137480ec0eff0d0771e81e1efbb882725ecfa90f"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/sources/NativeCodeRelocation.cs",
+      "bytes": 1855,
+      "sha256": "6821ae3676af8d08568bddb5c79640422fe8102a6e1611e89f2ed8799c43b9b8"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/sources/NativeContainedBitmapNodes.cs",
+      "bytes": 1330,
+      "sha256": "2211058ffdacaf6a083ae54c3aa251a78ca9ce303478f95f16ac65524963157b"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/sources/NativeContainedImageMembers.cs",
+      "bytes": 5907,
+      "sha256": "1e67329bcfb0b92b2b483c2802b6b1942e2716bd6004cf7197f823e6bcfffde9"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/sources/NativeControlAnimationEditing.cs",
+      "bytes": 45187,
+      "sha256": "a07f69b9e779df3246fed18bdd8cfc793fe4fb58d2511f0f61698ecbcf7be0a1"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/sources/NativeControlComponentSelection.cs",
+      "bytes": 2374,
+      "sha256": "82ada5ac31cf5cd8c4a4ce694ba228062fd855e59e607db4f443cffd7f1d43f9"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/sources/NativeControlEventEditing.v9.cs",
+      "bytes": 38620,
+      "sha256": "f00cf543789089a27b6b17173131f5c57f29b3c054aeacdd6248980f9576cde2"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/sources/NativeControlGeometryBatch.cs",
+      "bytes": 12886,
+      "sha256": "7f54f2e88c5718944366e7cb712d221f49281c2b4449ff8c4982ee99c2e382c0"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/sources/NativeControlHistoryContext.cs",
+      "bytes": 7880,
+      "sha256": "7251730dadc1375a3901d3874a4de5c299e6cda4c7d7852a952d3e6b80ac4a2f"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/sources/NativeControlPropertyBatch.cs",
+      "bytes": 23772,
+      "sha256": "22b3065046c0ee4589b9df1ef2f579ee3f5a36f36e7aaae0c01fe16853a70f69"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/sources/NativeControlPropertyEditing.cs",
+      "bytes": 21075,
+      "sha256": "c49c1e90d6327ef937c99d579ec157f429f12a14580ab120e76355f0b1983d61"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/sources/NativeControlReferencedRename.cs",
+      "bytes": 7686,
+      "sha256": "3503fbe360fe4d3805571a090c80128bbf81800e9fc89a0d0eb386e2fb95240d"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/sources/NativeControlSliderFillVisual.v2.cs",
+      "bytes": 21123,
+      "sha256": "16a0a7b1cca3a66ffca4f10e80f125e52afe4b88699a16f0ebd4369f181fe910"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/sources/NativeCurrentTemplateControlFactories.cs",
+      "bytes": 34912,
+      "sha256": "06a05a7afce4c2b861e2147416637dc676988c2465eb415416ad98aa70ebbe7f"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/sources/NativeCurrentTemplateControlOperations.cs",
+      "bytes": 64564,
+      "sha256": "57b25b440917db2cf8c65b4700dc751a95c22e6fbab74401328f6b603b2de09f"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/sources/NativeCurveTableCollectionEditing.cs",
+      "bytes": 20018,
+      "sha256": "3e16e4886c710febf57ecde4899425eaa098e9e8d2aa441c5861f735574fe44e"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/sources/NativeCurveTableCollectionReadonly.cs",
+      "bytes": 613,
+      "sha256": "a1e56eb3ae300b6acc1fc1b59a0d90ebe5188e5388ec08e5fbd963cf13bf9af1"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/sources/NativeDataBatchEditing.cs",
+      "bytes": 18992,
+      "sha256": "d7e6eddbba09a86d9b731b3d42dfbd8a5242617cb58e91b1847d810bf795d228"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/sources/NativeDataEngineering.cs",
+      "bytes": 41279,
+      "sha256": "515f69498db6b86cdc84d44e0a8c6e77ce35398887e374852299756c7c429d3d"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/sources/NativeDataGroupDeleting.cs",
+      "bytes": 12586,
+      "sha256": "25436fdb4c16872f5578d5b23def9dda1b704004a0fdddba2ee89ce87ce31eab"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/sources/NativeDataGroupsAndArrays.cs",
+      "bytes": 20349,
+      "sha256": "f89d194eb69a40878672d01000e40072c5be851520574afdeb42637bf11aa678"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/sources/NativeDataLogicalCatalog.cs",
+      "bytes": 4923,
+      "sha256": "75b1e69ef8f72fb441c7f0c4a89e2c42ad2eb9714bd4aaee81d00365846ea5ea"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/sources/NativeDataPrototypeEditing.v3.cs",
+      "bytes": 27046,
+      "sha256": "f0ecc60ceab1a046bafcd7012bf53d7ca5849bbce5bbd7c7e0b4c1150db247ef"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/sources/NativeDataReferencedRename.cs",
+      "bytes": 12177,
+      "sha256": "16177804fb126754f1054e0ef464edcaecab4cddef053ea32331625d2b683e1c"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/sources/NativeDesignerPreviewContext.cs",
+      "bytes": 429,
+      "sha256": "364dd854cc57c340ef76a2790be8f30fff9a5ad98887862b6282438f3bf11eff"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/sources/NativeDomainProjectCheck.cs",
+      "bytes": 32315,
+      "sha256": "fcf6f7a18db1badbcc5a75db049fc1c37845a69eec4eda01b920f81af2c3e941"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/sources/NativeDynamicCollections.cs",
+      "bytes": 8238,
+      "sha256": "48c08f10fc76769008d0153b1e2cd305f6f2688b6522e034e05f465bae8e1335"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/sources/NativeEngineeringBatch.cs",
+      "bytes": 40692,
+      "sha256": "6bd5b00309a80568c5b76829f8029f4c0e2bbba96cdf4af075bafed683026b29"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/sources/NativeEngineeringComparisonEvidence.cs",
+      "bytes": 3482,
+      "sha256": "96ac72683caf1240890ea681ae20aec152222dff50b26ddf290b378538c3be68"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/sources/NativeEngineeringDirectExecution.cs",
+      "bytes": 29218,
+      "sha256": "43872b70fdd3228e190fd757866d4fa745ee38a77d301822594eb0889ad5058a"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/sources/NativeEngineeringFileHashes.cs",
+      "bytes": 2696,
+      "sha256": "93447631ee2b68a989b13f404b8dc21b6482cd32fadc274bc588e34e8a187487"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/sources/NativeEngineeringLargeReceipt.cs",
+      "bytes": 4189,
+      "sha256": "4fd19f17dc41d7d227a1b6be5f4780ffdb5fbda16d68124ef02b60d28f8c0251"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/sources/NativeEngineeringNewModules.cs",
+      "bytes": 12006,
+      "sha256": "fc1643dc17007723a2428b1530af572c49fcd9cfd516580743e72a0e1fe4f47b"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/sources/NativeEngineeringProjectScope.cs",
+      "bytes": 3239,
+      "sha256": "8c79835fcf2b1844f393c7f8ed08221a3fb5e564e6ce849a1d2e3f08ced40d43"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/sources/NativeEventSpecificationContract.cs",
+      "bytes": 3053,
+      "sha256": "35f0839ed40fcb3eafc054bf2a7963ccfa701a26726dd9483775512fb48afad6"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/sources/NativeExtensionDispatch.functional.cs",
+      "bytes": 12676,
+      "sha256": "b0a82380f3224028cd5c4156ed58fdb1e2bbec1159cf59d855af1bbdecbf355c"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/sources/NativeHeadlessReferenceRenameProfile.cs",
+      "bytes": 42708,
+      "sha256": "5b32517db059d8ffb06ac05f3a8a39bc7b1acc01d86dba6ad6a30c7ac7f777bd"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/sources/NativeHistoryStoreProjection.cs",
+      "bytes": 6833,
+      "sha256": "aed8eb6a4a097ec882f77916ffc37495f425b14d18c877511bf2bae3fc824a2f"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/sources/NativeLabelMetadataReadonlyProfile.cs",
+      "bytes": 66748,
+      "sha256": "529b73129e072dbb7d4b5934469f2e74f489f2248fa0200108a917d9df49d7f1"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/sources/NativeLabelScalarCachedReadonlyProfile.cs",
+      "bytes": 43088,
+      "sha256": "07900241ccad85c48ebd89414aad5aaae5bf4042b6f0852b322f582b78350c3f"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/sources/NativeLabelScalarReadonlyProfile.cs",
+      "bytes": 37455,
+      "sha256": "2f31d579b251597011ef85a3cb75157328dec7a34c245a35d2674c5dae5a2f54"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/sources/NativeLayout.cs",
+      "bytes": 326,
+      "sha256": "b52c28197b7400671bac8dc6709cbacb9939ac71cfceeb47de75a8c055c61013"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/sources/NativeLazyFunctionProfile.cs",
+      "bytes": 18763,
+      "sha256": "9152f9c19e3ba8c0194d6b887cc440a36714ec8b982e6a20115e51d5e95a4373"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/sources/NativeLinguistEditing.v2.cs",
+      "bytes": 16453,
+      "sha256": "5a541f458b5fe4be4c32bbe7e7c3bea5bf29e2b0203d9f607009fbf4620535de"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/sources/NativeLinguistManagementEditing.v3.cs",
+      "bytes": 29891,
+      "sha256": "123ea11fcec81aebecd120c968a8126340c36033587d2fd230602f31dc262a94"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/sources/NativeLinguistOpenViewsRefresh.cs",
+      "bytes": 9803,
+      "sha256": "a231e5edddcf0e3a6e51b632c5ebcb048b1156f4c10f596ee89c1f46fca4fabe"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/sources/NativeManagementLists.cs",
+      "bytes": 953,
+      "sha256": "3a1e6145d5231158a02db9c2db4871f99d3133ab777f55fccdc1ffc5bad9f988"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/sources/NativeMulButtonVisualEditing.v2.cs",
+      "bytes": 38014,
+      "sha256": "be725e7c63050a3730343da19ed75fc9415e94c1dd29b1af7081ddeb71eebf7b"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/sources/NativeObjectTraversal.cs",
+      "bytes": 3608,
+      "sha256": "1ccdb44b2e306c5c69c37cc05196391fa04d43234a5fce5bfa43e7d258d4b40d"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/sources/NativeOpaqueDrawState.cs",
+      "bytes": 8208,
+      "sha256": "ccc4bef815ed15ca729643caf2ef2a255deff652f6499acf736f993ab2b09ec3"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/sources/NativeOperations.functional.cs",
+      "bytes": 30460,
+      "sha256": "86934acb24b1d3a4a75ada49345f31a7d178466d36323090360f122287484268"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/sources/NativeOriginalFontValue.cs",
+      "bytes": 9027,
+      "sha256": "cfd73b5d86897abf7bef29d613fa55941abc56a9b541a70587330a9909e29714"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/sources/NativeOriginalHistoryObservation.cs",
+      "bytes": 1846,
+      "sha256": "2d5b266d0d454f31260d81259fcbe8fc3851e4c1e9d74fba07fb2b6a15abe68f"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/sources/NativePageControlPreparation.cs",
+      "bytes": 13635,
+      "sha256": "5022c064b3eaa22fc2da12b38eb1d1ad8ac2f9faecc7fc8df5cdf6abdc6a7fe6"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/sources/NativePageDocumentProperties.v3.cs",
+      "bytes": 60992,
+      "sha256": "996681dc1ecad5906516f3632c3ee99396b6bf968720cf561ff5fdfbd3f849ea"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/sources/NativePageDuplicateProfile.reusable.cs",
+      "bytes": 27450,
+      "sha256": "7b48318674e70c0636e6bc487f520cd78848e4c8344635b197b5decd63e417a2"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/sources/NativePageEventDefinitionCatalog.v2.cs",
+      "bytes": 12540,
+      "sha256": "c7ebc24cf761b404cbf5be8d81883c33f717aa0390aa54386b057b64b180fc56"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/sources/NativePageEventListEditing.v4.cs",
+      "bytes": 26495,
+      "sha256": "a88d28d6a68b0355b0ea6b679e429054b601a5892ccdd2e3bae1b9cc127a7829"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/sources/NativePageEventSourceEditing.v2.cs",
+      "bytes": 13726,
+      "sha256": "c8e19601e39918f4d45b1b308d54a0cd02d8f56f09dae7f03683a188f103b649"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/sources/NativePageHistoryEditing.cs",
+      "bytes": 7167,
+      "sha256": "6918b70ef0419034acfc1c76ed6de2abaa9c261adfc0d607372434ee595b8c18"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/sources/NativePageViewOperations.cs",
+      "bytes": 17491,
+      "sha256": "84c09281fedf38782c2e7a3607df46cae73e0e430ea9a86de17ef7ae687b609e"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/sources/NativePersistenceEditing.cs",
+      "bytes": 6668,
+      "sha256": "638b0df10c7f1528570a72b80bbf70b15f8bbd5c73ef23e82821e0f5e2ebe175"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/sources/NativePictureContainedReferences.v2.cs",
+      "bytes": 25470,
+      "sha256": "06d1d085e3f79a47fd7474909e9ff2e6c09d22a2a49236e51d71e0f762b7c6aa"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/sources/NativePicturePrivateRasterReplacement.cs",
+      "bytes": 17422,
+      "sha256": "2853b6febc4788ca8222005533f3326546cbac1fd1cd2c45511a4689dd8f2833"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/sources/NativePictureResourceEditing.v5.cs",
+      "bytes": 37560,
+      "sha256": "cf79cbf1901f4ce1be8c97be03439e8a6e4abe546b6aa92841d5016a1f50ed21"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/sources/NativePictureResources.ReferencePersistence.cs",
+      "bytes": 2394,
+      "sha256": "f123bf482e53f473be762ae534b064abea1083a06990e04e434bdd297b116d4c"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/sources/NativePictureResources.v3.cs",
+      "bytes": 14424,
+      "sha256": "ab197ec486a317f486d8f12f2104719b3f61367f093f2629d0eaf72eadce33d7"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/sources/NativePictureVectorCreation.cs",
+      "bytes": 53686,
+      "sha256": "d1f5b0e376217135a33c8563637267007c8382ff14a93d469026fb30fc7408f3"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/sources/NativePreparedDrawingCommands.cs",
+      "bytes": 36333,
+      "sha256": "12aa9e1ad79d511538036f611a859c1d3ef2bf589bb35ea594a1174a24693cf6"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/sources/NativePreparedPageCopy.v2.cs",
+      "bytes": 25769,
+      "sha256": "14b88a89b93760c0e3222a6b8021f67efa6ae540d2f15bc8701b89ac66da92b3"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/sources/NativePreparedPageOperations.NameCache.cs",
+      "bytes": 25351,
+      "sha256": "21bea3cf473f872e209722061e81b75928b90a347f18c6b19dd80f18bcd061fe"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/sources/NativePreparedPageOperations.v2.cs",
+      "bytes": 20156,
+      "sha256": "95061232378eb24cd68cbc8f0bee4c8c7d18a26091e0762a13fa75b99972e15a"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/sources/NativePreparedRootSave.cs",
+      "bytes": 1021,
+      "sha256": "c5085a1426dc5cae6517bbfcaba18caad1b70dceb791539324c62277652cc150"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/sources/NativePreparedStandardControlOperations.cs",
+      "bytes": 24288,
+      "sha256": "9dbc1170bb2bc038ae5d7e9e39fd3833c281967b423d1596b24d1e1aba542561"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/sources/NativeProjectCompileDiagnostics.cs",
+      "bytes": 7600,
+      "sha256": "d08a416393e304c59fcc026fa164d6ec1cfce8a6c77c8993fda0459d93a4b3e0"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/sources/NativeProjectLifecycle.cs",
+      "bytes": 25531,
+      "sha256": "b5de64da88b8ed162058e038332e90d9536b961d38429c71a493778c67d6c585"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/sources/NativePropertyKeyWarmupProfile.cs",
+      "bytes": 31420,
+      "sha256": "67975b40f023d96f1183fdae5ad3b6e0927846e178116a46c76ae7a6c76fffe2"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/sources/NativePropertyTarget.cs",
+      "bytes": 3477,
+      "sha256": "2d14c71d3b9f301afb1de501a41c0710ead3fc098f984387debebb6b7862ae36"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/sources/NativeRawPictureDrawTree.v2.cs",
+      "bytes": 3719,
+      "sha256": "3f25a5d5e834754849aa65fa93685d02e8901af062f7d7027d4b1eb3edeb6581"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/sources/NativeRecipeMatrixEditing.cs",
+      "bytes": 19435,
+      "sha256": "93e5ae2a3f9c7821d5e7ebc054601996a7394d8be26153248ac70c31377a6877"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/sources/NativeRecipePersistenceContract.cs",
+      "bytes": 14325,
+      "sha256": "d7c786bbf9ced542a108d6698054db7e35e55e0a6465d2b9462df1f98570329a"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/sources/NativeRecipeStoreProjection.cs",
+      "bytes": 6230,
+      "sha256": "a9b56812b830418221c4f73083bd6a77521a23a56e2956ba2380d7f3515becce"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/sources/NativeReferencedObjectRename.cs",
+      "bytes": 22362,
+      "sha256": "7417e087619c20e66af2f5909718d0e0cff0d8bdce3ba65c38df20f654fffe47"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/sources/NativeReferencedPageEditing.cs",
+      "bytes": 39026,
+      "sha256": "be8f358db7acb6d81ba34772c07a753814cea0a4b0875c81469c7eb16279b610"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/sources/NativeReferenceModulePersistence.cs",
+      "bytes": 10052,
+      "sha256": "40a8104cd63dd844920e934114836ea16065fe04ef94a7f8812f2c74d5141617"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/sources/NativeReferenceProgCompiler.cs",
+      "bytes": 10058,
+      "sha256": "ecd5d47ca6c873a28421f31b2d5290ada2f81911b07df98f8eda71dc33a2ba4f"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/sources/NativeReferenceRedirection.cs",
+      "bytes": 21174,
+      "sha256": "372069f35b131af716a399253a1919a9b84663c4fd01658b26a4752ae8bbc51d"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/sources/NativeReferenceSynchronization.cs",
+      "bytes": 37905,
+      "sha256": "97a988fbdca2e367fc81079b71ee02b3acbb3c3c8e2dbbb411b76cb3b785da81"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/sources/NativeRequestPipeline.cs",
+      "bytes": 8377,
+      "sha256": "527781ed2709865072bb097888b2f07288f781f63f57fa689188ce890de37a6f"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/sources/NativeStrategyAdoptionCompletion.cs",
+      "bytes": 12859,
+      "sha256": "634672def4f273fec5f0a1b0dd55f564e9fd2232bb29489277040250341cf9b0"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/sources/NativeStrategyAdoptionDiagnostic.cs",
+      "bytes": 14878,
+      "sha256": "12ea897c580ea6941eb8fd60858048e6f3d75db1f323e9d23738c0379fe4031c"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/sources/NativeStrategyCanonicalOwnership.cs",
+      "bytes": 8027,
+      "sha256": "2042c0eb4d65362240f60ef924331dac20df67237849aa2eb8d65f8ab3836af2"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/sources/NativeStrategyCanonicalSourceEditing.cs",
+      "bytes": 14341,
+      "sha256": "817e0f0948bfb2321867c08e3f3865694e59d0650375c16138dbacee6d0d7927"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/sources/NativeStrategyConditionSemantics.cs",
+      "bytes": 2707,
+      "sha256": "3adfdf5eedec1e121e8acc2317d823188b5e2a1e3e8b8b81fd4410c122dee4eb"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/sources/NativeStrategyDeleteExtensionProfile.reusable.cs",
+      "bytes": 31740,
+      "sha256": "afc16ccf2ec1d561d09c4141a0c6c040177a0abee45793eb885aca9448b02239"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/sources/NativeStrategyDocumentClosing.v4.cs",
+      "bytes": 15604,
+      "sha256": "bf37f56b6bfb58b8e5158378ec57a9b43a35c785eb60912a158d60b6ccaeffca"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/sources/NativeStrategyEventEdge.cs",
+      "bytes": 20249,
+      "sha256": "77d5710d5be218587fae212ac42c43304b48a33c81c4cf489271071db699ed94"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/sources/NativeStrategyLifecycleCatalog.cs",
+      "bytes": 6828,
+      "sha256": "f8922b5c8d8b1df27f181b59c477baa8a4752e59e92bfbbb72d8954a34d2ef70"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/sources/NativeStrategyLifecycleEditing.v2.cs",
+      "bytes": 13461,
+      "sha256": "e471530a608d6ab6a7af28758544bd2e2dec941c95280c60a226e0e6242b9490"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/sources/NativeStrategyLifecyclePrepared.v3.cs",
+      "bytes": 38699,
+      "sha256": "0b90f61d289da14298e3bf024a724bd7f376ec4d86e3f9da06d0305ae4e3c3af"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/sources/NativeStrategyLifecycleProfile.reusable.v3.cs",
+      "bytes": 44885,
+      "sha256": "91e5243213b4e5282871c53e531a7d13f871d6f88767bf629f4d7e9f4f1d1d92"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/sources/NativeStrategyLifecycleStorage.v2.cs",
+      "bytes": 11631,
+      "sha256": "1a9ba3797fe299903f7689ddad3d59d629cbd7c72cabf09b262ace9ad1960d77"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/sources/NativeStrategyNodeEditing.cs",
+      "bytes": 22100,
+      "sha256": "669a60171da4952d00a1b648e72ec8118111f491a3d2db1da3e824ebcfbfce0b"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/sources/NativeStrategyOwnedGeneration.cs",
+      "bytes": 21400,
+      "sha256": "ba58e32090c204d9f9168d7318f8225c0b9e3f0968104747b4e7ccf4cbf7f26d"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/sources/NativeStrategyProductCapabilities.cs",
+      "bytes": 6692,
+      "sha256": "39c85a1f8ce9f9f159c4eaf18b5bab99e778c81cf908d2ebce4a678edb4f5049"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/sources/NativeStrategyProgSourceNormalization.cs",
+      "bytes": 5665,
+      "sha256": "cf5fc699d426aebd99b8fe9f4a503205047ab0db90dc13875d9031a61d379748"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/sources/NativeStrategyProtectedCopy.cs",
+      "bytes": 5440,
+      "sha256": "2ede3a01737a019dadbcf55aafd3816cfc8a35bc61b344a8ba28b07f4b93c9e6"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/sources/NativeStrategyProviderTemplates.cs",
+      "bytes": 7469,
+      "sha256": "c89bc3af085233fbb85e571dad56ec51928013b88b3cb60a512a46c12416b195"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/sources/NativeStrategyRootAddGeneration.cs",
+      "bytes": 3208,
+      "sha256": "b82680528a3c17df29baea63283cdd872c54e8a95570938592306918857884c4"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/sources/NativeStrategySourceBatchEditing.cs",
+      "bytes": 12583,
+      "sha256": "0f7b5a413833548069237a4130989208f9268ff4adeff78e65ec91df2d09a87d"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/sources/NativeStrategyStandardSvrEditing.cs",
+      "bytes": 9581,
+      "sha256": "418687c9e89cb8afe58e7ef421e0427a2aff7c62977a3c24f4b8b9df6b36c51f"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/sources/NativeStrategyTriggerContextEditing.cs",
+      "bytes": 34267,
+      "sha256": "637f2aa8c273cb9e233fe4657428c4e05fde2808654a3193b130694f6a57c2d6"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/sources/NativeStrategyTriggerProperties.cs",
+      "bytes": 19394,
+      "sha256": "7156949077bcae754dbabc601f5902b7cf2e588384d4dd66eb8115ed92e12a7e"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/sources/NativeStrategyTypedParameterEditing.v5.cs",
+      "bytes": 21061,
+      "sha256": "5d1ea7c4648c7558b29b8f273d23d3fa924b1984b73bdb6bcfc0754649d39e17"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/sources/NativeStrategyTypedParameterFields.v3.cs",
+      "bytes": 10720,
+      "sha256": "9c37dc448a3f683751b50141906bbea62601d4af068ee7ed34ba141f71306013"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/sources/NativeStrategyWorkingContextEditing.v2.cs",
+      "bytes": 9812,
+      "sha256": "dcab119d1bd74883033b5b915f554d1bf59a6e5f00dc76d98b2ff8ad0d5f7d57"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/sources/NativeStrategyWorkingModelEditing.cs",
+      "bytes": 42454,
+      "sha256": "15be3e684e40b1aa5444cb09bdf43f228b360cc951aefc298c23c48fc150e0c3"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/sources/NativeStrategyWorkingSynchronization.cs",
+      "bytes": 12207,
+      "sha256": "ecd4e320a8a8a3de89edc76e0560f86d587220109dcf1e236f9f1facfea0be2c"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/sources/NativeTypedPropertyCollector.cs",
+      "bytes": 9689,
+      "sha256": "3d04015fd3797c55653589b30a045befdcacfc25db87fa0f60b2d86f3391913b"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/sources/NativeTypedPropertyDispatcher.cs",
+      "bytes": 10735,
+      "sha256": "da1e71483766f3a0d940b2c46389b6363b48779965960b65ad003d11dbcce249"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/sources/NativeUsableDeviceBatch.ConfiguredPersistence.v4.cs",
+      "bytes": 9010,
+      "sha256": "9f2e4ae55ce738261ee8392999b4943e46478d6cf5912f54603c57dbe784d303"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/sources/NativeUsableDeviceBatch.DeviceTree.v3.cs",
+      "bytes": 42576,
+      "sha256": "c052f90166c2c46d5773dabc6dcc03515b73dc37c1791552acf0426d80d87c98"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/sources/NativeUsableDeviceBatch.DriverCache.v7.cs",
+      "bytes": 17429,
+      "sha256": "9c8b4d1c4e2f95b2e34e4a65505941b6be3760f55f6982d8763b51a42362bafb"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/sources/NativeUsableDeviceBatch.DriverCatalog.v3.cs",
+      "bytes": 9967,
+      "sha256": "5d962c8653693df0b145db9e4373c21575503c2b2474aa8d326dcb7f312896b0"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/sources/NativeUsableDeviceBatch.DriverH5UCache.v3.cs",
+      "bytes": 8849,
+      "sha256": "7ac8a1a9d2dbc8de9feadeab1452f5e6d3cc042763f19e50899033461d69e0c9"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/sources/NativeUsableDeviceBatch.DriverProperties.v6.cs",
+      "bytes": 31860,
+      "sha256": "9ba4428bb3e82dc7547d81d584801d39a4bcfe3cb9fd1dcbd0244986a00ec063"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/sources/NativeUsableDeviceBatch.InPlaceProperties.v2.cs",
+      "bytes": 29735,
+      "sha256": "a4afac7c4aa794607a824dddabeb8b044b1fd2986c095c199ca0fbc4020979ce"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/sources/NativeUsableDeviceBatch.InstalledDriverAdd.v4.cs",
+      "bytes": 24214,
+      "sha256": "c1385ed5e1044d71e524aea8db0022c206b8eb7ba8be3e90ca24e124145df56d"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/sources/NativeUsableDeviceBatch.MemoryDriverCache.cs",
+      "bytes": 7147,
+      "sha256": "c887676dee61f62685db734187ca9b226b0b5f4d4b430f90598b8700d647e8ce"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/sources/NativeUsableDeviceBatch.ReferencedRename.v2.cs",
+      "bytes": 10014,
+      "sha256": "536ff47a05b0ea3f61291eb590c69a5fe6fbbe8f5f9f281fae324c97ec1b94c4"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/sources/NativeUsableDeviceBatch.ReferencePersistence.cs",
+      "bytes": 2196,
+      "sha256": "c20421889a9091802cd9e98b93ea4e537d8b0e1c0f8c39b759f3385111df5998"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/sources/NativeUsableDeviceBatch.v10.cs",
+      "bytes": 46406,
+      "sha256": "4f34d75486e881a939e5ee63782b74718ffefc1d5ec6f96fabfd5b18ee8385c8"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/sources/NativeUsableEditPermit.cs",
+      "bytes": 26667,
+      "sha256": "47475ea1c64f74ab89e4b90a74c562006d5181e65b87877785e746863e37c9ba"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/sources/NativeUsableEditSnapshot.cs",
+      "bytes": 15721,
+      "sha256": "592e41bc5f3c928119929c4fc26f4e6b3499cbbb482159b820c1f4273556dcef"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/sources/NativeUsableLabelEditor.cs",
+      "bytes": 30626,
+      "sha256": "8c2d84ebcc4d254b32922d00dfb2a11ab660fcf3ca308c57b1a2b068d71cab1f"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/sources/NativeUsableStrategyDeleteBatch.cs",
+      "bytes": 16634,
+      "sha256": "2d71a9561a09ba6bfc2a3cc7e5462ddb8bfbc9791ebb1dc14dbfcf2a2ab1fd9c"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/sources/NativeUsableStrategySourceBatch.cs",
+      "bytes": 36602,
+      "sha256": "9fe27259165a2c3e6a2ce68e43dc0d23fb5eacab49602bdf7ecc683bc3135b9f"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/sources/strategy-properties__NativeLabelProfile.cs",
+      "bytes": 10953,
+      "sha256": "2190d1d89d5b408d77cca1d1a8adf8ece56f72a6a18c6293fb8a49a0d51be715"
+    },
+    {
+      "file": "assets/pro-native-bridge/delivery/source/sources/strategy-properties__NativeStrategyProfile.cs",
+      "bytes": 41863,
+      "sha256": "04e55346a30e0416f6c1eeb7ac1c3194a083d3bd16c702f8646fad96357b999a"
+    },
+    {
+      "file": "assets/pro-native-bridge/hot-attach/build_hook_pe.py",
+      "bytes": 7975,
+      "sha256": "66721db214723dfe818aa5db11b80773ffec9e55de534fe308fc00c03307e81a"
+    },
+    {
+      "file": "assets/pro-native-bridge/hot-attach/build_native_loop.py",
+      "bytes": 6786,
+      "sha256": "75fedbbb524a4df1acfc3321dcbd89dd78bc6a8a51f9f133258575e2660fce1a"
+    },
+    {
+      "file": "assets/pro-native-bridge/hot-attach/prepare_hot_attach.py",
+      "bytes": 11823,
+      "sha256": "7e8f802bdc88b2e1e62a13c2eb232a589630ede719aa882c9dc992ff9c62d906"
+    },
+    {
+      "file": "assets/pro-native-bridge/hot-attach/README.md",
+      "bytes": 10449,
+      "sha256": "bacd346667b5798ad588dd463482de85ae489e5249f4a449bdff960d58c5ee20"
+    },
+    {
+      "file": "assets/pro-native-bridge/hot-attach/source-manifest.json",
+      "bytes": 4782,
+      "sha256": "b2bba12ea8c9e675caf50cbd7af4943b934b3cff3f526243111aaa554aaaa7ad"
+    },
+    {
+      "file": "assets/pro-native-bridge/hot-attach/source/HotAttachClient.cs",
+      "bytes": 13637,
+      "sha256": "c4501b177d0fbd9a0fcaeaa6d43a26b9b5d0893c7aaaa36b9ed27619de86f3a6"
+    },
+    {
+      "file": "assets/pro-native-bridge/hot-attach/source/HotAttachComEntry.cs",
+      "bytes": 1316,
+      "sha256": "db8bb5239942a441e252653c369b553145560b4abcc2655cd531a6c4577107fd"
+    },
+    {
+      "file": "assets/pro-native-bridge/hot-attach/source/OwnMessageLoopHost.cs",
+      "bytes": 1282,
+      "sha256": "93fc1b3995b8b02a225bd764decdf13bfd4a20130f5aaf99a9d998695e0eee05"
+    },
+    {
+      "file": "assets/pro-native-bridge/hot-attach/source/OwnPingEngine.cs",
+      "bytes": 1040,
+      "sha256": "50b95539611f06688110f4f6cec4857e9d2c77ecba5ad04392bc36f135130fe1"
+    },
+    {
+      "file": "assets/pro-native-bridge/hot-attach/validation-summary.json",
+      "bytes": 4169,
+      "sha256": "bb293c1bbd12756514b0b703f011765c3bba5143809a4fba423b7b32a8be70fd"
+    },
+    {
+      "file": "assets/pro-native-bridge/portable-bridge/build.py",
+      "bytes": 6686,
+      "sha256": "59931934e77cac962dcb773dcc836361a9452707b50d1882338fa6a8c9434fa2"
+    },
+    {
+      "file": "assets/pro-native-bridge/portable-bridge/build_hook.py",
+      "bytes": 8646,
+      "sha256": "206a8befff0772d82fa4c140196ba32dc639436e42ef1edc44e40a779bad0f6a"
+    },
+    {
+      "file": "assets/pro-native-bridge/portable-bridge/contract.json",
+      "bytes": 605,
+      "sha256": "78a08cb8b7a718d8a51392899f029bb74a0fc7a582aeb0f2062041a01a377f9b"
+    },
+    {
+      "file": "assets/pro-native-bridge/portable-bridge/materialize.py",
+      "bytes": 7650,
+      "sha256": "47740fbbfc3f44a6775ca7736209ad803fc4e8331f881dd81f52d0f389d7f6f6"
+    },
+    {
+      "file": "assets/pro-native-bridge/portable-bridge/README.md",
+      "bytes": 3134,
+      "sha256": "b18cb38eb2528626f278dd442bdd91a50aff8b53fa04e5a4faa0efe8f189cec1"
+    },
+    {
+      "file": "assets/pro-native-bridge/portable-bridge/source/PortableClient.cs",
+      "bytes": 16775,
+      "sha256": "9497d6178ca0bc1b710aa52caa7bb0d6f533b9efea593a59c4a3b2fd2f4fa88c"
+    },
+    {
+      "file": "assets/pro-native-bridge/portable-bridge/source/PortableEntry.cs",
+      "bytes": 3255,
+      "sha256": "668059d8686daa0ff682786e4ff6559458135e6477d787d6eafa73e28a439dfd"
+    },
+    {
+      "file": "assets/pro-native-bridge/portable-bridge/verify_fixture.py",
+      "bytes": 5538,
+      "sha256": "d165348e5792cfca3815dfc8f5d6d659a1e94a1b55863a9e725fb2a9ee331738"
+    },
+    {
+      "file": "assets/pro-native-bridge/portable-engine/build_generic.py",
+      "bytes": 16222,
+      "sha256": "777714b70363e9a5eaa173970aa0fa76fef9eb8b5a2bc7db97cb24a237580fd4"
+    },
+    {
+      "file": "assets/pro-native-bridge/portable-engine/materialize.py",
+      "bytes": 22441,
+      "sha256": "3f979769482ed608c175194b8d10d8eb6fe3cdf2640692a3a04a224b89d6d6d3"
+    },
+    {
+      "file": "assets/pro-native-bridge/portable-engine/NativeEngineeringDeliveryLayout.cs",
+      "bytes": 8535,
+      "sha256": "12f824dacfe8ec400b99a03e8e0df1d5b93515a602f4643176afb4967d8138c8"
+    },
+    {
+      "file": "assets/pro-native-bridge/portable-engine/NativePortableRuntime.cs",
+      "bytes": 8096,
+      "sha256": "2fde23850f95869110c22d281f20c34dc8100a49500f4392308a5a15701e5d7d"
+    },
+    {
+      "file": "assets/pro-native-bridge/portable-engine/portable_support.py",
+      "bytes": 5675,
+      "sha256": "3f2b423b0879d86e8c261f3a94c1c6766c2a9e49c8686f725d7326615cb99aa0"
+    },
+    {
+      "file": "assets/pro-native-bridge/portable-engine/README.md",
+      "bytes": 3446,
+      "sha256": "ff49f2648f607aabec136448ea93e2710afb3df61b591d337bb77913703492d1"
+    },
+    {
+      "file": "assets/pro-native-bridge/script-adapters/data-window-device-source-semantics.json",
+      "bytes": 2379,
+      "sha256": "a562d34dfd9b91145f79b681a83fabfcafc6002a2c79d5e1b9eab6f4651fe73e"
+    },
+    {
+      "file": "assets/pro-native-bridge/script-adapters/DataWindowDevice脚本适配合同.md",
+      "bytes": 2386,
+      "sha256": "6ca68e0796a7017e93c2aee5ce0828b36f33bae74b7517b530ad860e2ac7aed4"
+    },
+    {
+      "file": "assets/pro-native-bridge/script-adapters/generic-action-source-native-declarations.json",
+      "bytes": 4108,
+      "sha256": "c911b614d95197e2c8615a576d87bedb1a4330096963c31e2a4f5ad1378910a3"
+    },
+    {
+      "file": "assets/pro-native-bridge/script-adapters/generic_action_source.py",
+      "bytes": 12770,
+      "sha256": "cd2951ecf22d519ef8d3779e9abaaee9eb9b482e0361662328d77c5089b34204"
+    },
+    {
+      "file": "assets/pro-native-bridge/script-adapters/timer-counter-native-static-proof.json",
+      "bytes": 15091,
+      "sha256": "a008ead1d8c8636b4e0a7d8bb55dcf16adc662f1d2b08b77f9889cedc21cf267"
+    },
+    {
+      "file": "assets/pro-native-bridge/script-adapters/timer-counter-source-semantics.json",
+      "bytes": 18402,
+      "sha256": "a094e4733c7ee741f5fcc46cf3b1a3c0d8620bf3a20de31d5e024d725cb05b68"
+    },
+    {
+      "file": "assets/pro-native-bridge/script-adapters/timer_counter_source.py",
+      "bytes": 13013,
+      "sha256": "639923a47b153b468840b3ffb0ba292dcb2dca12410584b84ef54d8952502b1c"
+    },
+    {
+      "file": "assets/pro-native-bridge/script-adapters/TimerCounter脚本适配合同.md",
+      "bytes": 4721,
+      "sha256": "ab2316d40d86b87056db4c09aa1e8e1f33e06a74c1b543fd52e86e5bf84c4410"
+    },
+    {
+      "file": "assets/pro-native-bridge/transport/bridge_client.py",
+      "bytes": 16421,
+      "sha256": "298e62cf5798acc03d82af5dd5b5751703a1e65348e12a485780239c01fe3417"
+    },
+    {
+      "file": "assets/stu-native/profile/locate.py",
+      "bytes": 13756,
+      "sha256": "f9940ffa1a86a7db00d97ee3a6afbca068d7f832f5288cb4fc593b3c1429dbbc"
+    },
+    {
+      "file": "assets/stu-native/profile/README.md",
+      "bytes": 6990,
+      "sha256": "2df30be7ae8ad2bb735f08f79860e825048626c52f94d9422bed03fda4dc5031"
+    },
+    {
+      "file": "assets/stu-native/profile/reference.json",
+      "bytes": 379809,
+      "sha256": "d24b57a8366ff4bfbc638a30243b0ddd2363e4d9f757adef6b7e7615a10e9bbe"
+    },
+    {
+      "file": "assets/stu-native/src/build-engine.py",
+      "bytes": 1731,
+      "sha256": "21855fbc18d5e11ef28aad582cad52457ed17921d3238c767a87e94162a90c82"
+    },
+    {
+      "file": "assets/stu-native/src/StuCloneBatch.cs",
+      "bytes": 20151,
+      "sha256": "e4a3a5b64957c9b94cc6538c53670fd5a89fe110f28de08f0797a849861b0fb3"
+    },
+    {
+      "file": "assets/stu-native/src/StuControlReferencedRename.cs",
+      "bytes": 37783,
+      "sha256": "01446013187021da4f64f108cbe760efb07efeab42efc162519481cf0c003815"
+    },
+    {
+      "file": "assets/stu-native/src/StuDataEditing.cs",
+      "bytes": 21760,
+      "sha256": "5cc5f154114b64574564c015bcc1f463cc2fb5f35a2b655ea741d9dbd67798ec"
+    },
+    {
+      "file": "assets/stu-native/src/StuDefaultControlBatch.cs",
+      "bytes": 15861,
+      "sha256": "cfc34273827b25a9a6c8e4d08fae9be850d0da11db6958b29b061cccddab3eb1"
+    },
+    {
+      "file": "assets/stu-native/src/StuDeliveryScope.cs",
+      "bytes": 7408,
+      "sha256": "35225a7c408aca32fd810b6d5e4f3e48e250200c767e910bafca045fc26a912f"
+    },
+    {
+      "file": "assets/stu-native/src/StuDocument.cs",
+      "bytes": 11849,
+      "sha256": "2b7f0d34b7747e7670ff4d515468900b66db595724268748fd35e22ac711888c"
+    },
+    {
+      "file": "assets/stu-native/src/StuEngineEntry.cs",
+      "bytes": 28938,
+      "sha256": "36f51f612ee3570f09665299686bb77919058c8dfa9eda86a7f26217c76eb1dd"
+    },
+    {
+      "file": "assets/stu-native/src/StuGeometryBatch.cs",
+      "bytes": 14119,
+      "sha256": "47dcedc60b49cf8929efe58ea106d34cd576d0310d781fc418a276daea1b23db"
+    },
+    {
+      "file": "assets/stu-native/src/StuLabelBatch.cs",
+      "bytes": 13587,
+      "sha256": "ec29a3649c5e112253b1418b0ee207117d7ef87c043449e51d903b2be9306f5a"
+    },
+    {
+      "file": "assets/stu-native/src/StuLanguage.cs",
+      "bytes": 23447,
+      "sha256": "d0ed9a536dbfaf6b616f8f9f4a1c1a1a869d1dba26849c5e0f30722b6de9a7e6"
+    },
+    {
+      "file": "assets/stu-native/src/StuNativeProfile.cs",
+      "bytes": 15457,
+      "sha256": "bacbb46c379b2609564b5c50febe503bbd137116f3ee61d57c5920ff09e28e84"
+    },
+    {
+      "file": "assets/stu-native/src/StuOriginalCheck.cs",
+      "bytes": 7190,
+      "sha256": "dd1ae29f3ee0ceff434c59d851197ab1fe4de5491a60d1db58a384ab078310fc"
+    },
+    {
+      "file": "assets/stu-native/src/StuPageDescription.cs",
+      "bytes": 7309,
+      "sha256": "d8e75032951a174a56b1d840a848bada5117758d820ce5520b10d485100dc996"
+    },
+    {
+      "file": "assets/stu-native/src/StuPageGenerate.cs",
+      "bytes": 4362,
+      "sha256": "773a370ea4ebeb1c279d341c12f8bd3eaa965b8adb23f077631b49efac1af33f"
+    },
+    {
+      "file": "assets/stu-native/src/StuPageProperties.cs",
+      "bytes": 6672,
+      "sha256": "c3173c4cf80b5337a9d840f3dbf1dbc89282f70c2dc383219f89417dfa782dba"
+    },
+    {
+      "file": "assets/stu-native/src/StuPageStructure.cs",
+      "bytes": 30703,
+      "sha256": "8f92a377a32aa2d4c3bfcfa2924aafc59f28d47b6f924a3893e4a26b14380e17"
+    },
+    {
+      "file": "assets/stu-native/src/StuPageView.cs",
+      "bytes": 8163,
+      "sha256": "50ddde15b0d699a5b042e37a0ccabbe4452842fc68d0255a8c31be5d67c63aa4"
+    },
+    {
+      "file": "assets/stu-native/src/StuPageWrite.cs",
+      "bytes": 7547,
+      "sha256": "9016723c6210f82367c690cefcb9e7b58e71b73101eb0fac9fa1678785fa7e0c"
+    },
+    {
+      "file": "assets/stu-native/src/StuPictureFile.cs",
+      "bytes": 11305,
+      "sha256": "6a9b433de71647582b748e2e73f9cc55ce8effcdba854a1202097370b01d8a60"
+    },
+    {
+      "file": "assets/stu-native/src/StuPictureNative.cs",
+      "bytes": 21308,
+      "sha256": "c084daf161b97958cac9e51f9cc3dff755d220333bfa300d03f227a9cf3b4406"
+    },
+    {
+      "file": "assets/stu-native/src/StuPictures.cs",
+      "bytes": 15597,
+      "sha256": "42ef5a4ff79b36a5c3caec90d7bf38cfd4368c2e97a7a4fe91bab7bd8ab390cf"
+    },
+    {
+      "file": "assets/stu-native/src/StuProjectLifecycle.cs",
+      "bytes": 16215,
+      "sha256": "fbb78b5f0b817a2f7667fdbcf01a8c1332b16e3b9947efbbfa4fec7f9b40e90b"
+    },
+    {
+      "file": "assets/stu-native/src/StuRecipeEditing.cs",
+      "bytes": 27910,
+      "sha256": "d91d36bf0bb368af7c0794a75a32754b2c55b1e747eeaef2ea8463055ebe2037"
+    },
+    {
+      "file": "assets/stu-native/src/StuRecipeRename.cs",
+      "bytes": 23294,
+      "sha256": "0467d36623a570e7147f9215ba43e1d465149565cfb6c88410bc0ad7f20ca96b"
+    },
+    {
+      "file": "assets/stu-native/src/StuRecipeRenameConsumers.cs",
+      "bytes": 32183,
+      "sha256": "0807891201d42bf02cde2d64b38b62d1d89183cc962c9e7f733cf0147d5b7ac5"
+    },
+    {
+      "file": "assets/stu-native/src/StuReferencedRename.cs",
+      "bytes": 33474,
+      "sha256": "b4e79ca41f2930a1f4dde54fa10c7a1d9685debf0a6bc05f5187d454eee757a0"
+    },
+    {
+      "file": "assets/stu-native/src/StuSerialDevice.cs",
+      "bytes": 16498,
+      "sha256": "b4b077667153779d4e09a08f8e06e163efe528a3af41535787ca1ca3f5136aa4"
+    },
+    {
+      "file": "assets/stu-native/src/StuStrategyEditing.cs",
+      "bytes": 27309,
+      "sha256": "3eb9731cc39e3933df0a4e17cb279d5aa89bc1b324a81467da173991e4900520"
+    },
+    {
+      "file": "assets/stu-native/src/StuTriggerCatalog.cs",
+      "bytes": 6399,
+      "sha256": "6f5686f784204cf49ec232b324f55a1334dfce1cd06e5ab572f5d5822ce261f8"
+    },
+    {
+      "file": "assets/stu-native/src/StuVisibilityEditing.cs",
+      "bytes": 10188,
+      "sha256": "d2708341d380f25496f2c34140de7396d35d36019e6b09e4eb9577225948c2a9"
+    },
+    {
+      "file": "assets/turnkey-setup/InstallerChoice.cs",
+      "bytes": 22091,
+      "sha256": "9ea086d764851508b75e2b89cf88171f122856d50cb064f76a076036c698b3d3"
+    },
+    {
+      "file": "assets/turnkey-setup/Launcher.cs",
+      "bytes": 6679,
+      "sha256": "992f8ea4d09e5d898cc004c135058f5e2eba3bd19a9787eb5cfe579830fa2033"
+    },
+    {
+      "file": "CHANGELOG.md",
+      "bytes": 37517,
+      "sha256": "af107f38e6746bcfba864614e4f3e39e940e701f9d83db46d6fe3d65b7996e02"
+    },
+    {
+      "file": "CONTRIBUTING.md",
+      "bytes": 7348,
+      "sha256": "32caa139e65e575d026022390ffbeb14250168db7ba71555c0653c86d5a701cf"
+    },
+    {
+      "file": "LICENSE",
+      "bytes": 1070,
+      "sha256": "652b8451bd6834a50eade351c59217c1c21932b56db8d0f587a0e11c27044f26"
+    },
+    {
+      "file": "README.md",
+      "bytes": 24384,
+      "sha256": "ce7c2dd3207114c2e7d132b0b228e60c90fc944636ce2033718d20ab91394095"
+    },
+    {
+      "file": "references/adaptive-native-location-validation.json",
+      "bytes": 17346,
+      "sha256": "c296563ae7dbf81df52f65bddc1aa7e20890b2f5688682b53ab37b6edae717cc"
+    },
+    {
+      "file": "references/adaptive-native-location.md",
+      "bytes": 3394,
+      "sha256": "b191f30d93b53142149ff9b9f0b1315d1a892e1b6e00f578853fa715dc5fff78"
+    },
+    {
+      "file": "references/bounded-edits.md",
+      "bytes": 4123,
+      "sha256": "60e644df8ddb4c314bdb4c9d9f6013bda2426fcd143ee8a411e3bc317eddc56f"
+    },
+    {
+      "file": "references/compatibility-capacity-resolution.json",
+      "bytes": 86300,
+      "sha256": "d4b452862bfa7681adbe04e7731198a2753f15e8a3184fefbd1685a6c65287b7"
+    },
+    {
+      "file": "references/compatibility-completion-validation.json",
+      "bytes": 17177,
+      "sha256": "1d3d7ca616390b7c605542f29d3b997d44d00ead002887226152c4392015fe51"
+    },
+    {
+      "file": "references/compatibility-completion.md",
+      "bytes": 3706,
+      "sha256": "04bec3f8dde2b97847472c43795756c1f30cee5ac22951e6a40e48e61eee3ba5"
+    },
+    {
+      "file": "references/compatibility-resolution-validation.json",
+      "bytes": 24123,
+      "sha256": "3a7d1a78db110193740ebbcde7a00cc45fe8622a3e1ed89f71bf7e4414690d96"
+    },
+    {
+      "file": "references/compatibility-resolution.md",
+      "bytes": 7820,
+      "sha256": "a1c0d4bfec248f1642718abe6edb4f4fc6a5cebb8c47b9205013a19b1ceb41ec"
+    },
+    {
+      "file": "references/cross-build-compatibility.md",
+      "bytes": 4561,
+      "sha256": "dbeb49431dda94edad1df615e6fe7cf05dd942511c53bddd3095f7d6ec259dc5"
+    },
+    {
+      "file": "references/cross-build-fixes-validation.json",
+      "bytes": 63842,
+      "sha256": "19a89eb2bf99a72941997b70068fb67fc935fcf4e2743ac30ffc6e3cf70ff9d0"
+    },
+    {
+      "file": "references/database-and-transactions.md",
+      "bytes": 10019,
+      "sha256": "3e402a71ed4a2270c721bed9e72af46191dabefbcc9efcd536fc303cdc8e3ed7"
+    },
+    {
+      "file": "references/device-variables.md",
+      "bytes": 1876,
+      "sha256": "826acc6b21162f8f11457f932f581d1ccf48d5f4199264d225ae48d60866cfe6"
+    },
+    {
+      "file": "references/driver-dependencies.md",
+      "bytes": 3393,
+      "sha256": "cb5973161df16fb908a89b4ee64457ca9803772312eec460caa8e59e06a94cb2"
+    },
+    {
+      "file": "references/environment-and-tools.md",
+      "bytes": 9379,
+      "sha256": "5f960c0dce44e728f568877ae955c80383e1e88ae84b1cacf2b7acfcfa2a3ce1"
+    },
+    {
+      "file": "references/installation-validation.json",
+      "bytes": 2204,
+      "sha256": "792747a5d33c33cc59e55cffd616a766a0cfaf7793bae4b5e1759a158d9809d3"
+    },
+    {
+      "file": "references/local-review-delivery.md",
+      "bytes": 4155,
+      "sha256": "57b61b51d23a306fa415990bc19176630870b0b477389a841542ebbf6147331a"
+    },
+    {
+      "file": "references/local-validation-20261120.md",
+      "bytes": 27052,
+      "sha256": "9f8934455deb05b6e5a2f0038ceb8a745bbe04088a481195692f88817311f126"
+    },
+    {
+      "file": "references/native-check-result.md",
+      "bytes": 3422,
+      "sha256": "feb09e3722ee5fa1c296e1cf34a086f9105f36073a0f2dd08098e50a1208839e"
+    },
+    {
+      "file": "references/native-delivery-status.json",
+      "bytes": 9938,
+      "sha256": "3a04b6266daa2c271ceb21bb2374c4e1fe12663cc35aa419c4252ce5f86f97a0"
+    },
+    {
+      "file": "references/native-ui-validation.json",
+      "bytes": 5954,
+      "sha256": "346e4032020850027110e036f9fd85f1c35034b6bd99452f11735bcca8641193"
+    },
+    {
+      "file": "references/native-ui.md",
+      "bytes": 10087,
+      "sha256": "33b59624dee69ba2f0d50ada4c1fa03925fd1c8dc63bd1a67025a90371a00006"
+    },
+    {
+      "file": "references/offline-animation-edits.md",
+      "bytes": 5763,
+      "sha256": "9c3d1f96e53d6b228c822ee9e8ee6990ea6cb02e88aa4cf383b36044f35a66cf"
+    },
+    {
+      "file": "references/offline-factories.md",
+      "bytes": 37479,
+      "sha256": "bd0ef9c953a846ccb429c6a407d4c2980b645828242792623b194bea8c35dc67"
+    },
+    {
+      "file": "references/offline-parity-validation.json",
+      "bytes": 9363,
+      "sha256": "7e24e57b26e214e68544e210765e0478456fe6cd369245928a5f5aec5d980bfa"
+    },
+    {
+      "file": "references/offline-performance.md",
+      "bytes": 7421,
+      "sha256": "37e2a2be19cf2f45be7388bfc37e261f0f0acfc668bda25d306ae04860199bbd"
+    },
+    {
+      "file": "references/offline-picture-library.md",
+      "bytes": 4712,
+      "sha256": "6fa96a646ffa3dd32f9c20cc7acb50dae7dd49a90200b0e69503233b09bacb31"
+    },
+    {
+      "file": "references/performance-validation.json",
+      "bytes": 4084,
+      "sha256": "4a827d7412a0bc93c97c603710511f747cbf15f5dfef0cd87d8f1b3de358dc20"
+    },
+    {
+      "file": "references/pitfalls-and-validation.md",
+      "bytes": 5106,
+      "sha256": "6e5cb97b07c07fed6b4876590419b6aad0ff8fdb024ee50e56a3bd60c91b6b51"
+    },
+    {
+      "file": "references/plc-handoff.md",
+      "bytes": 6707,
+      "sha256": "05f5d9b212b2dbc86ad1f8d4cc63679370834b97850edbf9f4b28bdd4c4a812b"
+    },
+    {
+      "file": "references/portability-review.md",
+      "bytes": 5498,
+      "sha256": "2568875411494ba3960e14e01e7dc954d18b308aa954da45a96acbd8a70b6f5b"
+    },
+    {
+      "file": "references/portable-online-validation.json",
+      "bytes": 41902,
+      "sha256": "5ec851da15b12580118984f15e6c6f087a474fde9f010340bb842f05e6f018bc"
+    },
+    {
+      "file": "references/portable-online.md",
+      "bytes": 6198,
+      "sha256": "9dad3cf5d5cd065f5926e9fc329199da4ad8d9db4cc8fb9c6bf0c146766b358c"
+    },
+    {
+      "file": "references/pro-adapter.md",
+      "bytes": 4072,
+      "sha256": "5a2736ba1aa8a6fa857ac0a2827c3f934da879ffe22ecc9b221fa739ad466794"
+    },
+    {
+      "file": "references/pro-animation-editing.md",
+      "bytes": 6685,
+      "sha256": "936162b27139a4e58300ffab2219218690c5a31d0f3bf34592ccd8232b58803a"
+    },
+    {
+      "file": "references/pro-native-batching-validation.json",
+      "bytes": 2513,
+      "sha256": "96e34ace86e19abb45941900fb9ec70e4a4f2852c8dbb5d766ea498532029d68"
+    },
+    {
+      "file": "references/pro-native-binary-compatibility.md",
+      "bytes": 3533,
+      "sha256": "5d7436a7d27c1a2f87a3927748b0219a6913d99b753ce88a1452408445503883"
+    },
+    {
+      "file": "references/pro-native-build-admission-validation.json",
+      "bytes": 2452,
+      "sha256": "a075134e4958649d0b934893bd0e1b4df7f7be776b509dc9e2fd1e8e223b5b60"
+    },
+    {
+      "file": "references/pro-native-compact-path-validation.json",
+      "bytes": 1076,
+      "sha256": "4afc3845184e4ef69b8973796ede02e4ab8e72eaa23376bf97fb76e470590e9d"
+    },
+    {
+      "file": "references/pro-native-deployment.md",
+      "bytes": 23518,
+      "sha256": "0a9a887c3079f2fe4d735df6631ea766b7d26b11229d07a6315bb8afec13f7b7"
+    },
+    {
+      "file": "references/pro-native-device-reopen.md",
+      "bytes": 2825,
+      "sha256": "1e88a84cc631646873d1f8975c88f5d47145c30d4ca434f7f77863b7bbb63059"
+    },
+    {
+      "file": "references/pro-native-dynamic-functions-validation.json",
+      "bytes": 39627,
+      "sha256": "02ce7d131f37d9c714a4d0562e8095f08d98dc48a4373a7cd94cb78b227412a5"
+    },
+    {
+      "file": "references/pro-native-dynamic-functions.md",
+      "bytes": 4865,
+      "sha256": "4c36fb952fa88d6c5db6b8d4933f6374824bfd16584fd8dc9e065b949634e0bb"
+    },
+    {
+      "file": "references/pro-native-engineering.md",
+      "bytes": 17087,
+      "sha256": "8b2e0e46c4ea13a03756108d502dbcd675a842cecb9055c6da571ad345fc2ed4"
+    },
+    {
+      "file": "references/pro-native-flow-validation.json",
+      "bytes": 6126,
+      "sha256": "fb4bbee3b107dae1ec912e4fffcd5a61930aff3a03b7a6229cbbb071f42dc3d1"
+    },
+    {
+      "file": "references/pro-native-page-plan.md",
+      "bytes": 18848,
+      "sha256": "2e2ad0be8549c9e7b1aa62f171d823b86020443e282071b4c90b37438e07212f"
+    },
+    {
+      "file": "references/pro-native-page-update-validation.md",
+      "bytes": 4087,
+      "sha256": "480424a2e9bd356f0ae02285b9abd4ccfbc34f7ce84f70b84a464c1e0d4015d9"
+    },
+    {
+      "file": "references/pro-native-performance-validation.json",
+      "bytes": 1993,
+      "sha256": "91c215441437cbf07bdf3f1a59fde34896311415852126abc1d7ca736bb9cb36"
+    },
+    {
+      "file": "references/pro-native-performance.md",
+      "bytes": 9732,
+      "sha256": "77cc6bb670b9c1d66df1a0d3eec61c353e1f941cd7cb19a4f777f2040efca399"
+    },
+    {
+      "file": "references/pro-native-pipeline-validation.json",
+      "bytes": 2935,
+      "sha256": "ef7777243869d397b5dfc741c6cf312174e9c032a721ef8eeb2470930b5dafb5"
+    },
+    {
+      "file": "references/pro-native-pipeline.md",
+      "bytes": 5476,
+      "sha256": "907e2d1807a98a893a2ff82d0b1af99a92f1caa84ad5bc5a169dc10b8ad083db"
+    },
+    {
+      "file": "references/pro-native-portability-validation.json",
+      "bytes": 7086,
+      "sha256": "5c6d43cdc9caf99afc15f8243e3b2d6649c18cc6a92adb6dad5fc450ba2c2390"
+    },
+    {
+      "file": "references/pro-native-ui-increment-validation.json",
+      "bytes": 1572,
+      "sha256": "d57cc88bee9797c843206b077b02e42b7b9664f6b47d3196d2224ad43cd1361d"
+    },
+    {
+      "file": "references/pro-native-ui-rules.json",
+      "bytes": 7658,
+      "sha256": "f616e418c84a921500955ba594fb56a700e013839a51f28724ed301ab4a98ba6"
+    },
+    {
+      "file": "references/pro-native-ui-workflow.md",
+      "bytes": 19906,
+      "sha256": "21a8e58698759866c428ab78aa2a9c63a82a23899edfdfd1f74115f5d50ae5a4"
+    },
+    {
+      "file": "references/project-profile.md",
+      "bytes": 7096,
+      "sha256": "7bbcfe7bf9224ae2f12334c1b3297c7f8f266dc6eec18ae17a780fcde7dca466"
+    },
+    {
+      "file": "references/recipes-and-preview.md",
+      "bytes": 4791,
+      "sha256": "7a6c4a1f22349e7fd193da34a3ef8f8ed8f9de1e4f08f53bc85041c6c18c8a24"
+    },
+    {
+      "file": "references/source-provenance.json",
+      "bytes": 45459,
+      "sha256": "d165984e1d92b74a8082a73faa0bee3ed925b7a8341c3c63409aacba06319589"
+    },
+    {
+      "file": "references/state-resource-edits.md",
+      "bytes": 9812,
+      "sha256": "15bd83136129f31989ac04a4585432d15935b83d316e7d8e3e026bd2b001a82a"
+    },
+    {
+      "file": "references/statistics-and-export.md",
+      "bytes": 5265,
+      "sha256": "206838ea72e9a370413811c43817ff59fa955f6130aba7b2f56111c3f66cc52d"
+    },
+    {
+      "file": "references/stu-native-engineering.md",
+      "bytes": 25485,
+      "sha256": "e34f1a01a8d7d1b2e70b4155e28359b81df190eba3ffa5cd193f6e640d57f610"
+    },
+    {
+      "file": "references/tool-history.json",
+      "bytes": 2433,
+      "sha256": "aea768025e9550e1e3f37fca6d8278ecb112514d3527baf5cbdaa2c566ee80b7"
+    },
+    {
+      "file": "references/turnkey-bootstrap-validation.json",
+      "bytes": 2566,
+      "sha256": "0fcb2bb51813c30a4a566ee3b63a7a9dba4faa9ed1e84597de8519baf4ce6da6"
+    },
+    {
+      "file": "references/turnkey-start-zh.md",
+      "bytes": 8225,
+      "sha256": "de1a1e7b80d38d41e52021bd9224c9a4e21db823a64b09a9210a1d4e490c330e"
+    },
+    {
+      "file": "references/turnkey-third-party.md",
+      "bytes": 2158,
+      "sha256": "7eb75b205231553a848580b4b9b8c211e39c418dcd2969561e14ade493513023"
+    },
+    {
+      "file": "references/turnkey-update-zh.md",
+      "bytes": 4505,
+      "sha256": "4e31398e1d1278aba7950b6e950e8ec6a61da6081faca9aa6e110aa0e1614a77"
+    },
+    {
+      "file": "references/turnkey-validation.json",
+      "bytes": 3220,
+      "sha256": "106d7556b99b364ced0139e6710bcef6a89e3ca95f65d2019698df4b4ac57b9f"
+    },
+    {
+      "file": "references/ui-tools.md",
+      "bytes": 9265,
+      "sha256": "d3801deb17d8af019c0b880fb456bf3e3ee9981ad3219c9c5ac27f4707d31475"
+    },
+    {
+      "file": "references/unified-validation.md",
+      "bytes": 8845,
+      "sha256": "de6117063d7163665b33141dcb4fcbf0531f038efd737c34911716e4578f1136"
+    },
+    {
+      "file": "references/validation.json",
+      "bytes": 18535,
+      "sha256": "41ab37f7a87111e94bbf6a71ca98453f06fca8ec90a81419cb0f6251c85f14d4"
+    },
+    {
+      "file": "ROADMAP.md",
+      "bytes": 4204,
+      "sha256": "45eec6468f179098c227c2d7c489448088bddfb9148181cf2aa32710e7973a82"
+    },
+    {
+      "file": "run.ps1",
+      "bytes": 7727,
+      "sha256": "e80b26cb59fb079e68e062286dc5d323c02f1a8e45b00befc218e4e6b88da22a"
+    },
+    {
+      "file": "scripts/ace-runtime.ps1",
+      "bytes": 7436,
+      "sha256": "d80a3686b47c565b49aafe10bb7bb8e389f396a28490513b1cf5dc3f207ba0cc"
+    },
+    {
+      "file": "scripts/ace_probe.py",
+      "bytes": 1505,
+      "sha256": "b3e6dbfc46d61cb16d5a77e324035f4e442e3e28ad01722bd7fa92f753124864"
+    },
+    {
+      "file": "scripts/apply_turnkey_update.py",
+      "bytes": 8295,
+      "sha256": "c07c4f815ea36fdf4d589c9e68fb9f8c1ceb091a2d61794557c2207d5d777845"
+    },
+    {
+      "file": "scripts/audit_public_content.py",
+      "bytes": 16767,
+      "sha256": "17e9e30223a73fc8bbe8747aa2690588a1b5a4786aea04523799d523d070e054"
+    },
+    {
+      "file": "scripts/build_local_candidate.py",
+      "bytes": 10959,
+      "sha256": "96868ac974d7f937569a956f9cb7d2d4ac00c1e06b633b6ac716842b2f1bb70d"
+    },
+    {
+      "file": "scripts/build_release.py",
+      "bytes": 4163,
+      "sha256": "29b2c67c26c09602a295c093e56f908cd002f4b9da9f1765c755a29dbf5eeabd"
+    },
+    {
+      "file": "scripts/build_turnkey_bundle.py",
+      "bytes": 10119,
+      "sha256": "eba0640c802a97ff13095ed6ac2849498d402f3d55ecf26f614d611fdc3b6b5b"
+    },
+    {
+      "file": "scripts/build_turnkey_tools.ps1",
+      "bytes": 1477,
+      "sha256": "563e208a22e4f499f2e7df730c270f86821a249feb70d778bdd4ca5aded52613"
+    },
+    {
+      "file": "scripts/build_turnkey_update.py",
+      "bytes": 12381,
+      "sha256": "7edb90e0ccdf900bd534f31f5bbbb414892731b15fe062e5e479d406bdff09a0"
+    },
+    {
+      "file": "scripts/check_powershell.ps1",
+      "bytes": 944,
+      "sha256": "7af8351027a23cf0c9a935d4db4f9c8b93429c61c526601018d4b5f1cc15cdce"
+    },
+    {
+      "file": "scripts/check_repository.py",
+      "bytes": 6291,
+      "sha256": "45b7209f2b5b5cca1e9db5d8b259283519a2175cd6e6d04e7441fb5bd4b4663a"
+    },
+    {
+      "file": "scripts/native/animation_edits.py",
+      "bytes": 21201,
+      "sha256": "dd8d0f7110a0c11c1b4253a22a7cf83b398c1262a2c0e799536ecde3d464adf4"
+    },
+    {
+      "file": "scripts/native/control_geometry.py",
+      "bytes": 2601,
+      "sha256": "38cc10289fcfc935893001558f86497494997175f2b0fec882d4312328a2a851"
+    },
+    {
+      "file": "scripts/native/control_patch.py",
+      "bytes": 17010,
+      "sha256": "fc88c691f658c8eb47b1859dd1a9bb77e55774153f3a5cf859a283ceebe09f19"
+    },
+    {
+      "file": "scripts/native/mcgs_family.py",
+      "bytes": 728,
+      "sha256": "c82d3fc6647a26f96b9bd5b75a20d5fecf6e85ff5f886de3ad4bef5141df74d8"
+    },
+    {
+      "file": "scripts/native/mcgs_native_zip.py",
+      "bytes": 2422,
+      "sha256": "93f48040d4569893252977e6f4564c2d7c724ed6eecd20810fb2b10f45011ee0"
+    },
+    {
+      "file": "scripts/native/mcgs_recipe_strategy.py",
+      "bytes": 16914,
+      "sha256": "ee114e3312c4fac3df4cf06f99ce5feec413060850fbaa73c4fdd7fd87a8b315"
+    },
+    {
+      "file": "scripts/native/mcgs_text.py",
+      "bytes": 617,
+      "sha256": "a64ece109374ddb2d1daf101eb05e7b13e031634aeb7dec816873a9eb16abe6d"
+    },
+    {
+      "file": "scripts/native/mcs_button_control.py",
+      "bytes": 14119,
+      "sha256": "7a34245ac33f60f19f87890c57c461ae5c0b44a2be87158bb746565e6fff2ee1"
+    },
+    {
+      "file": "scripts/native/mcs_file_browser.py",
+      "bytes": 2394,
+      "sha256": "dccc4ac50da58442f80322609dea81427517b9bc4c427427720e694a4e7103a3"
+    },
+    {
+      "file": "scripts/native/mcs_input_text.py",
+      "bytes": 15498,
+      "sha256": "27f2f0ca2c0af9633df52c205d3a4d9b73a18c7a7ee5a19ee6249eca2ef0f6f6"
+    },
+    {
+      "file": "scripts/native/mcs_plugin_controls.py",
+      "bytes": 5445,
+      "sha256": "4283e1ca54cd62d0ac55ee2f9d781a613ec7f89c4598b8b3767073257c669890"
+    },
+    {
+      "file": "scripts/native/mcs_recipe_association.py",
+      "bytes": 3730,
+      "sha256": "639d522252590610fbef33170133fa2d8e3a97b9891b2ad68251e56b5cd73304"
+    },
+    {
+      "file": "scripts/native/mcs_window_archive.py",
+      "bytes": 9809,
+      "sha256": "0a3e12b42cc6ebcfbe6345dc164a8eee8b5bc73e2222868895470e6b28ed224c"
+    },
+    {
+      "file": "scripts/native/metadata_layout.py",
+      "bytes": 1944,
+      "sha256": "70ab872e131b7cbe9744a2f5c533858d5568d0f4039bcc7eac97703a0a0f1974"
+    },
+    {
+      "file": "scripts/native/picture_resources.py",
+      "bytes": 22123,
+      "sha256": "e6aae9a73415376d01e868d6102741c12332f5493aa66f6ccbeb7688d3e40d1e"
+    },
+    {
+      "file": "scripts/native/project_family.json",
+      "bytes": 87,
+      "sha256": "c615610c3d5b3443c3e6e5deda706c2da1afe91266ace416b7633e886f36bebb"
+    },
+    {
+      "file": "scripts/native/原生界面样式.py",
+      "bytes": 21412,
+      "sha256": "87237aaf58b75d22be4bf7858c8d97c11a9d5083d73e9a1cc7fc981a5e413591"
+    },
+    {
+      "file": "scripts/native/原生趋势样式.py",
+      "bytes": 15879,
+      "sha256": "2dfe68d65a436f8792758fc45df2289488bb90886113b37ce7419a3e39f40c64"
+    },
+    {
+      "file": "scripts/native/可见动画归档.py",
+      "bytes": 7136,
+      "sha256": "9da472a08330f9318a38fc1f24572b592b5280d64db747dbea345b90ee674f54"
+    },
+    {
+      "file": "scripts/native/对象归档.py",
+      "bytes": 7322,
+      "sha256": "d5687315e0f3bf65a0922bd35c44f42db9eb5e34b0fc3bfd290fb00e8d6d94ee"
+    },
+    {
+      "file": "scripts/native/当前存盘浏览样式.py",
+      "bytes": 32556,
+      "sha256": "1e2ef63459341f20c01a2beacb9ce3c1ccff77f40803c57c81331568462d0bcb"
+    },
+    {
+      "file": "scripts/native/报警表原生样式.py",
+      "bytes": 5923,
+      "sha256": "4e13c533a9d400c7a0d707410a5aff3a5545ff532babf4a0c67c59c440776e4c"
+    },
+    {
+      "file": "scripts/native/旧下拉框与历史表样式.py",
+      "bytes": 8752,
+      "sha256": "e7eed144873271ca43c76cac8935a39b971760c4cde4f74f9e3502ac38d2d769"
+    },
+    {
+      "file": "scripts/native/窗口事件归档.py",
+      "bytes": 13864,
+      "sha256": "f692a999d6293bcf0dcfd8c468f6c90a75e921770cabff7563de448000fe6638"
+    },
+    {
+      "file": "scripts/native_check_result.py",
+      "bytes": 10735,
+      "sha256": "424a4a5620b668fa75811a20141d7c11f5b8f0d640bf894c42892fc2dcae96fe"
+    },
+    {
+      "file": "scripts/native_tool.py",
+      "bytes": 42790,
+      "sha256": "9f22d2eb59a9cc3f8c2d55fcb74916235a5e3d3beed23dbb641b06d6e09306ab"
+    },
+    {
+      "file": "scripts/native_ui_rules.py",
+      "bytes": 14728,
+      "sha256": "7bd5b2ef33e948d243a4bbbad2c17d50b0d278e692f0bda436ba1eb79e2a1e18"
+    },
+    {
+      "file": "scripts/pro_animation_plan.py",
+      "bytes": 25796,
+      "sha256": "5553a44e5e6734732f595983da898a91eae5cf681ab69512174216c091b7bbe7"
+    },
+    {
+      "file": "scripts/pro_hwnd.py",
+      "bytes": 8467,
+      "sha256": "ed11aa4d459249dd3973b39638935c65fee152c8451bd54b637c4a0d032afbc4"
+    },
+    {
+      "file": "scripts/pro_native_doctor.py",
+      "bytes": 11628,
+      "sha256": "c12678b6a6b27ccaf52ba80b92552c2758af600a3555cac3cf2c0345187c73cb"
+    },
+    {
+      "file": "scripts/pro_native_engineering.py",
+      "bytes": 614,
+      "sha256": "377071a2eec5d77f49024f1a2e27f58e11c57ea45af498e99047d47119a8e936"
+    },
+    {
+      "file": "scripts/pro_page_plan.py",
+      "bytes": 14360,
+      "sha256": "29d3e596fa253f60a12c7a8c79eabfc660812344d3521de8b349df758e7cd0ba"
+    },
+    {
+      "file": "scripts/project-family.ps1",
+      "bytes": 2342,
+      "sha256": "4e8791ffc29c02c0217a3242673f654d29c48b31c3b91e2638857ddb3526e5d3"
+    },
+    {
+      "file": "scripts/read_check_result_rows.ps1",
+      "bytes": 6810,
+      "sha256": "e5df3e7a3422ce582e7b49041b7fd237628a1a9db98d8166293c922906fe9f0f"
+    },
+    {
+      "file": "scripts/requirements-tests.txt",
+      "bytes": 158,
+      "sha256": "00154e6c20844d8e2c233aa17efd80068892e4f84d717b82e1794a192c84c894"
+    },
+    {
+      "file": "scripts/stu_native_client.py",
+      "bytes": 111650,
+      "sha256": "42bbcea635cdc44c182bdf4688eacb62a5611e5b8966f0ce5fb278f3c7e438ed"
+    },
+    {
+      "file": "scripts/stu_project.ps1",
+      "bytes": 24805,
+      "sha256": "4b75b3099b5bceea4a2866349c9e0da689f31b4e90124a46393e85002e18184d"
+    },
+    {
+      "file": "scripts/stu_project_lifecycle.py",
+      "bytes": 4309,
+      "sha256": "5739871467b8bb97a13699587d151f1852e65b8df0e35fbe34d7a5c62a3fb851"
+    },
+    {
+      "file": "scripts/test_native_abi_cache.py",
+      "bytes": 12485,
+      "sha256": "1c3c03c87397e3394559ff6accc93c273266b8a7b1f6f1b392085defad21c8ca"
+    },
+    {
+      "file": "scripts/test_native_check_result.py",
+      "bytes": 5760,
+      "sha256": "cbb77d298a6a49ac2c0543740f69ab3d3ada12f2d89a738c6382f939e204d41d"
+    },
+    {
+      "file": "scripts/test_native_clone_batch.py",
+      "bytes": 22078,
+      "sha256": "532c657efc886af3a5ca86cf49a9642f1522a2774b9b8544d82ab77794224302"
+    },
+    {
+      "file": "scripts/test_native_group_layout.py",
+      "bytes": 8092,
+      "sha256": "3961aa946eaa5881ee7646676a365bc9e11fe8b63c3975e76a3e5c9bfdbef52e"
+    },
+    {
+      "file": "scripts/test_offline_adapters.py",
+      "bytes": 7142,
+      "sha256": "3ee388363f2f928aca5042f1df27f8b41b5b166df6ab2842d4c189d6614fb939"
+    },
+    {
+      "file": "scripts/test_offline_alarm.py",
+      "bytes": 14969,
+      "sha256": "6f6295c15252b4be366af46525f44001082514af15a53fe767663fb493462a49"
+    },
+    {
+      "file": "scripts/test_offline_animation_edits.py",
+      "bytes": 16141,
+      "sha256": "8daa73da1f4b8203413e5d947925d8bc21baaedc05cd6564b2c7e43384ab5d80"
+    },
+    {
+      "file": "scripts/test_offline_group_moves.py",
+      "bytes": 3124,
+      "sha256": "b9a3c6c5e227ae1cde296ccdf840a14f30e9bf02c31601ca011d443490785d65"
+    },
+    {
+      "file": "scripts/test_offline_picture_library.py",
+      "bytes": 22540,
+      "sha256": "782ee740515ac902124721a0a49a39e7f33ee1dcf170296cde2eb4182a9b57d8"
+    },
+    {
+      "file": "scripts/test_offline_program_recipe.py",
+      "bytes": 61282,
+      "sha256": "4c634561450fc9e1cce4b460d4c88ad825a305ef91d6df7692595614299d7f80"
+    },
+    {
+      "file": "scripts/test_offline_structure.py",
+      "bytes": 93538,
+      "sha256": "616b07026ce1ec234ef1bb81583b429de510f4d70ce189cbdb1238ef04e1ec0e"
+    },
+    {
+      "file": "scripts/test_pro_animation_plan.py",
+      "bytes": 19215,
+      "sha256": "e63197889090ae9233c7328e7a4fdcdc2b12186518ffd34bd2317c1c636c42b3"
+    },
+    {
+      "file": "scripts/test_pro_hwnd.py",
+      "bytes": 18661,
+      "sha256": "a3ed43e389163b08628a080e566249c64ded2408fedb8f905584b7b5d9106a56"
+    },
+    {
+      "file": "scripts/test_pro_page_plan.py",
+      "bytes": 51932,
+      "sha256": "97412072edc1cfe84fd01e3563ae4f4b5e725a99acefeda737d9220b6f5ad3db"
+    },
+    {
+      "file": "scripts/test_public_content_audit.py",
+      "bytes": 8676,
+      "sha256": "2a00c8ba141fbaad762885ce4f60174f6a8c923ae09822376b0354e800f1ef1c"
+    },
+    {
+      "file": "scripts/test_state_resources.py",
+      "bytes": 25500,
+      "sha256": "c9fd892d4bdf6656502f3196a5cc650957f6c615cbbf69545ae91713ba8ced36"
+    },
+    {
+      "file": "scripts/test_stu_factory.py",
+      "bytes": 43935,
+      "sha256": "0837539e1ec55d6e9cb82fb587f3dab5271a719afce09e37f64aa6329e2d87e1"
+    },
+    {
+      "file": "scripts/test_stu_native_client.py",
+      "bytes": 100047,
+      "sha256": "19b26f31f947fa7c54754520d342c98ffd55684acaf5522d809f7c5afabb91d1"
+    },
+    {
+      "file": "scripts/test_turnkey_bundle.py",
+      "bytes": 14597,
+      "sha256": "c1ba82b993a6369a8de512b84f1a8b9c3cea6da887e17db0e4252dbc229beed4"
+    },
+    {
+      "file": "scripts/test_turnkey_delivery.py",
+      "bytes": 41987,
+      "sha256": "4e68cd234a616db4a2cc332d156e819d94c9306aec886e243272ce01524720bc"
+    },
+    {
+      "file": "scripts/test_turnkey_launcher.py",
+      "bytes": 1661,
+      "sha256": "aa85670c415a9e976b9a254e6b5ad3bc57fe4040acb5fe9e5b22b2701dc6d98f"
+    },
+    {
+      "file": "scripts/test_turnkey_publisher_assets.py",
+      "bytes": 11955,
+      "sha256": "884a720a4c1d460cdb7bfa8cc78ddc32a8280fe61bc90398e410ffcdc61d3bcb"
+    },
+    {
+      "file": "scripts/turnkey.py",
+      "bytes": 51544,
+      "sha256": "823c598d07174105d9e9310c78b0667b541b0272d022b8d9bbba8acf5aecaaa5"
+    },
+    {
+      "file": "scripts/turnkey_bundle.py",
+      "bytes": 22905,
+      "sha256": "a09275601477ae419538393349bdaee1c9eb12df37b833dab009aac1a65c276b"
+    },
+    {
+      "file": "scripts/turnkey_delivery.py",
+      "bytes": 11302,
+      "sha256": "cc623cc0be0b62ee9f0c6f49a5d054ff60f55f6b0b122826a030435850eb0219"
+    },
+    {
+      "file": "scripts/turnkey_installation.py",
+      "bytes": 60244,
+      "sha256": "f55fc8e4dd106eb1f5baf5187ca1b96d87005a29304e88b5c3089f48c58d8759"
+    },
+    {
+      "file": "scripts/turnkey_publisher_assets.py",
+      "bytes": 5277,
+      "sha256": "64120c19dfa54a5d694ac22f01088c73eaaf4d348f38513bb58d4d5fe63fde55"
+    },
+    {
+      "file": "SKILL.md",
+      "bytes": 24006,
+      "sha256": "40d3133d6a57d0837c8fff91997ad8eb1a330657b76ba69ecffc285ba20ac7f6"
+    },
+    {
+      "file": "tools/mcgs_ui.py",
+      "bytes": 58024,
+      "sha256": "b67b87c17f7cb769a56590dce4950906f9a217a99e65d1224b1b866902ada31e"
+    },
+    {
+      "file": "tools/文字容纳检查.py",
+      "bytes": 6810,
+      "sha256": "0b40cd36dfa7317f8d91545ee5b4dfbf31688b7c054d2198b1ab538abb9e45df"
+    },
+    {
+      "file": "tools/新增窗口事务.ps1",
+      "bytes": 14620,
+      "sha256": "db558e545ab5bca0633286b33f3a90a96096832c0947eeca9fd8baaff6cb938b"
+    },
+    {
+      "file": "tools/样式规格应用.py",
+      "bytes": 11074,
+      "sha256": "35a8d8dc4e85e0112398cf3fc6034bbcc1779067f37171c11a9bbe201199e46b"
+    },
+    {
+      "file": "tools/示例/导航激活规则示例.json",
+      "bytes": 166,
+      "sha256": "f87fe38c63d022f4376befb962f9e7ee7db0df4a11543193332cd90fe45d74ba"
+    },
+    {
+      "file": "tools/示例/示例_在窗口上叠矩形.py",
+      "bytes": 1339,
+      "sha256": "3127f6a8303103a5e16d6639f30b368c4da9eade4c3413074cd4e2ba10681324"
+    },
+    {
+      "file": "tools/示例/示例_新建页面.py",
+      "bytes": 2507,
+      "sha256": "36080ce2e01c04821b1d0d6ca2ff9f7f6cc2faf07b3a63d3494c8d6fcab0fad5"
+    },
+    {
+      "file": "tools/示例/示例_样式规格.py",
+      "bytes": 2053,
+      "sha256": "631f0cfba91a70a9311923fd13bf06b03c145023180e9116d80f561e98528446"
+    },
+    {
+      "file": "tools/离线预览.py",
+      "bytes": 49965,
+      "sha256": "a6df6d78fe1cf116df692d4925520e403597c49cccfd07f7417aeae06751f9d3"
+    }
+  ]
+}

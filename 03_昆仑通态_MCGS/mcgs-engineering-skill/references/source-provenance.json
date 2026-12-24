@@ -1,0 +1,789 @@
+{
+  "schema": 1,
+  "vendor_binaries_included": false,
+  "current_project_account_values_included": false,
+  "original_pro_template_password_fields_all_empty": true,
+  "files": [
+    {
+      "file": "scripts/native/mcs_window_archive.py",
+      "source": "离线实施/20261016_配方分段/离线改写工具/窗口与控件/mcs_window_archive.py",
+      "source_sha256": "2ae15141920b3488230deaab12d090cf81ce9a71c9bee09e613281c06da7e3cc",
+      "packaged_sha256": "4281765edaf1d044ef4e14198d5e0a3a2d11680ca0b8c08f0e5076182306da31",
+      "adaptation": "Flat relative imports; removed project-specific audit/factory entry points requiring private sample files. Codec classes remain.",
+      "removed_functions": [
+        "audit_exports"
+      ],
+      "adaptation_20261030": "Unified Stu/Pro content-based adapters, bounded editing and native runtime fixes; see unified-validation.md."
+    },
+    {
+      "file": "scripts/native/mcs_plugin_controls.py",
+      "source": "离线实施/20261016_配方分段/离线改写工具/窗口与控件/mcs_plugin_controls.py",
+      "source_sha256": "dec9bdecc8d19781d5f1a21a035584b539b2d2b10f4c9aeff2d0b01a97b0596b",
+      "packaged_sha256": "4283e1ca54cd62d0ac55ee2f9d781a613ec7f89c4598b8b3767073257c669890",
+      "adaptation": "Flat relative imports; removed project-specific audit/factory entry points requiring private sample files. Codec classes remain.",
+      "removed_functions": [
+        "recipe_template",
+        "xy_template",
+        "create_recipe",
+        "create_xy",
+        "create_editable_recipe",
+        "create_combined_xy",
+        "audit_xy",
+        "audit_recipe"
+      ],
+      "adaptation_20261030": "Unified Stu/Pro content-based adapters, bounded editing and native runtime fixes; see unified-validation.md."
+    },
+    {
+      "file": "scripts/native/mcs_recipe_association.py",
+      "source": "离线实施/20261016_配方分段/离线改写工具/窗口与控件/mcs_recipe_association.py",
+      "source_sha256": "bc0258bde1b4b34fa7ab5319ef500d337d689b6d810cdbd1463c7908b51e6a74",
+      "packaged_sha256": "639d522252590610fbef33170133fa2d8e3a97b9891b2ad68251e56b5cd73304",
+      "adaptation": "Flat relative imports; removed project-specific audit/factory entry points requiring private sample files. Codec classes remain.",
+      "removed_functions": [
+        "load_recipe_definition"
+      ],
+      "adaptation_20261030": "Unified Stu/Pro content-based adapters, bounded editing and native runtime fixes; see unified-validation.md."
+    },
+    {
+      "file": "scripts/native/窗口事件归档.py",
+      "source": "离线实施/20261016_配方分段/离线改写工具/窗口与控件/窗口事件归档.py",
+      "source_sha256": "c5f23874a6310e419468277978bfde361eda1e8d2e1d47d3aa454bf0773d07c9",
+      "packaged_sha256": "2f091c9ce8594f1c6816d11933690de291b36356c83edc83683afe1c9b7d7013",
+      "adaptation": "Flat relative imports; removed project-specific audit/factory entry points requiring private sample files. Codec classes remain.",
+      "removed_functions": [
+        "核对样本"
+      ],
+      "adaptation_20261030": "Unified Stu/Pro content-based adapters, bounded editing and native runtime fixes; see unified-validation.md."
+    },
+    {
+      "file": "scripts/native/可见动画归档.py",
+      "source": "离线实施/20261016_配方分段/离线改写工具/窗口与控件/可见动画归档.py",
+      "source_sha256": "faba79753968b50dbb4e804e33483053e81e98303c9455a7568dbd68f53f7a03",
+      "packaged_sha256": "9da472a08330f9318a38fc1f24572b592b5280d64db747dbea345b90ee674f54",
+      "adaptation": "Flat relative imports; removed project-specific audit/factory entry points requiring private sample files. Codec classes remain.",
+      "removed_functions": [
+        "audit"
+      ],
+      "adaptation_20261029": "Shared runtime and content-based Stu/Pro adaptation; see unified-validation.md.",
+      "adaptation_20261030": "Unified Stu/Pro content-based adapters, bounded editing and native runtime fixes; see unified-validation.md."
+    },
+    {
+      "file": "scripts/native/mcgs_recipe_strategy.py",
+      "source": "离线实施/20261016_配方分段/离线改写工具/配方与策略/mcgs_recipe_strategy.py",
+      "source_sha256": "76006a31160fd287833397915339f2028effdafedaed8292dfd809ed3b2fc2ba",
+      "packaged_sha256": "ee114e3312c4fac3df4cf06f99ce5feec413060850fbaa73c4fdd7fd87a8b315",
+      "adaptation": "Flat relative imports; removed project-specific audit/factory entry points requiring private sample files. Codec classes remain.",
+      "removed_functions": [],
+      "adaptation_20261030": "Unified Stu/Pro content-based adapters, bounded editing and native runtime fixes; see unified-validation.md."
+    },
+    {
+      "file": "scripts/native/mcgs_native_zip.py",
+      "source": "离线实施/20261016_配方分段/离线改写工具/配方与策略/mcgs_native_zip.py",
+      "source_sha256": "eee3a4c5cce9deed8a5f00f783fabcf7598c1dad7f398d58dba555af87ce3b73",
+      "packaged_sha256": "93f48040d4569893252977e6f4564c2d7c724ed6eecd20810fb2b10f45011ee0",
+      "adaptation": "Flat relative imports; removed project-specific audit/factory entry points requiring private sample files. Codec classes remain.",
+      "removed_functions": [],
+      "adaptation_20261104": "Portable environment/standard archive handling; see portability-review.md and pro-native-portability-validation.json."
+    },
+    {
+      "file": "scripts/native/mcs_button_control.py",
+      "source": "离线实施/20261016_配方分段/离线改写工具/配方与策略/mcs_button_control.py",
+      "source_sha256": "ef94f663d530f018f808eff340dc970b69665ba7f238936781a1c4d062bb5f92",
+      "packaged_sha256": "c0cf3ea58b613761845359d8b747706bf31f0bbd3544bc094bfe9f66fde09c30",
+      "adaptation": "Flat relative imports; removed project-specific audit/factory entry points requiring private sample files. Codec classes remain.",
+      "removed_functions": [
+        "_template",
+        "create_button",
+        "audit_native_buttons"
+      ],
+      "adaptation_20261029": "Shared runtime and content-based Stu/Pro adaptation; see unified-validation.md.",
+      "adaptation_20261030": "Unified Stu/Pro content-based adapters, bounded editing and native runtime fixes; see unified-validation.md."
+    },
+    {
+      "file": "scripts/native/mcs_input_text.py",
+      "source": "离线实施/20261016_配方分段/离线改写工具/数据对象/mcs_input_text.py",
+      "source_sha256": "11749e53bd5e44a04b10ecdd2fbfbcd375f28e2c9b8eb3d1d127edbb52804a7f",
+      "packaged_sha256": "c11ad5359ab4df9f1a72c57e4eba6fb3b07785208a3f344014045057f3a33ecc",
+      "adaptation": "Flat relative imports; removed project-specific audit/factory entry points requiring private sample files. Codec classes remain.",
+      "removed_functions": [
+        "original_control",
+        "schema_info",
+        "create_input",
+        "create_label"
+      ],
+      "adaptation_20261029": "Shared runtime and content-based Stu/Pro adaptation; see unified-validation.md.",
+      "adaptation_20261030": "Unified Stu/Pro content-based adapters, bounded editing and native runtime fixes; see unified-validation.md."
+    },
+    {
+      "file": "scripts/native/对象归档.py",
+      "source": "离线实施/20261016_配方分段/离线改写工具/数据对象/对象归档.py",
+      "source_sha256": "c327c64f06b841fbbec27c53b2f10221514775e3216855e75f53492298d77e87",
+      "packaged_sha256": "0a15096c608b010d8a5df8bb2512a6d312197c2ecd90044ce70a1fce3e3c0204",
+      "adaptation": "Flat relative imports; removed project-specific audit/factory entry points requiring private sample files. Codec classes remain.",
+      "removed_functions": [],
+      "adaptation_20261029": "Shared runtime and content-based Stu/Pro adaptation; see unified-validation.md.",
+      "adaptation_20261030": "Unified Stu/Pro content-based adapters, bounded editing and native runtime fixes; see unified-validation.md."
+    },
+    {
+      "file": "scripts/native/原生界面样式.py",
+      "source": "离线实施/20261016_配方分段/20261021_全工程界面优化/原生界面样式.py",
+      "source_sha256": "6b919d6fb3858964b6642b0dd24e6e70994e566ae1f127709432c076ada773ef",
+      "packaged_sha256": "beb0bfa64e8360e2e012a32526ca6409b18ffde56410c6bd42d115029d760142",
+      "adaptation": "Flat relative imports; removed project-specific audit/factory entry points requiring private sample files. Codec classes remain.",
+      "removed_functions": [
+        "audit"
+      ],
+      "adaptation_20261030": "Unified Stu/Pro content-based adapters, bounded editing and native runtime fixes; see unified-validation.md."
+    },
+    {
+      "file": "scripts/native/原生趋势样式.py",
+      "source": "离线实施/20261016_配方分段/20261021_全工程界面优化/原生趋势样式.py",
+      "source_sha256": "a63763a88475ef51491474326c3ab9e0c7a2c95609346be14b0a74f09cf50459",
+      "packaged_sha256": "54a31d516a2a8b83cd6d403e3c5f0afaa13a79570adf046fc242d409d27b972d",
+      "adaptation": "Flat relative imports; removed project-specific audit/factory entry points requiring private sample files. Codec classes remain.",
+      "removed_functions": []
+    },
+    {
+      "file": "scripts/native/报警表原生样式.py",
+      "source": "离线实施/20261016_配方分段/20261021_全工程界面优化/报警表原生样式.py",
+      "source_sha256": "25919f6cf5b84eb67968fa4f8f90a183e025667389ba0f36c4b0eeb708227ed6",
+      "packaged_sha256": "4e13c533a9d400c7a0d707410a5aff3a5545ff532babf4a0c67c59c440776e4c",
+      "adaptation": "Flat relative imports; removed project-specific audit/factory entry points requiring private sample files. Codec classes remain.",
+      "removed_functions": [],
+      "adaptation_20261030": "Unified Stu/Pro content-based adapters, bounded editing and native runtime fixes; see unified-validation.md."
+    },
+    {
+      "file": "scripts/native/旧下拉框与历史表样式.py",
+      "source": "离线实施/20261016_配方分段/20261021_全工程界面优化/独立审查/旧下拉框与历史表样式.py",
+      "source_sha256": "cd137ffe57660c4e4f9b98b7e87b92ff209f5899a4b31e1e46240cdec1bb2386",
+      "packaged_sha256": "4664294c4f036d320a791fdeaeac8eed08143660b766fb6cfa9cfce6dc6917d7",
+      "adaptation": "Flat relative imports; removed project-specific audit/factory entry points requiring private sample files. Codec classes remain.",
+      "removed_functions": [],
+      "adaptation_20261030": "Unified Stu/Pro content-based adapters, bounded editing and native runtime fixes; see unified-validation.md."
+    },
+    {
+      "file": "scripts/native/当前存盘浏览样式.py",
+      "source": "离线实施/20261016_配方分段/20261021_全页可读性与存盘导出/当前存盘浏览样式.py",
+      "source_sha256": "d9707d1c2bac05cbb2e0b1186bf9db1c7d12c62ef826de80e21b2b8e8e048a69",
+      "packaged_sha256": "895eba53163a9e4c9a89ca55c4b201c845f98677e6c48222ef98d43e68494847",
+      "adaptation": "Flat relative imports; removed project-specific audit/factory entry points requiring private sample files. Codec classes remain.",
+      "removed_functions": [],
+      "adaptation_20261030": "Unified Stu/Pro content-based adapters, bounded editing and native runtime fixes; see unified-validation.md."
+    },
+    {
+      "file": "scripts/native/mcs_file_browser.py",
+      "source": "离线实施/20261016_配方分段/曲线读数与文件选择/mcs_file_browser.py",
+      "source_sha256": "37d2acc9ecfd9a218c87ad2bf72a0d5d6fb94de37a1eb5166d01a8db33c2d84c",
+      "packaged_sha256": "dccc4ac50da58442f80322609dea81427517b9bc4c427427720e694a4e7103a3",
+      "adaptation": "Flat relative imports; removed project-specific audit/factory entry points requiring private sample files. Codec classes remain.",
+      "removed_functions": [
+        "current_template",
+        "make_file_browser",
+        "evidence"
+      ],
+      "adaptation_20261030": "Unified Stu/Pro content-based adapters, bounded editing and native runtime fixes; see unified-validation.md."
+    },
+    {
+      "file": "assets/pro-3.5-cli/agents/openai.yaml",
+      "source": "mcgs-offline-engineering-skill/mcgs-offline-engineering-McgsPro-3.5.1.6963/mcgs-offline-engineering/agents/openai.yaml",
+      "source_sha256": "34b97b940fd1de5ab1c30550459a9e73a32c8ceb5c6e0bb39cd7965226cefbdb",
+      "adaptation": "Original Pro3.5 CLI preserved, vendor blank template password fields verified all empty; contains no current MCS extraction.",
+      "packaged": false,
+      "removed_on": "2026-10-29",
+      "removal_reason": "Merged into the single main skill; historical provenance retained."
+    },
+    {
+      "file": "assets/pro-3.5-cli/assets/blank-project.json",
+      "source": "mcgs-offline-engineering-skill/mcgs-offline-engineering-McgsPro-3.5.1.6963/mcgs-offline-engineering/assets/blank-project.json",
+      "source_sha256": "edac9a5489eefc952ce9720ae593b083b1e03482dff5556b441a65fd54fd8ffa",
+      "packaged_sha256": "a7bbcddecb23b71bd81ced1fb0e71237d2a89230dd9c1b11a563828bfd1da209",
+      "adaptation": "Original Pro3.5 CLI preserved, vendor blank template password fields verified all empty; contains no current MCS extraction.",
+      "adaptation_20261030": "Unified Stu/Pro content-based adapters, bounded editing and native runtime fixes; see unified-validation.md."
+    },
+    {
+      "file": "assets/pro-3.5-cli/assets/primitives.json",
+      "source": "mcgs-offline-engineering-skill/mcgs-offline-engineering-McgsPro-3.5.1.6963/mcgs-offline-engineering/assets/primitives.json",
+      "source_sha256": "21f9c832322fae823817067c6cd5d332e89e315c7e442ce60a9d5ec2b790bb4b",
+      "packaged_sha256": "94fe56dc994504df03038810de9032c2840a480f44df8d8233b91010b13a5876",
+      "adaptation": "Original Pro3.5 CLI preserved, vendor blank template password fields verified all empty; contains no current MCS extraction."
+    },
+    {
+      "file": "assets/pro-3.5-cli/examples/create.json",
+      "source": "mcgs-offline-engineering-skill/mcgs-offline-engineering-McgsPro-3.5.1.6963/mcgs-offline-engineering/examples/create.json",
+      "source_sha256": "93f2c995a7448a8e8bff9e1f16aa2963c47336ad45679b04a6ae90cca656e58c",
+      "packaged_sha256": "93f2c995a7448a8e8bff9e1f16aa2963c47336ad45679b04a6ae90cca656e58c",
+      "adaptation": "Original Pro3.5 CLI preserved, vendor blank template password fields verified all empty; contains no current MCS extraction."
+    },
+    {
+      "file": "assets/pro-3.5-cli/references/acceptance.md",
+      "source": "mcgs-offline-engineering-skill/mcgs-offline-engineering-McgsPro-3.5.1.6963/mcgs-offline-engineering/references/acceptance.md",
+      "source_sha256": "083b534583e66d343c3fc40d0def08af4b1f6d21833dd5f1e2761f4f6b471dcf",
+      "packaged_sha256": "bd1c2131d0757b87f34096011cd278e456a2cad44af67024f98ffb977584a2ca",
+      "adaptation": "Original Pro3.5 CLI preserved, vendor blank template password fields verified all empty; contains no current MCS extraction.",
+      "adaptation_20261029": "Shared runtime and content-based Stu/Pro adaptation; see unified-validation.md.",
+      "adaptation_20261030": "Unified Stu/Pro content-based adapters, bounded editing and native runtime fixes; see unified-validation.md."
+    },
+    {
+      "file": "assets/pro-3.5-cli/references/editing.md",
+      "source": "mcgs-offline-engineering-skill/mcgs-offline-engineering-McgsPro-3.5.1.6963/mcgs-offline-engineering/references/editing.md",
+      "source_sha256": "4cd09a36f9b64a0503208d738589bd03570ba87d63f4dc01968d146191d8ac22",
+      "packaged_sha256": "c486504d51ceb93870a3407895da04a80ff3d5b7e30d3bbdfcd23f30d7aa69b0",
+      "adaptation": "Original Pro3.5 CLI preserved, vendor blank template password fields verified all empty; contains no current MCS extraction.",
+      "adaptation_20261029": "Shared runtime and content-based Stu/Pro adaptation; see unified-validation.md.",
+      "adaptation_20261030": "Unified Stu/Pro content-based adapters, bounded editing and native runtime fixes; see unified-validation.md."
+    },
+    {
+      "file": "assets/pro-3.5-cli/references/runtime.md",
+      "source": "mcgs-offline-engineering-skill/mcgs-offline-engineering-McgsPro-3.5.1.6963/mcgs-offline-engineering/references/runtime.md",
+      "source_sha256": "3b11f9f7281db087dab407cd33ddc18d55ff6534b7959fc3002c93aa98f6d3eb",
+      "packaged_sha256": "4934e23645f1120ee085e0ae5e381389d165edc15f3105c1dddefd6084dd3386",
+      "adaptation": "Original Pro3.5 CLI preserved, vendor blank template password fields verified all empty; contains no current MCS extraction.",
+      "adaptation_20261029": "Shared runtime and content-based Stu/Pro adaptation; see unified-validation.md.",
+      "adaptation_20261030": "Unified Stu/Pro content-based adapters, bounded editing and native runtime fixes; see unified-validation.md."
+    },
+    {
+      "file": "assets/pro-3.5-cli/requirements.txt",
+      "source": "mcgs-offline-engineering-skill/mcgs-offline-engineering-McgsPro-3.5.1.6963/mcgs-offline-engineering/requirements.txt",
+      "source_sha256": "150f1e36840234437268717295eefa1bcacc90b8f48d85d8de25f2f9236de9f2",
+      "packaged_sha256": "c24a17559732bfbe4ba4f3bfb213fffe8c95ec573f88fe6a4763990e4c54ba1e",
+      "adaptation": "Original Pro3.5 CLI preserved, vendor blank template password fields verified all empty; contains no current MCS extraction.",
+      "adaptation_20261030": "Unified Stu/Pro content-based adapters, bounded editing and native runtime fixes; see unified-validation.md."
+    },
+    {
+      "file": "assets/pro-3.5-cli/run.cmd",
+      "source": "mcgs-offline-engineering-skill/mcgs-offline-engineering-McgsPro-3.5.1.6963/mcgs-offline-engineering/run.cmd",
+      "source_sha256": "b92f86d45d0bf0aced529e816459920b46f9d4a3fba2f7e567dde4311e5ae8fd",
+      "packaged_sha256": "b92f86d45d0bf0aced529e816459920b46f9d4a3fba2f7e567dde4311e5ae8fd",
+      "adaptation": "Original Pro3.5 CLI preserved, vendor blank template password fields verified all empty; contains no current MCS extraction."
+    },
+    {
+      "file": "assets/pro-3.5-cli/scripts/database.ps1",
+      "source": "mcgs-offline-engineering-skill/mcgs-offline-engineering-McgsPro-3.5.1.6963/mcgs-offline-engineering/scripts/database.ps1",
+      "source_sha256": "5f491c34d5210206dfd0736fdb0f09ca1e9546f1ebc928f611317a99b0108e4b",
+      "packaged_sha256": "0c73ce7ec6cf5e3be1513b9ecedd217419122b2e6983027d2be9ff684e3f9105",
+      "adaptation": "Original Pro3.5 CLI preserved, vendor blank template password fields verified all empty; contains no current MCS extraction.",
+      "adaptation_20261029": "Shared runtime and content-based Stu/Pro adaptation; see unified-validation.md.",
+      "adaptation_20261030": "Unified Stu/Pro content-based adapters, bounded editing and native runtime fixes; see unified-validation.md.",
+      "adaptation_20261104": "Portable environment/standard archive handling; see portability-review.md and pro-native-portability-validation.json."
+    },
+    {
+      "file": "assets/pro-3.5-cli/scripts/mcgs_file.py",
+      "source": "mcgs-offline-engineering-skill/mcgs-offline-engineering-McgsPro-3.5.1.6963/mcgs-offline-engineering/scripts/mcgs_file.py",
+      "source_sha256": "7c3190b204bd0b8a446373beccf709620e4d176f8002e5c9ca1b8d4ffa5f2622",
+      "packaged_sha256": "69dd9e6ffdf502aad0fc37e42ec0741a4d44c1c7a8b12d93dfe358efe0bd14c2",
+      "adaptation": "Original Pro3.5 CLI preserved, vendor blank template password fields verified all empty; contains no current MCS extraction.",
+      "adaptation_20261029": "Shared runtime and content-based Stu/Pro adaptation; see unified-validation.md.",
+      "adaptation_20261030": "Unified Stu/Pro content-based adapters, bounded editing and native runtime fixes; see unified-validation.md."
+    },
+    {
+      "file": "assets/pro-3.5-cli/scripts/native_format.py",
+      "source": "mcgs-offline-engineering-skill/mcgs-offline-engineering-McgsPro-3.5.1.6963/mcgs-offline-engineering/scripts/native_format.py",
+      "source_sha256": "23172d903ca677dab1c0d4301d089597ae6f4434d5eebb134571fd3e7e2abb18",
+      "packaged_sha256": "e40240f8dc053b2c795b896c23a67fed3dfc8e1e6827bba516f286229bdd4383",
+      "adaptation": "Original Pro3.5 CLI preserved, vendor blank template password fields verified all empty; contains no current MCS extraction.",
+      "adaptation_20261029": "Shared runtime and content-based Stu/Pro adaptation; see unified-validation.md.",
+      "adaptation_20261030": "Unified Stu/Pro content-based adapters, bounded editing and native runtime fixes; see unified-validation.md."
+    },
+    {
+      "file": "assets/pro-3.5-cli/setup.ps1",
+      "source": "mcgs-offline-engineering-skill/mcgs-offline-engineering-McgsPro-3.5.1.6963/mcgs-offline-engineering/setup.ps1",
+      "source_sha256": "04227848553e5d03f6bb5a4ce82724c44195782cf013c92755bb7f8fe851d15a",
+      "packaged_sha256": "653cc8c08d63f1d12e86cc3c7c64fd10bff4f2e3db4ec84259040bbe159fd4ac",
+      "adaptation": "Original Pro3.5 CLI preserved, vendor blank template password fields verified all empty; contains no current MCS extraction.",
+      "adaptation_20261104": "Portable environment/standard archive handling; see portability-review.md and pro-native-portability-validation.json."
+    },
+    {
+      "file": "assets/pro-3.5-cli/SKILL.md",
+      "source": "mcgs-offline-engineering-skill/mcgs-offline-engineering-McgsPro-3.5.1.6963/mcgs-offline-engineering/SKILL.md",
+      "source_sha256": "d6db94059f6e7233bb4d18a70ec4a3f88a72ab777697079697fac0b4e998784e",
+      "adaptation": "Original Pro3.5 CLI preserved, vendor blank template password fields verified all empty; contains no current MCS extraction.",
+      "packaged": false,
+      "removed_on": "2026-10-29",
+      "removal_reason": "Merged into the single main skill; historical provenance retained."
+    },
+    {
+      "file": "assets/pro-3.5-cli/THIRD_PARTY_LICENSE.txt",
+      "source": "mcgs-offline-engineering-skill/mcgs-offline-engineering-McgsPro-3.5.1.6963/mcgs-offline-engineering/THIRD_PARTY_LICENSE.txt",
+      "source_sha256": "7bfe03fb9b14e598b46acf609996e5d04411af1ff6a2d62270e080dcb4f812a6",
+      "packaged_sha256": "7bfe03fb9b14e598b46acf609996e5d04411af1ff6a2d62270e080dcb4f812a6",
+      "adaptation": "Original Pro3.5 CLI preserved, vendor blank template password fields verified all empty; contains no current MCS extraction."
+    }
+  ],
+  "unification_20261029": {
+    "new_files": [
+      "scripts/ace-runtime.ps1",
+      "references/pro-adapter.md",
+      "references/unified-validation.md"
+    ],
+    "single_skill": true,
+    "test_inputs_bundled": false,
+    "vendor_binaries_bundled": false
+  },
+  "completion_20261030": {
+    "new_files": [
+      "scripts/native/control_patch.py",
+      "references/bounded-edits.md"
+    ],
+    "shared_environment": true,
+    "release_gates": false,
+    "native_compile_and_no_device_runtime_verified": true,
+    "blank_template_changes": "Only native schema metadata: 12 COUNTER identities, primary and unique indexes; original seed data retained",
+    "test_projects_and_vendor_binaries_bundled": false
+  },
+  "driver_completion_20261030": {
+    "reference": "references/driver-dependencies.md",
+    "binaries_bundled": false,
+    "software_release_gates": false,
+    "native_errors_zero_for_P01_P03_P06": true
+  },
+  "native_internal_delivery": {
+    "source_build_revision": "adaptive-native-locator-v5-20261105",
+    "source_stage_manifest_sha256": "6b1565e2975c1fb941ede903fa12f6e0d286e5eacc78e4370fe62e9ef557d59f",
+    "bootstrap_source_manifest_sha256": "79ca2a96f06c03107f6826d5f9d9103723a13338231ca82c37698e386e7e368d",
+    "configuration": "seven explicit directory/transport fields, project per request",
+    "legacy_native_routes_exposed": false,
+    "current_process_or_project_fixture_bundled": false,
+    "local_bound_dll_bundled": false,
+    "deployment_document": "references/pro-native-deployment.md",
+    "historical_source_build_revision": "0069",
+    "historical_source_stage_manifest_sha256": "883e44e5205637fa6f2412bba076ae129f6413c9ce76b7ff92042e202d44fbb1",
+    "source_template_count": 163,
+    "separate_unbound_layout_required": true,
+    "native_ui_increment_20261103": {
+      "date": "2026-11-03",
+      "actual_native_case_date": "2026-11-02",
+      "validation_record": "references/native-ui-validation.json",
+      "workflow_reference": "references/pro-native-ui-workflow.md",
+      "rules_contract": "references/pro-native-ui-rules.json",
+      "added_or_changed_source_files": [
+        {
+          "file": "assets/pro-native-bridge/delivery/source/sources/NativeControlGeometryBatch.cs",
+          "sha256": "672ccea75d4acca1bbd6985c176928a1bdc26cbde0a76c080d6d3b6cde63da30"
+        },
+        {
+          "file": "assets/pro-native-bridge/delivery/source/sources/NativeControlPropertyBatch.cs",
+          "sha256": "03779d939d089c65d474aa0817d3df203dc995096e53f1b9e2bede0b63ee894f"
+        },
+        {
+          "file": "assets/pro-native-bridge/delivery/source/sources/NativeEngineeringBatch.cs",
+          "sha256": "ddfaa655bbd45659079a12c92eb498f2d905cd3a52209ee64fed7065b9803b13"
+        },
+        {
+          "file": "assets/pro-native-bridge/client/engineering_session.py",
+          "sha256": "df74ef76b4e2f668a1ef792fcb1d8a6c7bf90e18927e1df2d03c8abecf2065aa"
+        }
+      ],
+      "bound_layout_or_assembly_copied_from_user_task": false,
+      "runtime_engine_switched_during_skill_update": false,
+      "native_features_tested_in_previous_actual_case": true,
+      "new_live_engineering_regression_for_packaging": false,
+      "version_restrictions_introduced": false,
+      "create_batch_feature_added": false
+    },
+    "generic_visual_and_direct_update": {
+      "new_native_kinds": [
+        "control-slider-fill-visual",
+        "control-mulbutton-visual"
+      ],
+      "paired_basic_caption_supported": true,
+      "internal_mdi_helpers_bundled": true,
+      "windows_foreground_required": false,
+      "forced_maximization_required": false,
+      "default_direct_execution": true,
+      "permit_file_required": false,
+      "per_batch_human_confirmation_required": false,
+      "project_path_inside_task_root_required": false,
+      "in_process_ordered_fresh_action_preimages": true,
+      "native_memory_ABI_type_owner_checks_retained": true,
+      "duplicate_timeout_mutation_not_replayed": true,
+      "direct_mode_native_edit_acceptance_verified": false,
+      "current_paused_project_modified_for_packaging": false,
+      "verification_record": "references/pro-native-ui-increment-validation.json"
+    },
+    "hot_attach": {
+      "validation_record": "assets/pro-native-bridge/hot-attach/validation-summary.json",
+      "sha256": "bb293c1bbd12756514b0b703f011765c3bba5143809a4fba423b7b32a8be70fd",
+      "vendor_application_binaries_modified": false
+    },
+    "performance_update": {
+      "verification_record": "references/pro-native-performance-validation.json",
+      "verification_sha256": "91c215441437cbf07bdf3f1a59fde34896311415852126abc1d7ca736bb9cb36",
+      "workflow_reference": "references/pro-native-performance.md",
+      "animation_forest_rebuilt_once_per_verification_round": true,
+      "existing_animation_comparisons_retained": true,
+      "compatible_client_steps_coalesced": true,
+      "same_page_factory_history_and_refresh_grouped": true,
+      "no_view_original_creation_path_preserved": true,
+      "layer_embedded_STORE_and_history_preserved": true,
+      "event_notification_with_poll_fallback": true,
+      "per_action_and_queue_timing_recorded": true,
+      "native_new_batch_vendor_acceptance_pending": true,
+      "whole_page_speedup_measured": false,
+      "paused_project_modified": false
+    },
+    "background_pipeline_update": {
+      "verification_record": "references/pro-native-pipeline-validation.json",
+      "verification_sha256": "ef7777243869d397b5dfc741c6cf312174e9c032a721ef8eeb2470930b5dafb5",
+      "workflow_reference": "references/pro-native-pipeline.md",
+      "queue_preparation_and_publication_on_background_worker": true,
+      "native_dispatch_remains_single_original_UI_thread": true,
+      "engine_prepare_and_finalize_hooks_added": true,
+      "pure_input_preparsed_and_frozen": true,
+      "client_preparation_and_derived_IO_overlap_RPC": true,
+      "native_trace_and_comparison_artifacts_written_off_UI": true,
+      "direct_create_capture_reduced_from_four_to_two": true,
+      "DrawingCapture_one_forest_per_capture": true,
+      "real_Pro_connection_only_threading_verified": true,
+      "business_engine_vendor_acceptance_pending": true,
+      "whole_page_speedup_measured": false,
+      "paused_engineering_resumed": false
+    },
+    "previous_source_build_revision": "operation-scoped-compatibility-v4-20261105",
+    "current_bootstrap_package_source_manifest_sha256": "c551f33f7e219cf8cd7bcc68b359bd7d03645039779be0f1097f46c4e02c173b",
+    "binary_admission_update": {
+      "file": "references/pro-native-build-admission-validation.json",
+      "sha256": "a075134e4958649d0b934893bd0e1b4df7f7be776b509dc9e2fd1e8e223b5b60",
+      "author_vendor_whole_file_SHA_admission_removed": true,
+      "software_release_number_whitelist": false,
+      "actual_function_and_object_structure_requirements_retained": true,
+      "real_Pro_business_acceptance_performed": false,
+      "paused_engineering_resumed": false
+    },
+    "portability_update": {
+      "file": "references/pro-native-portability-validation.json",
+      "sha256": "5c6d43cdc9caf99afc15f8243e3b2d6649c18cc6a92adb6dad5fc450ba2c2390",
+      "real_Pro_business_acceptance_performed": false,
+      "author_vendor_whole_file_SHA_admission": false,
+      "paused_engineering_resumed": false
+    },
+    "dynamic_function_update": {
+      "file": "references/pro-native-dynamic-functions-validation.json",
+      "sha256": "02ce7d131f37d9c714a4d0562e8095f08d98dc48a4373a7cd94cb78b227412a5",
+      "reference_locations_are_provenance_not_unchecked_call_targets": true,
+      "current_target_profiles_and_dependency_pins_recomputed": true,
+      "software_version_whitelist": false,
+      "author_vendor_whole_file_SHA_admission": false,
+      "actual_object_layout_checks_retained": true,
+      "artifacts": [
+        {
+          "file": "assets/pro-native-bridge/abi-adapter/abi_binding.py",
+          "sha256": "cb6ac64269adf5babc97765659337a35e5183d350c850da32c2bb0aa140f6748"
+        },
+        {
+          "file": "assets/pro-native-bridge/abi-adapter/abi_locator.py",
+          "sha256": "0ed910ddfda10eefae7931bc06f539b10efe19a47537e851230eed2dd89e3177"
+        },
+        {
+          "file": "assets/pro-native-bridge/abi-adapter/catalogs/profile-field-modules.json",
+          "sha256": "b11ad23ff28b4e91f6f6e67b567453a0e6d279cb183653d3ceabe53b2b64c3d3"
+        },
+        {
+          "file": "assets/pro-native-bridge/abi-adapter/catalogs/reference.json.gz",
+          "sha256": "7e6eadd20f11732b27f3123dc45f49102e9f0843d7bac1edca21d8b134b81036"
+        },
+        {
+          "file": "assets/pro-native-bridge/abi-adapter/catalogs/source-addresses.json",
+          "sha256": "b8cf61f4bde1d576d087991359a39b953e9cb3980347c5e3e237930dc509318c"
+        },
+        {
+          "file": "assets/pro-native-bridge/abi-adapter/inventory.py",
+          "sha256": "2822e11acb7bbf3e3e3a85f240484941aab0479290ea112f663f177f6d551b3e"
+        },
+        {
+          "file": "assets/pro-native-bridge/abi-adapter/NativeAbiTargetProfiles.cs",
+          "sha256": "2c52396d01a7e1abad20ea3a5d6d638de15dd9668905c9a0f69fd6dfad70a545"
+        },
+        {
+          "file": "assets/pro-native-bridge/abi-adapter/pe32.py",
+          "sha256": "6c2b5cb8842dfc6fefa4bd7ee80c3d853572e7abaf3a2fdb1317d0e2cf019304"
+        },
+        {
+          "file": "assets/pro-native-bridge/abi-adapter/README.md",
+          "sha256": "0b58b4731a339811a2ec9a2c11071c2614c2fc3a186feec288da27e0d05fa2b1"
+        },
+        {
+          "file": "assets/pro-native-bridge/abi-adapter/requirements.txt",
+          "sha256": "c85028672006007826ce07fbf03731c8ed1995e0254a2fff10bea05dadc07c34"
+        },
+        {
+          "file": "assets/pro-native-bridge/abi-adapter/rtti.py",
+          "sha256": "2b3f7dd6bbaf3688370890feef0b9859ee081650d1dab6c8380009998a972d14"
+        },
+        {
+          "file": "assets/pro-native-bridge/abi-adapter/x86_signature.py",
+          "sha256": "d0df74f057d0945dfc5e5cc3feb4dc42dd170c1cab5890deb837f548aadc20a2"
+        },
+        {
+          "file": "assets/pro-native-bridge/delivery/bind_common_delivery.v5.py",
+          "sha256": "db1b7f046656d7a83a62b124ace3ec04c44aaa407b59f9e515f8b56ddbf182d1"
+        }
+      ],
+      "historical_validation_hashes_preserved": true,
+      "paused_engineering_resumed": false
+    },
+    "cross_build_fixes": {
+      "file": "references/cross-build-fixes-validation.json",
+      "sha256": "19a89eb2bf99a72941997b70068fb67fc935fcf4e2743ac30ffc6e3cf70ff9d0",
+      "cross_build_contract": "mcgs-native-cross-build/v2",
+      "legacy_validation_hashes_preserved": true,
+      "implemented_ids": [
+        "CV01",
+        "CV02",
+        "CV03",
+        "CV04",
+        "CV05",
+        "CV06",
+        "CV07",
+        "CV08",
+        "CV09"
+      ],
+      "current_tools": [
+        {
+          "file": "assets/pro-native-bridge/abi-adapter/abi_locator.py",
+          "sha256": "99fcde28e35cd2d7bbffa741d3fa9a0b453b1648ee1e32b63869e265a3c5ecad"
+        },
+        {
+          "file": "assets/pro-native-bridge/abi-adapter/abi_binding.py",
+          "sha256": "14c65f8b2247c21b6da8973ad361723fc27febfc74197da17b8765df4f701fb2"
+        },
+        {
+          "file": "assets/pro-native-bridge/abi-adapter/NativeAbiTargetProfiles.cs",
+          "sha256": "de054d4070eee092256db9fe167f75e7434611af5c191a3a5ed512a916298b99"
+        },
+        {
+          "file": "assets/pro-native-bridge/abi-adapter/module_selection.py",
+          "sha256": "3ec8e1ed23d7d80b556abb2e0f35a98e553a71ac81162531301a3dd3d7f89a93"
+        },
+        {
+          "file": "assets/pro-native-bridge/bootstrap/select_engine.py",
+          "sha256": "2e3314a1a7bd67816cca843757711417a513dfa3838f062c79ea6e0c535d1357"
+        },
+        {
+          "file": "assets/pro-native-bridge/bootstrap/managed_pe.py",
+          "sha256": "a8a9d5aa56f51b87c212a1bde735ad833231e13f860d95949c680dd8234846ff"
+        },
+        {
+          "file": "assets/pro-native-bridge/delivery/bind_common_delivery.v5.py",
+          "sha256": "dde2a5577df61daff513770fe54f2380776537b4041541b61f0095f6bd775548"
+        },
+        {
+          "file": "scripts/native/mcgs_family.py",
+          "sha256": "c82d3fc6647a26f96b9bd5b75a20d5fecf6e85ff5f886de3ad4bef5141df74d8"
+        },
+        {
+          "file": "scripts/native/project_family.json",
+          "sha256": "c615610c3d5b3443c3e6e5deda706c2da1afe91266ace416b7633e886f36bebb"
+        },
+        {
+          "file": "assets/pro-native-bridge/abi-adapter/catalogs/reference.json.gz",
+          "sha256": "21c5c70c0c9ebbf2ba97b2c88e2c8f0b431ea8d517a905b25fd3ac8d255ad981"
+        }
+      ]
+    },
+    "compatibility_completion": {
+      "file": "references/compatibility-completion-validation.json",
+      "sha256": "1d3d7ca616390b7c605542f29d3b997d44d00ead002887226152c4392015fe51",
+      "cross_build_contract": "mcgs-native-cross-build/v3",
+      "implemented_ids": [
+        "XR01",
+        "XR02",
+        "XR03",
+        "XR04",
+        "XR05",
+        "XR06",
+        "XR07",
+        "XR08"
+      ],
+      "prior_release_validation_hashes_preserved": true,
+      "current_tools": [
+        {
+          "file": "assets/pro-native-bridge/abi-adapter/abi_locator.py",
+          "sha256": "120bcec7e347e802d9077f3b7e9343d15ed3b9c59c29d8491ae5204b05334d2a"
+        },
+        {
+          "file": "assets/pro-native-bridge/abi-adapter/abi_binding.py",
+          "sha256": "0d54bdb80ac6736b8eae920b8f5ffd859cafca2c4ff0ec968a103f48027621c2"
+        },
+        {
+          "file": "assets/pro-native-bridge/abi-adapter/NativeAbiTargetProfiles.cs",
+          "sha256": "8354bcbaad9c09db51bbe40551b1140379229a588ec64e8f2dbc007436a7666a"
+        },
+        {
+          "file": "assets/pro-native-bridge/abi-adapter/catalogs/reference.json.gz",
+          "sha256": "75441365b0e29bd81843d2fe1c7c8fe0935d231803f167e06b8fd182ea5a0ed1"
+        },
+        {
+          "file": "assets/pro-native-bridge/abi-adapter/catalogs/source-addresses.json",
+          "sha256": "e95176058a41a5880495674baf88484aee0b1f3d8fea2dbd609b79b7b6efbc6a"
+        },
+        {
+          "file": "assets/pro-native-bridge/bootstrap/cold_protocol.py",
+          "sha256": "daf1c378d04e25bb596eaa75c39ca8f7cfaf224f9136a9e9756b2865aaf81a1e"
+        },
+        {
+          "file": "assets/pro-native-bridge/bootstrap/cold-ini.ps1",
+          "sha256": "6b041cf4c431166ae0fe39952bb42c780d9965908218ce78751d162683cf2f00"
+        },
+        {
+          "file": "assets/pro-native-bridge/delivery/source/sources/NativeCodeRelocation.cs",
+          "sha256": "6821ae3676af8d08568bddb5c79640422fe8102a6e1611e89f2ed8799c43b9b8"
+        },
+        {
+          "file": "assets/pro-native-bridge/delivery/source/sources/NativeManagementLists.cs",
+          "sha256": "3a1e6145d5231158a02db9c2db4871f99d3133ab777f55fccdc1ffc5bad9f988"
+        },
+        {
+          "file": "assets/pro-native-bridge/delivery/source/sources/NativeOpaqueDrawState.cs",
+          "sha256": "40438928b64c9ef12c22af2daa542f87f886956d11f12f07e405d963b2b1868b"
+        },
+        {
+          "file": "assets/pro-3.5-cli/scripts/mcgs_file.py",
+          "sha256": "808d9742c0a663ca261ecc6d383c9f81961b0afbe3ee5fd36e99cf2af7fae501"
+        },
+        {
+          "file": "assets/pro-3.5-cli/scripts/native_format.py",
+          "sha256": "3ebeee5637ba57acd3d719bc464bd6a69612eff8d6f3cdf43b037f4134eac632"
+        },
+        {
+          "file": "tools/mcgs_ui.py",
+          "sha256": "e3c09ff00d3f14c557fff3c4e2ab7931b06b93e707a62d74b0dba179c4797d93"
+        },
+        {
+          "file": "tools/新增窗口事务.ps1",
+          "sha256": "bf95ab7ff01a678d7df5081f3784588a220abb4fe1030d1e929b93033e69c077"
+        }
+      ]
+    },
+    "compatibility_resolution": {
+      "file": "references/compatibility-resolution-validation.json",
+      "sha256": "3a7d1a78db110193740ebbcde7a00cc45fe8622a3e1ed89f71bf7e4414690d96",
+      "historical_release_validation_hashes_preserved": true,
+      "current_bound_engine_sha256": "8d2ef2b9f4605eb9ead89c41043b57cb7a72c0d47920e93477bd805b4c49e2f6"
+    },
+    "adaptive_native_location": {
+      "file": "references/adaptive-native-location-validation.json",
+      "sha256": "c296563ae7dbf81df52f65bddc1aa7e20890b2f5688682b53ab37b6edae717cc",
+      "current_bound_engine_sha256": "a6076024a22da1e6bc07b03836f097922b28badee1cde48f9c80a0b58b20fe07",
+      "historical_validation_files_preserved": true,
+      "current_tools": [
+        {
+          "file": "assets/pro-native-bridge/abi-adapter/adaptive_x86.py",
+          "sha256": "3d1adc80420dec205661f5c48d849f44ac5c679f4403fb1a371149fab3caa924"
+        },
+        {
+          "file": "assets/pro-native-bridge/abi-adapter/x86_signature.py",
+          "sha256": "bdfba49e767466fb56c9b5f586019563303c146edad9a16ddc5dc6779db1b938"
+        },
+        {
+          "file": "assets/pro-native-bridge/abi-adapter/abi_locator.py",
+          "sha256": "e4daff8b8cce67f911c3da51e142d48f467dfdf73f04d3e7516c1112d561dc37"
+        },
+        {
+          "file": "assets/pro-native-bridge/abi-adapter/rtti.py",
+          "sha256": "4deec963c3b96a5ad22176353bb7545474d3256cb576b0f7a0ddda0b1233791a"
+        },
+        {
+          "file": "assets/pro-native-bridge/abi-adapter/abi_binding.py",
+          "sha256": "a426570ce2f24951edf1394ce835092431ded7daea3bb2c03a733e1924d989ac"
+        },
+        {
+          "file": "assets/pro-native-bridge/abi-adapter/NativeAbiTargetProfiles.cs",
+          "sha256": "a30af4ad2f3b8b171df532ebecef4396692e5c5999dcc1454fa6ebac16e740ae"
+        },
+        {
+          "file": "assets/pro-native-bridge/abi-adapter/adaptive_report.py",
+          "sha256": "a403d5f3dc07693697123111f0a15a7b5806b3c2502760f113481b0d6b288ca6"
+        }
+      ]
+    }
+  },
+  "exporter_System_SQL_NULL_row_identity": {
+    "file": "scripts/stu_project.ps1",
+    "sha256": "64fde50794663ebe98391cc2047cc755ffbb9e1e67f920635e306dc622503dd3",
+    "change": "System SQL NULL names retained independently by real iID; ACE helper path remains relative"
+  },
+  "software_write_visibility_rule_20261103": {
+    "date": "2026-11-03",
+    "source": "Explicit user clarification: 最前 means the target editor/page is active inside Pro, not the application in the Windows global foreground.",
+    "scope": "Activate the internal target before initial writing and when changing targets; preserve the existing engineering identity and action guards.",
+    "corrects_previous_windows_foreground_interpretation": true,
+    "changed_documents": [
+      {
+        "file": "SKILL.md",
+        "previous_sha256": "d2272af068de8650a4c4f6303a04aba9b789971a8d775f9c51a99b254f3094d3",
+        "packaged_sha256": "080dc6adddcefef49c301bf5cce2763180c28c033988e1d316f7d2773c7201f9"
+      },
+      {
+        "file": "references/pro-native-ui-workflow.md",
+        "previous_sha256": "5cba2da00335a6b7a8f09c1ecfcd90136f0716580a08782a3e1fcdd0e7ae2a81",
+        "packaged_sha256": "75a1a08d63e661bf5ed85d5d87adc4c98c1e29b125f830873f5e9340407b52c4"
+      }
+    ],
+    "windows_global_foreground_required": false,
+    "forced_maximization_required": false,
+    "pause_due_to_other_app_focus": false,
+    "additional_per_batch_approval_introduced": false,
+    "SDK_or_ABI_changed": false,
+    "software_host_or_project_invoked": false,
+    "computer_use_skill_invoked": false,
+    "offline_file_preparation_is_not_vendor_visible_editing": true
+  },
+  "receiving_user_workflow": {
+    "environment_ready_choose_offline_or_online": true,
+    "existing_explicit_mode_choice_reused": true,
+    "pro_offline_and_online_available": true,
+    "stu_offline_only_in_this_delivery": true,
+    "online_is_editor_engineering_not_PLC_download": true
+  },
+  "publication_20261104": {
+    "repository": "https://github.com/SuperWater925/mcgs-offline-edit-skill",
+    "release_tag": "v2026.11.04-pro-online",
+    "source_revision": "0102-background-pipeline-20261103",
+    "native_code_changed_since_pipeline_package": false,
+    "star_requirement_added_to_skill_entrypoint": true,
+    "github_account_actions_require_current_user_authorization": true,
+    "paused_engineering_resumed": false
+  },
+  "name_migration_20261104": {
+    "repository_before": "https://github.com/SuperWater925/mcgs-offline-edit-skill",
+    "repository_after": "https://github.com/SuperWater925/mcgs-engineering-skill",
+    "skill_name_before": "mcgs-offline-edit",
+    "skill_name_after": "mcgs-engineering",
+    "release_tag": "v2026.11.04-engineering",
+    "native_and_client_code_changed": false,
+    "historical_validation_identity_preserved": true,
+    "installation_uses_single_new_skill_directory": true,
+    "existing_scope_or_claim_rewritten": false,
+    "paused_engineering_resumed": false
+  },
+  "installation_audit_20261104": {
+    "file": "references/installation-validation.json",
+    "sha256": "792747a5d33c33cc59e55cffd616a766a0cfaf7793bae4b5e1759a158d9809d3",
+    "release_tag": "v2026.11.04-install-fix",
+    "root_entry_single_argument_forwarding_fixed": true,
+    "first_online_deployment_documentation_completed": true,
+    "native_business_source_or_ABI_changed": false,
+    "new_machine_and_real_Pro_business_acceptance_performed": false,
+    "paused_engineering_resumed": false
+  },
+  "offline_parity_update_20261104": {
+    "file": "references/offline-parity-validation.json",
+    "sha256": "7e24e57b26e214e68544e210765e0478456fe6cd369245928a5f5aec5d980bfa",
+    "new_vs_existing_validation_separate": true,
+    "native_status": "passed",
+    "deployment_binder_scope_fix": {
+      "file": "assets/pro-native-bridge/delivery/bind_common_delivery.v5.py",
+      "sha256": "036139b538de4889f50bf0d6a6b77aaeb895238a34f9632302f38a30912fbd12",
+      "unbound_source_manifest_sha256": "401a2ebc7b85793adf4700af80d24e3f8561010d96866d1083d7fbbc28e3e728",
+      "actual_bound_DTO_assertions": 13
+    },
+    "targeted_image_regression_passed": true,
+    "public_example_final_file_readback_passed": true,
+    "new_helper": {
+      "file": "assets/pro-3.5-cli/scripts/control_factory.py",
+      "sha256": "94b0cb8c38d79d42fef82b8d69238fca2563dba42663b156c175cf12ff021cda",
+      "source": "Own adapter connecting existing native archive codecs; generic Pro template strings/actions sanitized from current baselines."
+    },
+    "original_user_projects_or_credentials_included": false
+  }
+}

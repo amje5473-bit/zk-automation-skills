@@ -1,0 +1,4 @@
+interface:
+  display_name: "HMI UI V2.11"
+  short_description: "弹窗确认屏幕、设备和制作范围，先看HTML布局色调再展开五页或六页界面"
+  default_prompt: "$hmi-ui-design"

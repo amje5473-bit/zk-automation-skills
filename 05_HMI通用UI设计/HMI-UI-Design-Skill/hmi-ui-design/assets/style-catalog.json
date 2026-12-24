@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.0",
+  "themes": [
+    {
+      "id": "neutral-light",
+      "version": "1.0.0",
+      "file": "themes/neutral-light.json"
+    },
+    {
+      "id": "slate-dark",
+      "version": "1.0.0",
+      "file": "themes/slate-dark.json"
+    },
+    {
+      "id": "warm-light",
+      "version": "1.0.0",
+      "file": "themes/warm-light.json"
+    },
+    {
+      "id": "navy-dark",
+      "version": "1.0.0",
+      "file": "themes/navy-dark.json"
+    }
+  ],
+  "layouts": [
+    {
+      "id": "bottom-balanced",
+      "version": "1.0.0",
+      "file": "layouts/bottom-balanced.json"
+    },
+    {
+      "id": "left-process",
+      "version": "1.0.0",
+      "file": "layouts/left-process.json"
+    },
+    {
+      "id": "top-metrics",
+      "version": "1.0.0",
+      "file": "layouts/top-metrics.json"
+    },
+    {
+      "id": "left-process",
+      "version": "1.1.0",
+      "file": "layouts/left-process-v1-1.json"
+    },
+    {
+      "id": "bottom-balanced",
+      "version": "1.1.0",
+      "file": "layouts/bottom-balanced-v1-1.json"
+    }
+  ]
+}

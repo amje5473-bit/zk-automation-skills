@@ -1,0 +1,172 @@
+{
+  "schema_version": "1.0",
+  "title": "设备总览方向打样",
+  "canvas_px": [
+    1024,
+    600
+  ],
+  "physical_size": {
+    "diagonal_in": null,
+    "visible_width_mm": null,
+    "visible_height_mm": null
+  },
+  "representative_page_id": "overview",
+  "navigation_items": [
+    {
+      "id": "overview",
+      "label": "设备总览"
+    },
+    {
+      "id": "parameters",
+      "label": "参数设置"
+    },
+    {
+      "id": "io",
+      "label": "IO 监视"
+    },
+    {
+      "id": "alarms",
+      "label": "报警记录"
+    }
+  ],
+  "snapshot": {
+    "page_title": "设备总览",
+    "object_label": "设备单元 01",
+    "mode": "待机",
+    "connection": "待接入（模拟）",
+    "alarm": "本地演示 · 暂无活动报警",
+    "metrics": [
+      {
+        "id": "speed",
+        "label": "运行速度",
+        "value": 45,
+        "min": 0,
+        "max": 100,
+        "unit": "%"
+      },
+      {
+        "id": "temperature",
+        "label": "当前温度",
+        "value": 32,
+        "min": 0,
+        "max": 100,
+        "unit": "°C"
+      },
+      {
+        "id": "output",
+        "label": "累计产量",
+        "value": 1250,
+        "min": 0,
+        "max": 2000,
+        "unit": "件"
+      }
+    ],
+    "units": [
+      {
+        "id": "feed",
+        "label": "进料单元",
+        "on": true
+      },
+      {
+        "id": "process",
+        "label": "处理单元",
+        "on": false
+      },
+      {
+        "id": "discharge",
+        "label": "出料单元",
+        "on": false
+      }
+    ],
+    "actions": [
+      {
+        "id": "start",
+        "label": "启动",
+        "effect": "start"
+      },
+      {
+        "id": "stop",
+        "label": "停止",
+        "effect": "stop"
+      },
+      {
+        "id": "reset",
+        "label": "重置",
+        "effect": "reset"
+      }
+    ],
+    "user_display": "未登录",
+    "time_display": "时间待接入"
+  },
+  "variants": [
+    {
+      "id": "left-neutral-light",
+      "title": "左侧导航 · neutral-light",
+      "theme_id": "neutral-light",
+      "theme_version": "1.0.0",
+      "layout_id": "left-process",
+      "layout_version": "1.1.0"
+    },
+    {
+      "id": "left-slate-dark",
+      "title": "左侧导航 · slate-dark",
+      "theme_id": "slate-dark",
+      "theme_version": "1.0.0",
+      "layout_id": "left-process",
+      "layout_version": "1.1.0"
+    },
+    {
+      "id": "left-warm-light",
+      "title": "左侧导航 · warm-light",
+      "theme_id": "warm-light",
+      "theme_version": "1.0.0",
+      "layout_id": "left-process",
+      "layout_version": "1.1.0"
+    },
+    {
+      "id": "left-navy-dark",
+      "title": "左侧导航 · navy-dark",
+      "theme_id": "navy-dark",
+      "theme_version": "1.0.0",
+      "layout_id": "left-process",
+      "layout_version": "1.1.0"
+    },
+    {
+      "id": "bottom-neutral-light",
+      "title": "底部导航 · neutral-light",
+      "theme_id": "neutral-light",
+      "theme_version": "1.0.0",
+      "layout_id": "bottom-balanced",
+      "layout_version": "1.1.0"
+    },
+    {
+      "id": "bottom-slate-dark",
+      "title": "底部导航 · slate-dark",
+      "theme_id": "slate-dark",
+      "theme_version": "1.0.0",
+      "layout_id": "bottom-balanced",
+      "layout_version": "1.1.0"
+    },
+    {
+      "id": "bottom-warm-light",
+      "title": "底部导航 · warm-light",
+      "theme_id": "warm-light",
+      "theme_version": "1.0.0",
+      "layout_id": "bottom-balanced",
+      "layout_version": "1.1.0"
+    },
+    {
+      "id": "bottom-navy-dark",
+      "title": "底部导航 · navy-dark",
+      "theme_id": "navy-dark",
+      "theme_version": "1.0.0",
+      "layout_id": "bottom-balanced",
+      "layout_version": "1.1.0"
+    }
+  ],
+  "assumptions": [
+    "示例分辨率与物理尺寸尚未由具体设备确认",
+    "本轮只打样同一总览页面，其他导航目标尚未展开",
+    "色值与状态仅用于本地视觉和交互比较"
+  ]
+}

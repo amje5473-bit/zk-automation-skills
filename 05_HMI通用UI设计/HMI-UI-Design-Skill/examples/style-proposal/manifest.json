@@ -1,0 +1,21 @@
+{
+  "schema_version": "1.0",
+  "kind": "style-proposal",
+  "files": [
+    {
+      "file": "index.html",
+      "sha256": "502b94ce8210b804fa5c17302ba03264ca4bc7277838293d0bdcb779e86bfe1e",
+      "bytes": 20710
+    },
+    {
+      "file": "proposal.json",
+      "sha256": "a8ce39a0ee5d9e511c97c3bbb9f95a0e41e105a8197bc7decc707124be75c1f4",
+      "bytes": 9181
+    },
+    {
+      "file": "selection.pending.json",
+      "sha256": "a39929c9a8f936a38f036d9e7714ea831d46ad1bc832b8b2de9f8bae391b466e",
+      "bytes": 151
+    }
+  ]
+}

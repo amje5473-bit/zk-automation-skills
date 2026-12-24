@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.venv/
+node_modules/
+*.emtp
+*.exob
+*.ap*
+*.bak*
+.DS_Store
+Thumbs.db
